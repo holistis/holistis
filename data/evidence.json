@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 638
+    "mergedPrs": 639
   },
   "upstream": {
     "mergedPrs": 36,
@@ -100,9 +100,16 @@
         "mergedAt": "2026-11-13"
       }
     ],
-    "sent": 146,
-    "open": 55,
+    "sent": 147,
+    "open": 49,
     "openLatest": [
+      {
+        "repo": "usekaneo/kaneo",
+        "number": 2277,
+        "title": "fix(gitea): skip importing an issue that Kaneo just created from a task",
+        "url": "https://github.com/usekaneo/kaneo/pull/2277",
+        "openedAt": "2026-11-29"
+      },
       {
         "repo": "crytic/slither",
         "number": 3161,
@@ -137,20 +144,25 @@
         "title": "fix: enforce per-key tool and server permissions in tools/call, resources, and prompts",
         "url": "https://github.com/kspark-prj/spring-mcp-gateway/pull/5",
         "openedAt": "2026-11-14"
-      },
-      {
-        "repo": "microsoft/promptflow",
-        "number": 4242,
-        "title": "ci: pin AliSajid/random-wait-action to a full commit SHA",
-        "url": "https://github.com/microsoft/promptflow/pull/4242",
-        "openedAt": "2026-11-12"
       }
     ]
   },
   "ownRepos": {
-    "mergedPrs": 602
+    "mergedPrs": 603
   },
   "projects": [
+    {
+      "name": "bug-bounty-intelligence-mcp",
+      "url": "https://github.com/holistis/bug-bounty-intelligence-mcp",
+      "description": "MCP server that scans Solidity repos through a 7-gate verification framework (Al-Mizaan) to cut LLM false positives, benchmarked against Slither; free pattern-search...",
+      "homepage": null,
+      "updated": "2026-11-29",
+      "release": {
+        "tag": "v1.0.3",
+        "date": "2026-07-29",
+        "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/releases/tag/v1.0.3"
+      }
+    },
     {
       "name": "al-mizaan-judge",
       "url": "https://github.com/holistis/al-mizaan-judge",
@@ -190,18 +202,6 @@
       "homepage": null,
       "updated": "2026-11-28",
       "release": null
-    },
-    {
-      "name": "bug-bounty-intelligence-mcp",
-      "url": "https://github.com/holistis/bug-bounty-intelligence-mcp",
-      "description": "MCP server that scans Solidity repos through a 7-gate verification framework (Al-Mizaan) to cut LLM false positives, benchmarked against Slither; free pattern-search...",
-      "homepage": null,
-      "updated": "2026-11-28",
-      "release": {
-        "tag": "v1.0.3",
-        "date": "2026-07-29",
-        "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/releases/tag/v1.0.3"
-      }
     },
     {
       "name": "muraqib-agent-watch",
