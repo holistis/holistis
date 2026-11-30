@@ -8,7 +8,7 @@
 
 I build and test the tools that check whether AI agents, payments and software did what they claim, and I ask other engineers to check my work too. The fixes and advisories below were accepted by the maintainers, and the receipt tools were run or recomputed by other engineers. Every claim links to the place where you can see it yourself.
 
-Open to roles and freelance work in AI agent infrastructure and orchestration, plus CI/CD supply-chain security and AI-agent hardening. Email info@holistischadviseur.nl
+Open to roles and freelance work in AI agent infrastructure and orchestration, plus CI/CD supply-chain security and AI-agent hardening. Email info@tokenizen.nl
 
 <!-- profile:summary:start -->
 I direct AI agents to do real engineering work: research a problem, build the fix, verify it holds, and ship it.
@@ -121,7 +121,7 @@ What I can do for a team, each with public examples above:
 - Review how an AI-agent framework handles secrets and terminal output: keys in logs or in files the tool writes, and control characters in what a model prints.
 - Review GitHub Actions workflows for secret leaks and for checks that fail open.
 
-The security findings above were found on my own initiative, in passing. Email info@holistischadviseur.nl.
+The security findings above were found on my own initiative, in passing. Email info@tokenizen.nl.
 
 ## All projects
 
@@ -172,4 +172,4 @@ Runs on its own automation: [muraqib](https://github.com/holistis/muraqib) watch
 
 Platform: [tokenizen.nl](https://tokenizen.nl)
 Live roadmap: [Building in public](https://github.com/users/holistis/projects/1)
-Contact: info@holistischadviseur.nl
+Contact: info@tokenizen.nl
