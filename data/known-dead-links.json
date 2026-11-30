@@ -1,0 +1,22 @@
+[
+  {
+    "url": "https://github.com/AndrewCTF/velocity",
+    "since": "2026-11-30",
+    "reason": "The repository and its owner account no longer open on GitHub."
+  },
+  {
+    "url": "https://github.com/AndrewCTF/velocity/issues/119",
+    "since": "2026-11-30",
+    "reason": "Part of the Velocity repository, which no longer opens."
+  },
+  {
+    "url": "https://github.com/AndrewCTF/velocity/pull/126",
+    "since": "2026-11-30",
+    "reason": "Part of the Velocity repository, which no longer opens."
+  },
+  {
+    "url": "https://github.com/AndrewCTF/velocity/releases/tag/v1.3.0",
+    "since": "2026-11-30",
+    "reason": "Part of the Velocity repository, which no longer opens."
+  }
+]

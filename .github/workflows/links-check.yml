@@ -1,0 +1,25 @@
+name: Check profile links
+
+# Opens every link in README.md once a day. A link that answers 404 or 410 and is not listed in
+# data/known-dead-links.json fails the run, so a finding that can no longer be followed is noticed
+# instead of staying on the profile unseen. Read-only: it never writes to the repository.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * *"
+
+permissions: {}
+
+jobs:
+  links:
+    if: github.repository == 'holistis/holistis'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Check the links
+        run: node scripts/links-check.mjs
