@@ -64,3 +64,71 @@ test('run fails when the README has no link at all, so a broken extraction canno
   const out = await run({ readme: 'No links here.', known: [], fetchFn: fake({}) })
   assert.equal(out.exit, 2)
 })
+
+// Anchors: the page opens, but the heading it points to may be gone.
+import { headingSlugs, internalAnchors, markdownAnchorTarget, checkAnchors } from './links-check.mjs'
+
+const withText = (pages) => async (url) => {
+  const v = pages[url]
+  if (v === 'throw') throw Object.assign(new Error('boom'), { name: 'TypeError' })
+  if (typeof v === 'string') return { status: 200, text: async () => v }
+  return { status: v ?? 200, text: async () => '' }
+}
+const RAW = 'https://raw.githubusercontent.com/o/r/main/docs/A.md'
+const LINK = 'https://github.com/o/r/blob/main/docs/A.md#checked-by-others-and-what-you-can-check-yourself'
+
+test('headingSlugs follows the GitHub rule: lower case, no punctuation, hyphens, repeated headings numbered', () => {
+  const s = headingSlugs('# Checked by others, and what you can check yourself\n\n## Part one: people (outside)\n\n## Notes\n\n## Notes\n\n```\n# not a heading\n```\n')
+  assert.deepEqual([...s], ['checked-by-others-and-what-you-can-check-yourself', 'part-one-people-outside', 'notes', 'notes-1'])
+})
+
+test('a heading that is a link or has code keeps only its words', () => {
+  assert.deepEqual([...headingSlugs('## [Docs](https://x.test) for `npm`')], ['docs-for-npm'])
+})
+
+test('internalAnchors reads the fragments of in-page links, lower case', () => {
+  assert.deepEqual(internalAnchors('[a](#Fixes-merged) and [b](#x) but not [c](https://x.test/#y)'), ['fixes-merged', 'x'])
+})
+
+test('markdownAnchorTarget accepts only a Markdown file on GitHub with a fragment', () => {
+  assert.equal(markdownAnchorTarget(LINK).raw, RAW)
+  assert.equal(markdownAnchorTarget(LINK).fragment, 'checked-by-others-and-what-you-can-check-yourself')
+  for (const u of ['https://github.com/o/r/blob/main/docs/A.md', 'https://github.com/o/r/blob/main/src/a.mjs#L10', 'https://x.test/A.md#a']) assert.equal(markdownAnchorTarget(u), null, u)
+})
+
+test('planted fault: the heading was renamed, the link still opens, the check goes red', async () => {
+  const fetchFn = withText({ [RAW]: '# Independently checked\n\n## Something else\n' })
+  const out = await run({ readme: `[x](${LINK})`, known: [], fetchFn })
+  assert.equal(out.exit, 1)
+  assert.match(out.report, /Heading anchor that does not exist/)
+})
+
+test('the same link with the heading present is green', async () => {
+  const fetchFn = withText({ [RAW]: '# Title\n\n## Checked by others, and what you can check yourself\n' })
+  const out = await run({ readme: `[x](${LINK})`, known: [], fetchFn })
+  assert.equal(out.exit, 0)
+})
+
+test('planted fault: a link inside this README points to a heading that is not there', async () => {
+  const out = await run({ readme: '# Top\n\n[a](https://x.test/a) [to](#gone)', known: [], fetchFn: withText({}) })
+  assert.equal(out.exit, 1)
+  const ok = await run({ readme: '# Top\n\n[a](https://x.test/a) [to](#top)', known: [], fetchFn: withText({}) })
+  assert.equal(ok.exit, 0)
+})
+
+test('a file that cannot be read is reported as unclear and does not fail the run', async () => {
+  for (const v of [403, 503, 'throw']) {
+    const out = await run({ readme: `[x](${LINK})`, known: [], fetchFn: withText({ [RAW]: v }) })
+    assert.equal(out.exit, 0, String(v))
+    assert.match(out.report, /Anchor could not be read/)
+  }
+})
+
+test('checkAnchors reads each file once even when several links point into it', async () => {
+  let reads = 0
+  const fetchFn = async (url) => { if (url === RAW) reads++; return { status: 200, text: async () => '## A\n## B\n' } }
+  const urls = ['https://github.com/o/r/blob/main/docs/A.md#a', 'https://github.com/o/r/blob/main/docs/A.md#b']
+  const out = await checkAnchors({ readme: '# x', urls, fetchFn })
+  assert.equal(out.problems.length, 0)
+  assert.equal(reads, 1)
+})
