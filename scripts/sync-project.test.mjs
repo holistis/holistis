@@ -55,6 +55,21 @@ test("an issue closed as not planned is skipped, it is not real backlog", () => 
   assert.equal(classify(issue({ state: "closed", state_reason: "not_planned" })), null);
 });
 
+test("a pull request opened by dependabot is skipped, open or merged: maintenance, not building", () => {
+  const bot = { login: "dependabot[bot]", type: "Bot" };
+  assert.equal(classify(issue({ user: bot, pull_request: {} })), null);
+  assert.equal(classify(issue({ user: bot, state: "closed", pull_request: { merged_at: "2026-11-05T00:00:00Z" } })), null);
+});
+
+test("a bot is recognised by its login even when the type field is missing", () => {
+  assert.equal(classify(issue({ user: { login: "renovate[bot]" }, pull_request: {} })), null);
+});
+
+test("planted fault: a human pull request, and an item without any user field, are still classified", () => {
+  assert.equal(classify(issue({ user: { login: "holistis", type: "User" }, pull_request: {} }), { now: NOW }), "Next up");
+  assert.equal(classify(issue({ pull_request: {} }), { now: NOW }), "Next up");
+});
+
 test("an auto-generated Muraqib nightly issue is skipped regardless of state", () => {
   assert.equal(classify(issue({ title: "[Muraqib] Nightly tests failed, 0 test(s) failed." })), null);
   assert.equal(classify(issue({ title: "[Muraqib] Nightly tests failed, 0 test(s) failed.", assignees: [{ login: "holistis" }] }), { now: NOW }), null);

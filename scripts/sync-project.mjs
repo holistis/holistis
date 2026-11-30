@@ -10,6 +10,7 @@
 //   - every other open item is "Next up"
 //   - issues closed as "not planned" (won't fix, duplicate, ...) are skipped entirely,
 //     they are not real backlog and do not belong on the board
+//   - items opened by bots on their own (dependabot and the like) are skipped: maintenance, not building
 //   - auto-generated nightly-test issues ("[Muraqib] ...") are skipped: that is bot noise
 //     about this account's own tooling, not product work
 //
@@ -29,6 +30,8 @@ const PROJECT_NUMBER = 1;
 const BUILDING_WINDOW_DAYS = 7;
 const MAX_NEW_PER_RUN = 20;
 const NOISE_TITLE_RE = /^\[Muraqib\]/;
+// Items opened by a bot on its own (dependency updates and the like) are maintenance, not what is being built.
+const isBot = (issue) => issue.user?.type === "Bot" || /\[bot\]$/i.test(issue.user?.login ?? "");
 
 async function rest(fetchFn, token, path) {
   const res = await fetchFn(`${API}${path}`, {
@@ -132,6 +135,7 @@ async function fetchCandidates(fetchFn, token, repo) {
 // null means: skip this item entirely, it is not board material.
 export function classify(issue, { owner = OWNER, now = Date.now(), windowDays = BUILDING_WINDOW_DAYS } = {}) {
   if (NOISE_TITLE_RE.test(issue.title ?? "")) return null;
+  if (isBot(issue)) return null;
   const isPr = Boolean(issue.pull_request);
   if (issue.state === "closed") {
     const shipped = isPr ? Boolean(issue.pull_request.merged_at) : issue.state_reason === "completed";
