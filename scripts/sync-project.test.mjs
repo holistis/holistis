@@ -62,7 +62,7 @@ test("an auto-generated Muraqib nightly issue is skipped regardless of state", (
 
 // --- plan()/sync(): the board-sync loop against a fake GitHub ---
 
-function fakeBoardFetch({ existingItems = [], issuesByRepo = {} } = {}) {
+function fakeBoardFetch({ existingItems = [], issuesByRepo = {}, pageSize = 100, endless = false, noPageInfo = false } = {}) {
   const PROJECT_ID = "PVT_test";
   const FIELD_ID = "FIELD_status";
   const OPTIONS = { "Next up": "opt-next", "Building now": "opt-building", Shipped: "opt-shipped" };
@@ -76,13 +76,22 @@ function fakeBoardFetch({ existingItems = [], issuesByRepo = {} } = {}) {
     if (u.pathname === "/graphql") {
       const body = JSON.parse(opts.body);
       if (body.query.includes("projectV2(number:")) {
+        // the server hands out the board in pages of pageSize, whatever "first" asks for
+        const start = body.variables.after ? Number(body.variables.after) : 0;
+        const slice = existingItems.slice(start, start + pageSize);
+        const next = start + pageSize;
+        const items = noPageInfo
+          ? { nodes: slice }
+          : endless
+            ? { nodes: slice, pageInfo: { hasNextPage: true, endCursor: String(next) } }
+            : { nodes: slice, pageInfo: { hasNextPage: next < existingItems.length, endCursor: next < existingItems.length ? String(next) : null } };
         return json({
           data: {
             user: {
               projectV2: {
                 id: PROJECT_ID,
                 field: { id: FIELD_ID, options: Object.entries(OPTIONS).map(([name, id]) => ({ id, name })) },
-                items: { nodes: existingItems },
+                items,
               },
             },
           },
@@ -164,6 +173,49 @@ test("more new cards than the safety cap stops the run before writing anything",
   );
   const fetchFn = fakeBoardFetch({ issuesByRepo: { tokenizen: { open, closed: [] } } });
   await assert.rejects(() => plan({ fetchFn, token: "t", root: sandboxRoot() }), /safety cap/);
+});
+
+// --- the board is read page by page (it grew past 100 cards and the first version refused to run) ---
+
+const onBoard = (n, status = "Next up") => ({
+  id: `item-${n}`,
+  content: { url: `https://github.com/holistis/tokenizen/issues/${n}`, state: "OPEN" },
+  fieldValueByName: { name: status },
+});
+
+test("a board of many pages is read completely: a card on the last page is neither re-added nor missed", async () => {
+  const existingItems = Array.from({ length: 7 }, (_, i) => onBoard(i + 1));
+  const fetchFn = fakeBoardFetch({
+    existingItems,
+    pageSize: 3,
+    issuesByRepo: {
+      tokenizen: {
+        // 7 is on the third page, it is closed as completed now so it moves; 99 is genuinely new
+        open: [issue({ html_url: "https://github.com/holistis/tokenizen/issues/99", node_id: "I_99" })],
+        closed: [issue({ html_url: "https://github.com/holistis/tokenizen/issues/7", node_id: "I_7", state: "closed", state_reason: "completed", closed_at: "2026-11-05T00:00:00Z" })],
+      },
+    },
+  });
+  const r = await plan({ fetchFn, token: "t", root: sandboxRoot() });
+  assert.equal(r.board.byUrl.size, 7);
+  assert.deepEqual(r.add.map((a) => a.url), ["https://github.com/holistis/tokenizen/issues/99"]);
+  assert.deepEqual(r.move.map((m) => [m.url.split("/").pop(), m.to]), [["7", "Shipped"]]);
+});
+
+test("a board of more than one page of 100 is read completely with the real page size", async () => {
+  const existingItems = Array.from({ length: 232 }, (_, i) => onBoard(i + 1));
+  const r = await plan({ fetchFn: fakeBoardFetch({ existingItems }), token: "t", root: sandboxRoot() });
+  assert.equal(r.board.byUrl.size, 232);
+});
+
+test("planted fault: a board that never stops giving pages fails closed instead of looping or trusting a partial list", async () => {
+  const fetchFn = fakeBoardFetch({ existingItems: Array.from({ length: 4 }, (_, i) => onBoard(i + 1)), pageSize: 2, endless: true });
+  await assert.rejects(() => plan({ fetchFn, token: "t", root: sandboxRoot() }), /refusing to work from a partial list/);
+});
+
+test("planted fault: an answer without pageInfo is not trusted", async () => {
+  const fetchFn = fakeBoardFetch({ existingItems: [onBoard(1)], noPageInfo: true });
+  await assert.rejects(() => plan({ fetchFn, token: "t", root: sandboxRoot() }), /without pageInfo/);
 });
 
 test("sync without a token refuses outright", async () => {

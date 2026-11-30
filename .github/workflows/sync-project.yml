@@ -39,7 +39,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.PROJECTS_TOKEN }}
         run: |
           if [ -z "$GITHUB_TOKEN" ]; then
-            echo "PROJECTS_TOKEN secret is not set yet, skipping. The default GITHUB_TOKEN cannot write to a user-level Project (v2), so this step needs a personal access token with the 'project' scope added as a repository secret named PROJECTS_TOKEN."
-            exit 0
+            echo "::error::PROJECTS_TOKEN is missing or empty, so the board is NOT being synced. The default GITHUB_TOKEN cannot write to a user-level Project (v2): add a classic personal access token with only the 'project' scope as a repository secret named PROJECTS_TOKEN. A quiet green run here would hide that the board has stopped, so this run fails on purpose."
+            exit 1
           fi
           node scripts/sync-project.mjs

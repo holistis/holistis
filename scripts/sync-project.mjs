@@ -59,16 +59,26 @@ async function gql(fetchFn, token, query, variables) {
   return json.data;
 }
 
+// The board is read page by page. A page that says it has a next page but gives no cursor, or a board that is
+// still not finished after MAX_PAGES pages, stops the run: the script never works from a list it cannot trust.
+const MAX_PAGES = 30;
+
 async function loadProject(fetchFn, token) {
-  const data = await gql(
-    fetchFn,
-    token,
-    `query($login:String!,$number:Int!){
+  let project = null;
+  const nodes = [];
+  let after = null;
+  let finished = false;
+  for (let page = 0; page < MAX_PAGES && !finished; page++) {
+    const data = await gql(
+      fetchFn,
+      token,
+      `query($login:String!,$number:Int!,$after:String){
       user(login:$login){
         projectV2(number:$number){
           id
           field(name:"Status"){ ... on ProjectV2SingleSelectField { id options { id name } } }
-          items(first:100){
+          items(first:100, after:$after){
+            pageInfo{ hasNextPage endCursor }
             nodes{
               id
               content{
@@ -81,11 +91,20 @@ async function loadProject(fetchFn, token) {
         }
       }
     }`,
-    { login: OWNER, number: PROJECT_NUMBER },
-  );
-  const project = data.user?.projectV2;
-  if (!project) throw new Error("project not found");
-  if (project.items.nodes.length >= 100) throw new Error("project has 100+ items, pagination is needed before this script can trust the list");
+      { login: OWNER, number: PROJECT_NUMBER, after },
+    );
+    const p = data.user?.projectV2;
+    if (!p) throw new Error("project not found");
+    project = project ?? p;
+    nodes.push(...(p.items.nodes ?? []));
+    const info = p.items.pageInfo;
+    if (!info) throw new Error("project items came without pageInfo, so the list cannot be trusted");
+    if (!info.hasNextPage) finished = true;
+    else if (!info.endCursor) throw new Error("project items say there is a next page but give no cursor");
+    else after = info.endCursor;
+  }
+  if (!finished) throw new Error(`project has more than ${MAX_PAGES} pages of items, refusing to work from a partial list`);
+  project = { ...project, items: { nodes } };
   const status = project.field;
   const options = Object.fromEntries(status.options.map((o) => [o.name, o.id]));
   for (const needed of ["Next up", "Building now", "Shipped"]) {
