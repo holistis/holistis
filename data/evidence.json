@@ -152,11 +152,19 @@
   },
   "projects": [
     {
+      "name": "postmortems",
+      "url": "https://github.com/holistis/postmortems",
+      "description": "Short technical postmortems: what looked right, what turned out wrong",
+      "homepage": null,
+      "updated": "2026-12-01",
+      "release": null
+    },
+    {
       "name": "agent-receipt-verify",
       "url": "https://github.com/holistis/agent-receipt-verify",
       "description": "MCP server and library for independent verification of agent payment and outcome receipts. Written against the published specs, tested against the protocol authors'...",
       "homepage": null,
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "release": {
         "tag": "v0.2.1",
         "date": "2026-10-17",
@@ -249,14 +257,6 @@
       "description": "Keeps Claude Code session memory lean by rotating session logs between hot and cold storage. Cuts token cost at session start by 60-80%.",
       "homepage": null,
       "updated": "2026-11-28",
-      "release": null
-    },
-    {
-      "name": "postmortems",
-      "url": "https://github.com/holistis/postmortems",
-      "description": "Short technical postmortems: what looked right, what turned out wrong",
-      "homepage": null,
-      "updated": "2026-11-08",
       "release": null
     }
   ]
