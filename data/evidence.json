@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 654
+    "mergedPrs": 655
   },
   "upstream": {
     "mergedPrs": 36,
@@ -148,7 +148,7 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 618
+    "mergedPrs": 619
   },
   "projects": [
     {
