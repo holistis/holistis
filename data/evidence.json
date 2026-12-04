@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 674
+    "mergedPrs": 678
   },
   "upstream": {
     "mergedPrs": 36,
@@ -100,9 +100,16 @@
         "mergedAt": "2026-11-13"
       }
     ],
-    "sent": 147,
-    "open": 49,
+    "sent": 148,
+    "open": 50,
     "openLatest": [
+      {
+        "repo": "w3c/vc-di-quantum-resistant",
+        "number": 54,
+        "title": "Editorial: two one-word fixes (secret key bytes, SLH-DSA family)",
+        "url": "https://github.com/w3c/vc-di-quantum-resistant/pull/54",
+        "openedAt": "2026-12-04"
+      },
       {
         "repo": "usekaneo/kaneo",
         "number": 2277,
@@ -137,20 +144,25 @@
         "title": "io: strip ANSI/control characters from confirm_ask subject before display",
         "url": "https://github.com/Aider-AI/aider/pull/5981",
         "openedAt": "2026-11-14"
-      },
-      {
-        "repo": "kspark-prj/spring-mcp-gateway",
-        "number": 5,
-        "title": "fix: enforce per-key tool and server permissions in tools/call, resources, and prompts",
-        "url": "https://github.com/kspark-prj/spring-mcp-gateway/pull/5",
-        "openedAt": "2026-11-14"
       }
     ]
   },
   "ownRepos": {
-    "mergedPrs": 638
+    "mergedPrs": 642
   },
   "projects": [
+    {
+      "name": "agent-receipt-verify",
+      "url": "https://github.com/holistis/agent-receipt-verify",
+      "description": "MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors.",
+      "homepage": null,
+      "updated": "2026-12-04",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-10-17",
+        "url": "https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1"
+      }
+    },
     {
       "name": "tokenizen",
       "url": "https://github.com/holistis/tokenizen",
@@ -161,18 +173,6 @@
         "tag": "v0.5.0",
         "date": "2026-09-06",
         "url": "https://github.com/holistis/tokenizen/releases/tag/v0.5.0"
-      }
-    },
-    {
-      "name": "agent-receipt-verify",
-      "url": "https://github.com/holistis/agent-receipt-verify",
-      "description": "MCP server and library for independent verification of agent payment and outcome receipts. Written against the published specs, tested against the protocol authors'...",
-      "homepage": null,
-      "updated": "2026-12-04",
-      "release": {
-        "tag": "v0.2.1",
-        "date": "2026-10-17",
-        "url": "https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1"
       }
     },
     {
