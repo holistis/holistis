@@ -104,7 +104,9 @@ I check GitHub Actions workflows in popular open-source AI-agent frameworks for 
 - `github/request-marketplace-action`: an unquoted shell variable in a self-hosted-runner workflow allowed argument injection into a git clone call next to a live privileged token. Reported through GitHub's private vulnerability disclosure process, severity High, credited as reporter (accepted), fix verified live in the current code. The advisory itself is not yet public, so there is no link.
 
 <details>
-<summary>Open pull requests and issues from the same sweep</summary>
+<summary>Pull requests and issues from the same sweep, none of them merged</summary>
+
+State on 4 December 2026: all 9 pull requests were closed without being merged. Of the 5 issues, 3 are still open and 2 were closed as completed.
 
 Pull requests: [autogen](https://github.com/microsoft/autogen/pull/8205), [semantic-kernel](https://github.com/microsoft/semantic-kernel/pull/14397), [letta-code](https://github.com/letta-ai/letta-code/pull/4279), [adk-python](https://github.com/google/adk-python/pull/7052), [smolagents](https://github.com/huggingface/smolagents/pull/2770), [promptflow](https://github.com/microsoft/promptflow/pull/4221), [langflow](https://github.com/langflow-ai/langflow/pull/14982), [E2B](https://github.com/e2b-dev/E2B/pull/1846), [griptape](https://github.com/griptape-ai/griptape/pull/2307).
 
@@ -116,7 +118,7 @@ Issues: [mem0](https://github.com/mem0ai/mem0/issues/7260), [camel](https://gith
 
 Published by the maintainers and checkable on each page. I am credited as reporter on all of them.
 
-- [pydantic-ai](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-gm2p-369w-rcgv): severity Medium (CVSS 6.5), published 25 November 2026, fixed in 2.74.0, CVE-2026-136642. Realtime session spans recorded ElevenLabs Agents credentials in full when tracing was on.
+- [pydantic-ai](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-gm2p-369w-rcgv): severity Low (CVSS 2.7, as the maintainers set it on 25 November 2026), published 25 November 2026, fixed in 2.74.0, no CVE id. An earlier version of this page said Medium with a CVE; that was wrong and is corrected on 4 December 2026. Realtime session spans recorded ElevenLabs Agents credentials in full when tracing was on.
 - [nginx-ui](https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-qpxq-mr8m-wcf2): severity High, published 22 October 2026, fixed in 2.9.0. A follow-up to an earlier advisory: the one-time-password step-up was missing on the system restart, the core-upgrade websocket and the upstream socket update.
 - [pymc-marketing](https://github.com/pymc-labs/pymc-marketing/security/advisories/GHSA-72xh-gfpr-v9hx): severity High, published 10 September 2026, described above.
 - [langroid](https://github.com/langroid/langroid/security/advisories/GHSA-599m-2rw9-c28w): severity Low, published 21 November 2026, fixed in 0.70.3. Text from retrieved documents was re-parsed as terminal markup in debug output.
