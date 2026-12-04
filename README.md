@@ -131,17 +131,7 @@ What I can do for a team, each with public examples above:
 - Review how an AI-agent framework handles secrets and terminal output: keys in logs or in files the tool writes, and control characters in what a model prints.
 - Review GitHub Actions workflows for secret leaks and for checks that fail open.
 
-The security findings above were found on my own initiative, in passing.
-
-### Prices
-
-The test cases, the checkers and the first public reading of a format stay free. What a team can pay for is a private check of its own work, done on a date I name:
-
-- Pre-launch check, from EUR 1,500. Before you publish a format, a verifier or a receipt scheme: I read it from the text alone, plant plausible mistakes to see whether your vectors catch them, and give you a written report that names the date and the exact version I checked. I plan 3 to 5 working days and include one retest within 60 days.
-- Retest after a new version, from EUR 300. The same checks on your new version, and a short list of what changed. I plan 1 to 2 working days.
-- Weekly watch, from EUR 99 a month. The same checks on your latest release or live address every week, with a one-line note.
-
-A paid report starts with a line saying who ordered and paid for it, and that line stays on it wherever it is shared. I never call it independent, and payment does not buy a better result. I agree the price in writing before I start. Invoices come from AO Services, KvK 86816632. Payment in euro, dollar or crypto, prices exclude VAT where it applies. Email info@tokenizen.nl.
+The security findings above were found on my own initiative, in passing. Email info@tokenizen.nl.
 
 ## All projects
 
