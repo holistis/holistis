@@ -35,8 +35,8 @@ A claim that only I make is the weakest kind. These are cases where someone else
 | PQSafe (rayc0) | Ran the 11 accept cases of our post-quantum receipt vectors on another machine and runtime (macOS, Node 25.8.1). It is the same verifier as ours, so it is a reproduction and not a second verifier, and the 42 reject cases were not part of the run. Listed in our outside-runs log with their agreement | [outside runs log](https://github.com/holistis/pq-receipt-vectors/blob/6f6ed34/docs/OUTSIDE-RUNS.md), [their report](https://github.com/PQSafe/pqsafe/blob/8093701457763cfd7faa73ca0481ba15e8723010/docs/interop/2026-12-04-receipt-verifier-run.md) |
 | Jay Panchal (hil-attest) | Opened two issues from my reading of his in-toto test-result mapping and released 0.2.0 the next morning, with an option that keeps skipped tests out of all three lists and the divergence documented | [issue 1](https://github.com/jay28panchal/hil-attest/issues/1), [release 0.2.0](https://github.com/jay28panchal/hil-attest/releases/tag/v0.2.0) |
 | Nirium maintainers | Fixed a fail-open case I reported in their verify Action, credit me in two pull requests, and run 21 of my test cases in their own CI on every change | [pull request 398](https://github.com/nirium-protocol/nirium/pull/398) |
-| NSPG13 | Recomputed our known-answer receipt vector with a second library, then rechecked our checker at the pinned commit and found a missing-input case that wrongly passed. We fixed it and posted the new revision on that pull request | [x402 pull request 4215](https://github.com/x402-foundation/x402/pull/4215#issuecomment-7046859777) |
-| jrosgren (Polkulab) | Wrote a signed pre-payment record format for x402. I built an independent reader from his spec and found a line-ending bug in his published key hash, which he fixed and credited. He then cross-ran my vectors and published the run | [changelog](https://github.com/jrosgren/x402-decision-record/blob/main/CHANGELOG.md), [cross-run](https://github.com/jrosgren/x402-decision-record/tree/250813bdd6196aa0f9fa63076981d8c28d4adccd/crossruns/holistis-2026-11-24) |
+| NSPG13 | Recomputed our known-answer receipt vector with a second library, then rechecked our checker at the pinned commit and found a missing-input case that wrongly passed. We fixed it and posted the new revision on that pull request | [their recomputation](https://github.com/x402-foundation/x402/pull/4215#issuecomment-7046859777), [the missing-input finding](https://github.com/x402-foundation/x402/pull/4215#issuecomment-7139617534) |
+| jrosgren (Polkulab) | Wrote a signed pre-payment record format for x402. I built a second reader from his spec and found a line-ending bug in his published key hash, which he fixed and credited. He then cross-ran my vectors and published the run | [changelog](https://github.com/jrosgren/x402-decision-record/blob/main/CHANGELOG.md), [cross-run](https://github.com/jrosgren/x402-decision-record/tree/250813bdd6196aa0f9fa63076981d8c28d4adccd/crossruns/holistis-2026-11-24) |
 | ruiruii (sycee) | Wrote a spec for refusal records and asked me to read her section 15 vectors from the text alone. My reader disagreed on 4 of 25 files, all four were fixes to her text, and her README credits the reading | [my report](https://github.com/holistis/agent-receipt-verify/tree/main/research/sycee-section-15-third-reader), [sycee](https://github.com/ruiruii/sycee) |
 | goun7 | Wrote a clean-room Python verifier from our spec. It matched all 7 test vectors and now runs on every push in Tamga | [comment](https://github.com/x402-foundation/x402/issues/2887#issuecomment-5687398497) |
 | StelarDigital | Ran the metered vector against their own code, 12 of 12 green | [comment](https://github.com/x402-foundation/x402/issues/2833#issuecomment-5680708467) |
@@ -131,7 +131,17 @@ What I can do for a team, each with public examples above:
 - Review how an AI-agent framework handles secrets and terminal output: keys in logs or in files the tool writes, and control characters in what a model prints.
 - Review GitHub Actions workflows for secret leaks and for checks that fail open.
 
-The security findings above were found on my own initiative, in passing. Email info@tokenizen.nl.
+The security findings above were found on my own initiative, in passing.
+
+### Prices
+
+The test cases, the checkers and the first public reading of a format stay free. What a team can pay for is a private check of its own work, done on a date I name:
+
+- Pre-launch check, from EUR 1,500. Before you publish a format, a verifier or a receipt scheme: I read it from the text alone, plant plausible mistakes to see whether your vectors catch them, and give you a written report that names the date and the exact version I checked. I plan 3 to 5 working days and include one retest within 60 days.
+- Retest after a new version, from EUR 300. The same checks on your new version, and a short list of what changed. I plan 1 to 2 working days.
+- Weekly watch, from EUR 99 a month. The same checks on your latest release or live address every week, with a one-line note.
+
+A paid report starts with a line saying who ordered and paid for it, and that line stays on it wherever it is shared. I never call it independent, and payment does not buy a better result. I agree the price in writing before I start. Invoices come from AO Services, KvK 86816632. Payment in euro, dollar or crypto, prices exclude VAT where it applies. Email info@tokenizen.nl.
 
 ## All projects
 
