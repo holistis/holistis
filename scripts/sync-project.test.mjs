@@ -8,6 +8,11 @@ import { repo as makeRepo, FEATURED } from "./fixtures.mjs";
 
 const NOW = new Date("2026-11-10T12:00:00Z").getTime();
 
+// fetchCandidates keeps a closed item only if it closed within 30 days of the REAL clock, so a
+// fixture that must survive that filter has to be dated relative to now, never to a fixed day
+// (a fixed 2026-11-05 aged out on 5 December and turned the scheduled run red every half hour).
+const daysAgo = (n) => new Date(Date.now() - n * 24 * 60 * 60 * 1000).toISOString();
+
 function sandboxRoot() {
   const root = mkdtempSync(join(tmpdir(), "project-sync-"));
   mkdirSync(join(root, "data"));
@@ -154,13 +159,25 @@ test("an item already on the board that is now merged moves to Shipped", async (
   const fetchFn = fakeBoardFetch({
     existingItems: [{ id: "item-existing", content: { url, state: "open" }, fieldValueByName: { name: "Next up" } }],
     issuesByRepo: {
-      tokenizen: { open: [], closed: [issue({ html_url: url, pull_request: { merged_at: "2026-11-05T00:00:00Z" }, state: "closed", closed_at: "2026-11-05T00:00:00Z" })] },
+      tokenizen: { open: [], closed: [issue({ html_url: url, pull_request: { merged_at: daysAgo(5) }, state: "closed", closed_at: daysAgo(5) })] },
     },
   });
   const r = await plan({ fetchFn, token: "t", root: sandboxRoot() });
   assert.equal(r.add.length, 0);
   assert.equal(r.move.length, 1);
   assert.equal(r.move[0].to, "Shipped");
+});
+
+test("planted fault: an item closed more than 30 days ago is not picked up, so the window itself is tested", async () => {
+  const url = "https://github.com/holistis/tokenizen/pull/9";
+  const fetchFn = fakeBoardFetch({
+    existingItems: [{ id: "item-existing", content: { url, state: "open" }, fieldValueByName: { name: "Next up" } }],
+    issuesByRepo: {
+      tokenizen: { open: [], closed: [issue({ html_url: url, pull_request: { merged_at: daysAgo(45) }, state: "closed", closed_at: daysAgo(45) })] },
+    },
+  });
+  const r = await plan({ fetchFn, token: "t", root: sandboxRoot() });
+  assert.equal(r.move.length, 0);
 });
 
 test("an item already Shipped never moves again, even if it would reclassify", async () => {
@@ -207,7 +224,7 @@ test("a board of many pages is read completely: a card on the last page is neith
       tokenizen: {
         // 7 is on the third page, it is closed as completed now so it moves; 99 is genuinely new
         open: [issue({ html_url: "https://github.com/holistis/tokenizen/issues/99", node_id: "I_99" })],
-        closed: [issue({ html_url: "https://github.com/holistis/tokenizen/issues/7", node_id: "I_7", state: "closed", state_reason: "completed", closed_at: "2026-11-05T00:00:00Z" })],
+        closed: [issue({ html_url: "https://github.com/holistis/tokenizen/issues/7", node_id: "I_7", state: "closed", state_reason: "completed", closed_at: daysAgo(5) })],
       },
     },
   });
