@@ -1,0 +1,33 @@
+name: Clock ahead
+
+# Runs the same tests as the scheduled jobs with the clock moved 45 and 400 days ahead.
+# A test that ties a fixed date to the real clock fails here weeks before it would fail on a scheduled run.
+# It changes nothing in the repository and has no write access.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 5 * * 1"
+
+permissions: {}
+
+jobs:
+  clock-ahead:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        days: [45, 400]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Tests with the clock ${{ matrix.days }} days ahead
+        env:
+          KLOK_DAYS: ${{ matrix.days }}
+          NODE_OPTIONS: --import ./scripts/klok-vooruit.mjs
+        run: node --test scripts/*.test.mjs
