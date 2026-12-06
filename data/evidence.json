@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 696
+    "mergedPrs": 698
   },
   "upstream": {
     "mergedPrs": 36,
@@ -148,9 +148,21 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 660
+    "mergedPrs": 662
   },
   "projects": [
+    {
+      "name": "agent-receipt-verify",
+      "url": "https://github.com/holistis/agent-receipt-verify",
+      "description": "MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors.",
+      "homepage": null,
+      "updated": "2026-12-06",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-10-17",
+        "url": "https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1"
+      }
+    },
     {
       "name": "tokenizen",
       "url": "https://github.com/holistis/tokenizen",
@@ -238,18 +250,6 @@
       "homepage": null,
       "updated": "2026-12-05",
       "release": null
-    },
-    {
-      "name": "agent-receipt-verify",
-      "url": "https://github.com/holistis/agent-receipt-verify",
-      "description": "MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors.",
-      "homepage": null,
-      "updated": "2026-12-04",
-      "release": {
-        "tag": "v0.2.1",
-        "date": "2026-10-17",
-        "url": "https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1"
-      }
     },
     {
       "name": "postmortems",
