@@ -184,4 +184,4 @@ Platform: [tokenizen.nl](https://tokenizen.nl)
 Live roadmap: [Building in public](https://github.com/users/holistis/projects/1)
 Contact: info@tokenizen.nl
 
-<a href="https://www.bestpractices.dev/projects/17511"><img src="./assets/openssf-best-practices.svg" width="64" height="64" align="middle" alt="OpenSSF Best Practices logo" /></a>&nbsp;&nbsp;<a href="https://www.bestpractices.dev/projects/17511"><b>Badge level for project 17511 is passing</b></a>
+<a href="https://www.bestpractices.dev/projects/17511"><img src="./assets/openssf-best-practices.svg" width="64" height="64" align="middle" alt="OpenSSF Best Practices logo" /></a>&nbsp;&nbsp;<a href="https://www.bestpractices.dev/projects/17511"><b>Badge level for project Tokenizen (17511) is passing</b></a>
