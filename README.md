@@ -47,6 +47,8 @@ A claim that only I make is the weakest kind. These are cases where someone else
 
 More, such as a draft ERC-8004 convention that reuses our metered delivery block and two projects built on our claim format: [all the evidence](https://github.com/holistis/tokenizen/blob/main/packages/capacity-attest/README.md#checked-by-others-and-what-you-can-check-yourself).
 
+I also compare formats in public: my crosswalk of x402 receipt terms against the trust levels and claim statuses of OWASP Agentic-Evidence, posted with a disclosure that I maintain one of the tools in this area ([first comment](https://github.com/OWASP/Agentic-Evidence/issues/34#issuecomment-7390753531), [follow-up](https://github.com/OWASP/Agentic-Evidence/issues/34#issuecomment-7411288213)), and a table of which x402 receipt proposals a stranger can check ([x402-receipt-matrix](https://github.com/holistis/x402-receipt-matrix)).
+
 How I read other people's work: from the text only, with plausible mistakes planted to see whether the test vectors catch them. In the sycee reading I planted 21, and 15 passed every vector, and the author added vectors that catch them. I also measured our canonical JSON function against another project's byte corpus ([pull request 132](https://github.com/holistis/agent-receipt-verify/pull/132)).
 
 ## What I am building now
@@ -118,6 +120,7 @@ Issues: [mem0](https://github.com/mem0ai/mem0/issues/7260), [camel](https://gith
 
 Published by the maintainers and checkable on each page. I am credited as reporter on all of them.
 
+- [CVE-2026-92440](https://vulnogram.org/seaview/?CVE-2026-92440) (Kong Gateway Enterprise and Kong AI Gateway): severity High, published by the vendor on 30 November 2026, with me credited as finder (holistis) in the CVE record. A routing bug that was already known as a reliability problem lets a request skip the authentication and authorization plugins of the route it was meant for, when route_match_calculation is `original` (the default) with the traditional_compatible or expressions router. The vendor names `strict` as the setting that resolves it.
 - [pydantic-ai](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-gm2p-369w-rcgv): severity Low (CVSS 2.7, as the maintainers set it on 25 November 2026), published 25 November 2026, fixed in 2.74.0, no CVE id. An earlier version of this page said Medium with a CVE; that was wrong and is corrected on 4 December 2026. Realtime session spans recorded ElevenLabs Agents credentials in full when tracing was on.
 - [nginx-ui](https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-qpxq-mr8m-wcf2): severity High, published 22 October 2026, fixed in 2.9.0. A follow-up to an earlier advisory: the one-time-password step-up was missing on the system restart, the core-upgrade websocket and the upstream socket update.
 - [pymc-marketing](https://github.com/pymc-labs/pymc-marketing/security/advisories/GHSA-72xh-gfpr-v9hx): severity High, published 10 September 2026, described above.
