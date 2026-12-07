@@ -1,6 +1,6 @@
 <!-- profile:hero:start -->
 <div align="center">
-<img src="./assets/hero.svg?v=ce8628f1" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The merged pull request counts are taken from GitHub and written out below." />
+<img src="./assets/hero.svg?v=dab67148" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The merged pull request counts are taken from GitHub and written out below." />
 </div>
 <!-- profile:hero:end -->
 
@@ -13,7 +13,7 @@ Open to roles and freelance work in AI agent infrastructure and orchestration, p
 <!-- profile:summary:start -->
 I direct AI agents to do real engineering work: research a problem, build the fix, verify it holds, and ship it.
 
-[709 pull requests merged](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests): 673 in my own repositories, where the tools below live, and [36 in other people's projects](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+is%3Apublic&type=pullrequests) across 23 projects, [11 of them bug fixes](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+fix+in%3Atitle+is%3Apublic&type=pullrequests).
+[710 pull requests merged](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests): 673 in my own repositories, where the tools below live, and [37 in other people's projects](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+is%3Apublic&type=pullrequests) across 24 projects, [12 of them bug fixes](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+fix+in%3Atitle+is%3Apublic&type=pullrequests).
 
 <sub>Counted from public GitHub data on 2026-12-07.</sub>
 <!-- profile:summary:end -->
@@ -74,21 +74,21 @@ How I read other people's work: from the text only, with plausible mistakes plan
 <!-- profile:merged:start -->
 Latest changes merged by other maintainers, of any kind, newest first:
 
+- 2026-12-07 [w3c/vc-di-quantum-resistant#54](https://github.com/w3c/vc-di-quantum-resistant/pull/54) Editorial: two one-word fixes (secret key bytes, SLH-DSA family)
 - 2026-11-25 [puppeteer/puppeteer#15804](https://github.com/puppeteer/puppeteer/pull/15804) fix: honor an already aborted signal in waitForFileChooser() and waitForDevicePrompt()
 - 2026-11-21 [accensa/x402-facilitator-stellar#654](https://github.com/accensa/x402-facilitator-stellar/pull/654) POST /settle replays a cached success for an Idempotency-Key reused with a different payTo/asset/amount
 - 2026-11-18 [paidmcp/directory#21](https://github.com/paidmcp/directory/pull/21) Add listing: Bug Bounty Intelligence, USDC, Base
 - 2026-11-17 [puppeteer/puppeteer#15802](https://github.com/puppeteer/puppeteer/pull/15802) fix: keep equals signs in the --user-data-dir value
-- 2026-11-13 [puppeteer/puppeteer#15790](https://github.com/puppeteer/puppeteer/pull/15790) fix(cdp): delete cookies from the page partition for default port pages
 <!-- profile:merged:end -->
 
 <!-- profile:fixes:start -->
 Bug fixes merged by other maintainers, newest first:
 
+- 2026-12-07 [w3c/vc-di-quantum-resistant#54](https://github.com/w3c/vc-di-quantum-resistant/pull/54) Editorial: two one-word fixes (secret key bytes, SLH-DSA family)
 - 2026-11-25 [puppeteer/puppeteer#15804](https://github.com/puppeteer/puppeteer/pull/15804) fix: honor an already aborted signal in waitForFileChooser() and waitForDevicePrompt()
 - 2026-11-17 [puppeteer/puppeteer#15802](https://github.com/puppeteer/puppeteer/pull/15802) fix: keep equals signs in the --user-data-dir value
 - 2026-11-13 [puppeteer/puppeteer#15790](https://github.com/puppeteer/puppeteer/pull/15790) fix(cdp): delete cookies from the page partition for default port pages
 - 2026-11-12 [puppeteer/puppeteer#15792](https://github.com/puppeteer/puppeteer/pull/15792) fix: reject immediately when the AbortSignal is already aborted
-- 2026-11-12 [puppeteer/puppeteer#15791](https://github.com/puppeteer/puppeteer/pull/15791) fix: use RAF polling for P selectors with pseudo classes
 <!-- profile:fixes:end -->
 
 <sub>The numbers, the two lists above and the project list below refresh on their own from public GitHub data, see [data/evidence.json](data/evidence.json). The links on this page, and the headings they point to, are checked every day by [a workflow](scripts/links-check.mjs).</sub>

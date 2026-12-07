@@ -11,13 +11,14 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 709
+    "mergedPrs": 710
   },
   "upstream": {
-    "mergedPrs": 36,
-    "projects": 23,
-    "bugFixes": 11,
+    "mergedPrs": 37,
+    "projects": 24,
+    "bugFixes": 12,
     "bugFixProjects": [
+      "w3c",
       "puppeteer",
       "autoharness",
       "x402",
@@ -27,6 +28,13 @@
       "windmill"
     ],
     "latestFixes": [
+      {
+        "repo": "w3c/vc-di-quantum-resistant",
+        "number": 54,
+        "title": "Editorial: two one-word fixes (secret key bytes, SLH-DSA family)",
+        "url": "https://github.com/w3c/vc-di-quantum-resistant/pull/54",
+        "mergedAt": "2026-12-07"
+      },
       {
         "repo": "puppeteer/puppeteer",
         "number": 15804,
@@ -54,16 +62,16 @@
         "title": "fix: reject immediately when the AbortSignal is already aborted",
         "url": "https://github.com/puppeteer/puppeteer/pull/15792",
         "mergedAt": "2026-11-12"
-      },
-      {
-        "repo": "puppeteer/puppeteer",
-        "number": 15791,
-        "title": "fix: use RAF polling for P selectors with pseudo classes",
-        "url": "https://github.com/puppeteer/puppeteer/pull/15791",
-        "mergedAt": "2026-11-12"
       }
     ],
     "latestMerged": [
+      {
+        "repo": "w3c/vc-di-quantum-resistant",
+        "number": 54,
+        "title": "Editorial: two one-word fixes (secret key bytes, SLH-DSA family)",
+        "url": "https://github.com/w3c/vc-di-quantum-resistant/pull/54",
+        "mergedAt": "2026-12-07"
+      },
       {
         "repo": "puppeteer/puppeteer",
         "number": 15804,
@@ -91,25 +99,11 @@
         "title": "fix: keep equals signs in the --user-data-dir value",
         "url": "https://github.com/puppeteer/puppeteer/pull/15802",
         "mergedAt": "2026-11-17"
-      },
-      {
-        "repo": "puppeteer/puppeteer",
-        "number": 15790,
-        "title": "fix(cdp): delete cookies from the page partition for default port pages",
-        "url": "https://github.com/puppeteer/puppeteer/pull/15790",
-        "mergedAt": "2026-11-13"
       }
     ],
     "sent": 148,
-    "open": 50,
+    "open": 49,
     "openLatest": [
-      {
-        "repo": "w3c/vc-di-quantum-resistant",
-        "number": 54,
-        "title": "Editorial: two one-word fixes (secret key bytes, SLH-DSA family)",
-        "url": "https://github.com/w3c/vc-di-quantum-resistant/pull/54",
-        "openedAt": "2026-12-04"
-      },
       {
         "repo": "usekaneo/kaneo",
         "number": 2277,
@@ -143,6 +137,13 @@
         "number": 5981,
         "title": "io: strip ANSI/control characters from confirm_ask subject before display",
         "url": "https://github.com/Aider-AI/aider/pull/5981",
+        "openedAt": "2026-11-14"
+      },
+      {
+        "repo": "kspark-prj/spring-mcp-gateway",
+        "number": 5,
+        "title": "fix: enforce per-key tool and server permissions in tools/call, resources, and prompts",
+        "url": "https://github.com/kspark-prj/spring-mcp-gateway/pull/5",
         "openedAt": "2026-11-14"
       }
     ]
