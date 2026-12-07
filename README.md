@@ -10,8 +10,6 @@ I build and test the tools that check whether AI agents, payments and software d
 
 Open to roles and freelance work in AI agent infrastructure and orchestration, plus CI/CD supply-chain security and AI-agent hardening. Email info@tokenizen.nl
 
-<a href="https://www.bestpractices.dev/projects/17511"><img src="./assets/openssf-best-practices.svg" width="64" height="64" align="middle" alt="OpenSSF Best Practices logo" /></a>&nbsp;&nbsp;<a href="https://www.bestpractices.dev/projects/17511"><b>Badge level for project 17511 is passing</b></a>
-
 <!-- profile:summary:start -->
 I direct AI agents to do real engineering work: research a problem, build the fix, verify it holds, and ship it.
 
@@ -185,3 +183,5 @@ Runs on its own automation: [muraqib](https://github.com/holistis/muraqib) watch
 Platform: [tokenizen.nl](https://tokenizen.nl)
 Live roadmap: [Building in public](https://github.com/users/holistis/projects/1)
 Contact: info@tokenizen.nl
+
+<a href="https://www.bestpractices.dev/projects/17511"><img src="./assets/openssf-best-practices.svg" width="64" height="64" align="middle" alt="OpenSSF Best Practices logo" /></a>&nbsp;&nbsp;<a href="https://www.bestpractices.dev/projects/17511"><b>Badge level for project 17511 is passing</b></a>
