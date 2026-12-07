@@ -10,9 +10,7 @@ I build and test the tools that check whether AI agents, payments and software d
 
 Open to roles and freelance work in AI agent infrastructure and orchestration, plus CI/CD supply-chain security and AI-agent hardening. Email info@tokenizen.nl
 
-[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17511/badge)](https://www.bestpractices.dev/projects/17511)
-
-<sub>[tokenizen](https://github.com/holistis/tokenizen) holds the OpenSSF Best Practices passing badge since 5 December 2026. It is a checklist I filled in myself, not a review by others, and two criteria are marked not met.</sub>
+<a href="https://www.bestpractices.dev/projects/17511"><img src="./assets/openssf-best-practices.svg" width="64" height="64" align="middle" alt="OpenSSF Best Practices logo" /></a>&nbsp;&nbsp;<a href="https://www.bestpractices.dev/projects/17511"><b>Badge level for project 17511 is passing</b></a>
 
 <!-- profile:summary:start -->
 I direct AI agents to do real engineering work: research a problem, build the fix, verify it holds, and ship it.
