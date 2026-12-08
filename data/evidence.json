@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 714
+    "mergedPrs": 715
   },
   "upstream": {
     "mergedPrs": 37,
@@ -149,7 +149,7 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 677
+    "mergedPrs": 678
   },
   "projects": [
     {
@@ -157,7 +157,7 @@
       "url": "https://github.com/holistis/agent-receipt-verify",
       "description": "MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors.",
       "homepage": null,
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "release": {
         "tag": "v0.2.1",
         "date": "2026-10-17",
