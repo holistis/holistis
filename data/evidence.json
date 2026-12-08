@@ -101,9 +101,16 @@
         "mergedAt": "2026-11-17"
       }
     ],
-    "sent": 148,
-    "open": 49,
+    "sent": 149,
+    "open": 50,
     "openLatest": [
+      {
+        "repo": "nolabs-ai/nono",
+        "number": 2433,
+        "title": "fix(proxy,cli): recognise bracketed and host:port IPv6 loopback addresses",
+        "url": "https://github.com/nolabs-ai/nono/pull/2433",
+        "openedAt": "2026-12-08"
+      },
       {
         "repo": "usekaneo/kaneo",
         "number": 2277,
@@ -137,13 +144,6 @@
         "number": 5981,
         "title": "io: strip ANSI/control characters from confirm_ask subject before display",
         "url": "https://github.com/Aider-AI/aider/pull/5981",
-        "openedAt": "2026-11-14"
-      },
-      {
-        "repo": "kspark-prj/spring-mcp-gateway",
-        "number": 5,
-        "title": "fix: enforce per-key tool and server permissions in tools/call, resources, and prompts",
-        "url": "https://github.com/kspark-prj/spring-mcp-gateway/pull/5",
         "openedAt": "2026-11-14"
       }
     ]
