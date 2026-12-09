@@ -273,9 +273,9 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19042,
+        "reach": 19044,
         "unit": "stars",
-        "stars": 19042,
+        "stars": 19044,
         "followers": 514
       },
       {
@@ -287,9 +287,9 @@
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111683,
+        "reach": 111686,
         "unit": "stars",
-        "stars": 111683,
+        "stars": 111686,
         "followers": 127
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102181,
+        "reach": 102183,
         "unit": "stars",
-        "stars": 102181,
+        "stars": 102183,
         "followers": 415
       },
       {
@@ -443,16 +443,16 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11956,
+        "reach": 11957,
         "unit": "stars",
-        "stars": 11956,
+        "stars": 11957,
         "followers": 288
       },
       {
         "id": "x402-maintainers",
-        "reach": 6861,
+        "reach": 6862,
         "unit": "stars",
-        "stars": 6861,
+        "stars": 6862,
         "followers": 144
       },
       {
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95953,
+        "reach": 95952,
         "unit": "stars",
-        "stars": 95953,
+        "stars": 95952,
         "followers": 955
       },
       {
@@ -597,10 +597,10 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31241,
+        "reach": 31242,
         "unit": "stars",
-        "stars": 31241,
-        "followers": 4135
+        "stars": 31242,
+        "followers": 4136
       },
       {
         "id": "zambodotdev",
@@ -658,9 +658,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21615,
+        "reach": 21617,
         "unit": "stars",
-        "stars": 21615,
+        "stars": 21617,
         "followers": 60
       },
       {
@@ -753,9 +753,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5282,
+        "reach": 5283,
         "unit": "stars",
-        "stars": 5282,
+        "stars": 5283,
         "followers": 29
       },
       {
@@ -767,9 +767,9 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1014,
+        "reach": 1015,
         "unit": "stars",
-        "stars": 1014,
+        "stars": 1015,
         "followers": 206
       }
     ]
