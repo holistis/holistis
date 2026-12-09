@@ -273,9 +273,9 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19043,
+        "reach": 19042,
         "unit": "stars",
-        "stars": 19043,
+        "stars": 19042,
         "followers": 514
       },
       {
@@ -287,9 +287,9 @@
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111681,
+        "reach": 111683,
         "unit": "stars",
-        "stars": 111681,
+        "stars": 111683,
         "followers": 127
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102179,
+        "reach": 102181,
         "unit": "stars",
-        "stars": 102179,
+        "stars": 102181,
         "followers": 415
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57483,
+        "reach": 57484,
         "unit": "stars",
-        "stars": 57483,
+        "stars": 57484,
         "followers": 144
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11456,
+        "reach": 11457,
         "unit": "stars",
-        "stars": 11456,
+        "stars": 11457,
         "followers": 409
       },
       {
@@ -658,9 +658,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21617,
+        "reach": 21616,
         "unit": "stars",
-        "stars": 21617,
+        "stars": 21616,
         "followers": 60
       },
       {
