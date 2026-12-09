@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 25975,
+        "reach": 25977,
         "unit": "stars",
-        "stars": 25975,
+        "stars": 25977,
         "followers": 8
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111704,
+        "reach": 111710,
         "unit": "stars",
-        "stars": 111704,
+        "stars": 111710,
         "followers": 127
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102196,
+        "reach": 102198,
         "unit": "stars",
-        "stars": 102196,
+        "stars": 102198,
         "followers": 415
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30111,
+        "reach": 30110,
         "unit": "stars",
-        "stars": 30111,
+        "stars": 30110,
         "followers": 604
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57486,
+        "reach": 57487,
         "unit": "stars",
-        "stars": 57486,
+        "stars": 57487,
         "followers": 144
       },
       {
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95953,
+        "reach": 95954,
         "unit": "stars",
-        "stars": 95953,
+        "stars": 95954,
         "followers": 955
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31246,
+        "reach": 31247,
         "unit": "stars",
-        "stars": 31246,
+        "stars": 31247,
         "followers": 4137
       },
       {
@@ -661,7 +661,7 @@
         "reach": 21618,
         "unit": "stars",
         "stars": 21618,
-        "followers": 60
+        "followers": 61
       },
       {
         "id": "kong-inc",
