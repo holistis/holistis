@@ -1,8 +1,8 @@
 <!-- Made by scripts/refresh.mjs from data/checked-by.json. Changes made here by hand are overwritten. -->
 
-# Engineers who checked my work
+# 74 other engineers have checked my work so far
 
-<b>74 engineers</b> outside my own projects checked work of mine in public. Every row links to the place where you can see it yourself.
+All of them work outside my own projects, and every row links to the place where you can see what they did.
 
 - 13 recomputed it with their own code
 - 12 found a bug in it

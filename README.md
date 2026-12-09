@@ -24,10 +24,12 @@ Where to look first:
 - [Other engineers checked my work](#other-engineers-checked-my-work) lists who recomputed it, found bugs in it, ran it, confirmed my reports, merged my pull requests or use it, the biggest projects first.
 - [Fixes merged in other people's projects](#fixes-merged-in-other-peoples-projects) and [security advisories with credit](#security-advisories-with-credit) are the work that maintainers accepted.
 
-## Other engineers checked my work
+<a name="other-engineers-checked-my-work"></a>
 
 <!-- profile:checked:start -->
-<b>74 engineers</b> outside my own projects so far. 34 recomputed, ran or checked my work, or found a bug in it. 40 confirmed a problem I reported, merged a pull request of mine, or use my work in their own. Some did something small, and the full list says exactly what each one did.
+## 74 other engineers have checked my work so far
+
+34 recomputed, ran or checked my work, or found a bug in it. 40 confirmed a problem I reported, merged a pull request of mine, or use my work in their own. Some did something small, and the full list says exactly what each one did.
 
 | Who | What they did | Where |
 |---|---|---|
@@ -43,11 +45,7 @@ Where to look first:
 | <img src="https://github.com/pydantic.png?size=40" width="20" height="20" alt="" /> Pydantic AI maintainers<br><sub>pydantic/pydantic-ai · 21.6k stars</sub> | Published a Low-severity security advisory crediting me as reporter, fixed in pydantic-ai 2.74.0 | [advisory](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-gm2p-369w-rcgv) |
 
 <b>[See all 74, with what each one did, when, and every link](checked-by-others.md)</b>
-
-<sub>The 10 shown are the largest by the GitHub stars of their project, or their own followers when that is larger, measured on 2026-12-09. A maintainer team counts as one. The count, the order and both lists are made by scripts/refresh.mjs from data/checked-by.json, which is edited by hand after each public link has been opened and read.</sub>
 <!-- profile:checked:end -->
-
-A claim that only I make is the weakest kind, so every row above links to the public record, where you can see it yourself.
 
 I also compare formats in public: my crosswalk of x402 receipt terms against the trust levels and claim statuses of OWASP Agentic-Evidence, posted with a disclosure that I maintain one of the tools in this area ([first comment](https://github.com/OWASP/Agentic-Evidence/issues/34#issuecomment-7390753531), [follow-up](https://github.com/OWASP/Agentic-Evidence/issues/34#issuecomment-7411288213)), and a table of which x402 receipt proposals a stranger can check ([x402-receipt-matrix](https://github.com/holistis/x402-receipt-matrix)).
 

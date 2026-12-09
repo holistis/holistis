@@ -199,7 +199,6 @@ function whoCell(c, { full }) {
   return `${avatar(c)} ${mdText(c.who)}${sub ? `<br><sub>${mdText(sub)}</sub>` : ""}`;
 }
 
-const engineers = (n) => `${n} ${plural(n, "engineer")}`;
 
 // Two groups a reader can hold in ten seconds: who worked on my work themselves, and who accepted something of mine.
 export const HANDS_ON = ["recomputed", "found-bug", "reproduced"];
@@ -212,13 +211,19 @@ export function groupSentence(ranked) {
   return parts.join(" ");
 }
 
+// The heading itself carries the count, so it is the first thing anyone reads. Its anchor moves with the number,
+// which is why README.md keeps a fixed <a name="other-engineers-checked-my-work"> just above the block.
+export const headline = (n) => `${n} other ${plural(n, "engineer")} ${n === 1 ? "has" : "have"} checked my work so far`;
+
 // The block between the profile:checked markers in README.md.
-export function checkedReadmeMd(ranked, ev) {
+export function checkedReadmeMd(ranked) {
   const n = ranked.length;
-  if (n === 0) return "Nobody outside my own projects is listed yet.";
+  if (n === 0) return "## Other engineers checked my work\n\nNobody outside my own projects is listed yet.";
   const rows = ranked.slice(0, TOP).map((c) => `| ${whoCell(c, { full: false })} | ${mdText(c.short)} | ${linksMd(c.links.slice(0, 2))} |`);
   return [
-    `<b>${engineers(n)}</b> outside my own projects so far. ${groupSentence(ranked)} Some did something small, and the full list says exactly what each one did.`,
+    `## ${headline(n)}`,
+    "",
+    `${groupSentence(ranked)} Some did something small, and the full list says exactly what each one did.`,
     "",
     "| Who | What they did | Where |",
     "|---|---|---|",
@@ -227,8 +232,6 @@ export function checkedReadmeMd(ranked, ev) {
     n > TOP
       ? `<b>[See all ${n}, with what each one did, when, and every link](${PAGE})</b>`
       : `[The same list with what each one did, when, and every link](${PAGE})`,
-    "",
-    `<sub>${n > TOP ? `The ${TOP} shown are the largest by` : "Ordered by"} the GitHub stars of their project, or their own followers when that is larger, measured on ${ev.date}. A maintainer team counts as one. The count, the order and both lists are made by scripts/refresh.mjs from data/checked-by.json, which is edited by hand after each public link has been opened and read.</sub>`,
   ].join("\n");
 }
 
@@ -245,9 +248,9 @@ export function checkedPageMd(ranked, ev) {
   return [
     "<!-- Made by scripts/refresh.mjs from data/checked-by.json. Changes made here by hand are overwritten. -->",
     "",
-    "# Engineers who checked my work",
+    `# ${headline(n)}`,
     "",
-    `<b>${engineers(n)}</b> outside my own projects checked work of mine in public. Every row links to the place where you can see it yourself.`,
+    "All of them work outside my own projects, and every row links to the place where you can see what they did.",
     "",
     ...byKind,
     "",
@@ -281,9 +284,8 @@ export function assertCheckedConsistent({ readme, page, hero, count }) {
   if (shown !== Math.min(TOP, count)) throw new Error(`README shows ${shown} checkers, expected ${Math.min(TOP, count)}`);
   if (tableRows(page).length !== count) throw new Error(`the full list has ${tableRows(page).length} rows, expected ${count}`);
   if (count > 0) {
-    const label = `<b>${engineers(count)}</b>`;
-    if (!block.includes(label)) throw new Error("README does not state the count");
-    if (!page.includes(label)) throw new Error("the full list does not state the count");
+    if (!block.includes(`\n## ${headline(count)}\n`)) throw new Error("README does not state the count");
+    if (!page.includes(`\n# ${headline(count)}\n`)) throw new Error("the full list does not state the count");
     if (!hero.includes(`>${count} OUTSIDE ${count === 1 ? "ENGINEER" : "ENGINEERS"} CHECKED, CONFIRMED, MERGED OR USED MY WORK<`)) throw new Error("the hero does not state the count");
   }
 }

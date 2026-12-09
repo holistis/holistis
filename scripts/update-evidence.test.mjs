@@ -43,7 +43,15 @@ test("every query is public-only, so a stranger sees the same number logged out"
 test("the search link shows the same query the numbers come from", () => {
   const q = queries("holistis");
   assert.equal(searchLink(q.upstream), "https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+is%3Apublic&type=pullrequests");
-  assert.equal(searchLink(q.bugFixes), "https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+fix+in%3Atitle+is%3Apublic&type=pullrequests");
+  assert.equal(searchLink(q.bugFixes), "https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+fix+in%3Atitle+NOT+editorial+NOT+typo+is%3Apublic&type=pullrequests");
+});
+
+test("an editorial or typo change is not counted as a bug fix", () => {
+  const q = queries("holistis").bugFixes;
+  assert.match(q, /\bfix in:title\b/);
+  assert.match(q, /\bNOT editorial\b/);
+  assert.match(q, /\bNOT typo\b/);
+  assert.ok((q.match(/\b(AND|OR|NOT)\b/g) ?? []).length <= 5, "GitHub allows at most five AND, OR or NOT operators");
 });
 
 test("incomplete search results are refused, never counted", async () => {

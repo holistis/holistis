@@ -104,8 +104,8 @@ test("the checker list is written to the README, the full page and the hero with
   const root = sandbox();
   await refresh({ root, fetchFn: fakeFetch(), today: "2026-10-23" });
   const readme = read(root, "README.md");
-  assert.match(readme, /## Other engineers checked my work\n<!-- profile:checked:start -->\n<b>12 engineers<\/b>/);
-  assert.match(read(root, "checked-by-others.md"), /<b>12 engineers<\/b> outside my own projects checked work of mine/);
+  assert.match(readme, /<!-- profile:checked:start -->\n## 12 other engineers have checked my work so far\n/);
+  assert.match(read(root, "checked-by-others.md"), /\n# 12 other engineers have checked my work so far\n/);
   assert.match(read(root, "assets/hero.svg"), />12 OUTSIDE ENGINEERS CHECKED, CONFIRMED, MERGED OR USED MY WORK</);
   const ev = JSON.parse(read(root, "data/evidence.json"));
   assert.equal(ev.checkedBy.count, 12);
@@ -120,14 +120,14 @@ test("a new checker in the data file shows up everywhere on the next run, and on
   const big = fakeFetch({ stars: { ...Object.fromEntries(CHECKERS.map((c, i) => [c.project, (i + 1) * 1000])), [newcomer.project]: 500000 } });
   const r = await refresh({ root, fetchFn: big, today: "2026-10-23" });
   assert.equal(r.changed, true, "a new checker on the same day is still a change");
-  assert.match(read(root, "README.md"), /<b>13 engineers<\/b>/);
+  assert.match(read(root, "README.md"), /## 13 other engineers have checked my work so far/);
   assert.match(read(root, "README.md"), /\| Who \| What they did \| Where \|\n\|---\|---\|---\|\n\| <img [^\n]+ Newcomer<br>/, "the largest newcomer goes straight to the top");
   assert.match(read(root, "assets/hero.svg"), />13 OUTSIDE ENGINEERS CHECKED, CONFIRMED, MERGED OR USED MY WORK</);
   assert.match(read(root, "checked-by-others.md"), /\| 1 \| <img [^\n]+ Newcomer<br>/);
 
   writeFileSync(join(root, "data/checked-by.json"), JSON.stringify(checkedData(CHECKERS.slice(1))));
   await refresh({ root, fetchFn: fakeFetch(), today: "2026-10-23" });
-  assert.match(read(root, "README.md"), /<b>11 engineers<\/b>/);
+  assert.match(read(root, "README.md"), /## 11 other engineers have checked my work so far/);
   assert.doesNotMatch(read(root, "README.md") + read(root, "checked-by-others.md"), /Newcomer|Checker c01\b/);
   assert.match(read(root, "assets/hero.svg"), />11 OUTSIDE ENGINEERS CHECKED, CONFIRMED, MERGED OR USED MY WORK</);
 });
@@ -155,6 +155,13 @@ test("without data/checked-by.json the refresh stops instead of showing zero", a
   const root = sandbox();
   rmSync(join(root, "data/checked-by.json"));
   await assert.rejects(refresh({ root, fetchFn: fakeFetch(), today: "2026-10-23" }), /checked-by\.json is missing/);
+});
+
+test("sanity gate: a lower count is refused, unless the search behind it was changed on purpose", () => {
+  const base = { totals: { mergedPrs: 9 }, upstream: { mergedPrs: 5, projects: 3, bugFixes: 2, latestFixes: [1, 2], open: 1, openLatest: [1] }, projects: [], queries: { bugFixes: "fix in:title" } };
+  const fewer = { ...base, upstream: { ...base.upstream, bugFixes: 1, latestFixes: [1] } };
+  assert.throws(() => assertSane(base, fewer), /bug fix count went down from 2 to 1/);
+  assert.doesNotThrow(() => assertSane(base, { ...fewer, queries: { bugFixes: "fix in:title NOT editorial" } }), "a reviewed change of the search may lower the number");
 });
 
 test("sanity gate: the checker count must match its own parts", () => {

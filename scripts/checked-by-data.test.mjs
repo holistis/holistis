@@ -18,9 +18,10 @@ test("data/checked-by-dismissed.json is valid", () => {
   assert.doesNotThrow(() => validateDismissed(JSON.parse(read("data/checked-by-dismissed.json"))));
 });
 
-test("README.md holds the checked block exactly once, straight under its own heading", () => {
+test("README.md holds the checked block exactly once, right under its fixed anchor", () => {
   const readme = read("README.md");
   assert.equal(readme.split("<!-- profile:checked:start -->").length, 2);
   assert.equal(readme.split("<!-- profile:checked:end -->").length, 2);
-  assert.match(readme, /\n## Other engineers checked my work\n\n<!-- profile:checked:start -->\n/, "the heading keeps its anchor and the count is the first thing under it");
+  assert.match(readme, /\n<a name="other-engineers-checked-my-work"><\/a>\n\n<!-- profile:checked:start -->\n## \d+ other engineers? ha(s|ve) checked my work so far\n/, "the old anchor keeps working and the heading carries the count");
+  assert.match(readme, /\]\(#other-engineers-checked-my-work\)/, "the link under Where to look first still points at it");
 });

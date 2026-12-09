@@ -35,7 +35,7 @@ async function rendered(list = CHECKERS, fetchOpts = {}) {
   const checkers = validateCheckers(checkedData(list), { today: TODAY });
   ev.checkedBy = await collectReach({ fetchFn, checkers });
   const ranked = rankCheckers(checkers, ev.checkedBy.measured);
-  const block = checkedReadmeMd(ranked, ev);
+  const block = checkedReadmeMd(ranked);
   const readme = `# Hey\n<!-- profile:checked:start -->\n${block}\n<!-- profile:checked:end -->\ntail`;
   return { ev, checkers, ranked, block, readme, page: checkedPageMd(ranked, ev), hero: renderHero(ev) };
 }
@@ -112,12 +112,9 @@ test("the README shows the ten largest, the true count, and a link to all of the
   assert.equal(rows.length, TOP);
   assert.match(rows[0], /Checker c12/);
   assert.doesNotMatch(block, /Checker c02\b|Checker c01\b/, "the two smallest are only on the full page");
-  assert.match(block, /^<b>12 engineers<\/b> outside my own projects so far\. 6 recomputed, ran or checked my work, or found a bug in it\. 6 confirmed a problem I reported, merged a pull request of mine, or use my work in their own\. Some did something small/);
-  assert.match(block, /A maintainer team counts as one\./);
-  assert.doesNotMatch(block, /update on their own/, "the note does not suggest that names arrive by themselves");
-  assert.match(block, /<sub>The 10 shown are the largest by the GitHub stars of their project, or their own followers when that is larger, measured on /);
+  assert.match(block, /^## 12 other engineers have checked my work so far\n\n6 recomputed, ran or checked my work, or found a bug in it\. 6 confirmed a problem I reported, merged a pull request of mine, or use my work in their own\. Some did something small/);
+  assert.doesNotMatch(block, /\n<sub>/, "no small print under the table");
   assert.match(block, new RegExp(`\\[See all 12, with what each one did, when, and every link\\]\\(${PAGE}\\)`));
-  assert.match(block, new RegExp(`measured on ${ev.date}`));
   const sum = [...groupSentence(ranked).matchAll(/(\d+) /g)].reduce((s, m) => s + Number(m[1]), 0);
   assert.equal(sum, 12, "the two groups in the sentence add up to the count");
   assert.match(rows[0], /<img src="https:\/\/github\.com\/org-c12\.png\?size=40" width="20" height="20" alt="" \/>/);
@@ -127,13 +124,12 @@ test("the README shows the ten largest, the true count, and a link to all of the
 test("with ten or fewer the README shows everyone and says so", async () => {
   const { block } = await rendered(CHECKERS.slice(0, 3));
   assert.equal(rowsOf(block).length, 3);
-  assert.match(block, /^<b>3 engineers<\/b>/);
+  assert.match(block, /^## 3 other engineers have checked my work so far\n/);
   assert.doesNotMatch(block, /See all/);
-  assert.match(block, /<sub>Ordered by the GitHub stars of their project/);
   const one = await rendered(CHECKERS.slice(0, 1));
-  assert.match(one.block, /^<b>1 engineer<\/b> outside my own projects so far\. 1 recomputed, ran or checked my work, or found a bug in it\. Some did/);
+  assert.match(one.block, /^## 1 other engineer has checked my work so far\n\n1 recomputed, ran or checked my work, or found a bug in it\. Some did/);
   const none = await rendered([]);
-  assert.equal(none.block, "Nobody outside my own projects is listed yet.");
+  assert.equal(none.block, "## Other engineers checked my work\n\nNobody outside my own projects is listed yet.");
 });
 
 test("the full page lists every checker once, numbered, with the kind and exact sizes", async () => {
@@ -148,7 +144,8 @@ test("the full page lists every checker once, numbered, with the kind and exact 
   }
   assert.match(page, /Sizes under 10 are not shown\./);
   assert.match(page, /or a project's maintainers when they acted for the project\. A team counts once/);
-  assert.match(page, /^<!-- Made by scripts\/refresh\.mjs/);
+  assert.match(page, /^<!-- Made by scripts\/refresh\.mjs[^\n]*\n\n# 12 other engineers have checked my work so far\n/);
+  assert.match(page, /measured on 2026-10-23\./);
   assert.match(page, /## How this list is kept/);
   assert.match(page, /Nobody is moved up or down by hand/);
 });
@@ -251,8 +248,8 @@ test("the last look before writing catches a lost row or a wrong number anywhere
     ["a row lost from the README", { ...ok, readme: dropRow(good.readme, 4) }, /README shows 9/],
     ["a row added to the README", { ...ok, readme: good.readme.replace("| Who |", `${rowsOf(good.readme)[0]}\n| Who |`) }, /README shows 11/],
     ["a row lost from the full page", { ...ok, page: dropRow(good.page, 11) }, /full list has 11/],
-    ["another number in the README", { ...ok, readme: good.readme.replace("<b>12 engineers</b>", "<b>13 engineers</b>") }, /README does not state the count/],
-    ["another number on the full page", { ...ok, page: good.page.replace("<b>12 engineers</b>", "<b>21 engineers</b>") }, /full list does not state the count/],
+    ["another number in the README", { ...ok, readme: good.readme.replace("## 12 other engineers", "## 13 other engineers") }, /README does not state the count/],
+    ["another number on the full page", { ...ok, page: good.page.replace("# 12 other engineers", "# 21 other engineers") }, /full list does not state the count/],
     ["another number in the hero", { ...ok, hero: good.hero.replace(">12 OUTSIDE ENGINEERS", ">2 OUTSIDE ENGINEERS") }, /hero does not state the count/],
     ["the block is missing", { ...ok, readme: "# Hey" }, /no profile:checked block/],
   ];

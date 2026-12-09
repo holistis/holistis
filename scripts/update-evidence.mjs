@@ -12,7 +12,8 @@ const MAX_QUERY_RESULTS = 900; // the search API stops at 1000, refuse before it
 export const queries = (account) => ({
   total: `author:${account} is:pr is:merged is:public`,
   upstream: `author:${account} is:pr is:merged -user:${account} is:public`,
-  bugFixes: `author:${account} is:pr is:merged -user:${account} fix in:title is:public`,
+  // An editorial or typo change is accepted work, but not a bug fix, so it is left out of this count.
+  bugFixes: `author:${account} is:pr is:merged -user:${account} fix in:title NOT editorial NOT typo is:public`,
   own: `author:${account} is:pr is:merged user:${account} is:public`,
   sent: `author:${account} is:pr -user:${account} is:public`,
   open: `author:${account} is:pr is:open -user:${account} is:public`,

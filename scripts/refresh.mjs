@@ -27,9 +27,11 @@ export function assertSane(prev, next) {
     for (const m of cb.measured) if (!Number.isInteger(m.reach) || m.reach < 0) throw new Error(`checked-by size of ${m.id} is not a count`);
   }
   if (!prev) return;
-  if (prev.totals && next.totals.mergedPrs < prev.totals.mergedPrs) throw new Error(`total merged went down from ${prev.totals.mergedPrs} to ${next.totals.mergedPrs}, a human has to look at that`);
-  if (u.mergedPrs < prev.upstream.mergedPrs) throw new Error(`merged count went down from ${prev.upstream.mergedPrs} to ${u.mergedPrs}, a human has to look at that`);
-  if (u.bugFixes < prev.upstream.bugFixes) throw new Error(`bug fix count went down from ${prev.upstream.bugFixes} to ${u.bugFixes}, a human has to look at that`);
+  // When the search itself was changed, in a reviewed pull request, a lower number is that decision and not a broken answer.
+  const sameSearch = (k) => prev.queries?.[k] === next.queries?.[k];
+  if (prev.totals && next.totals.mergedPrs < prev.totals.mergedPrs && sameSearch("total")) throw new Error(`total merged went down from ${prev.totals.mergedPrs} to ${next.totals.mergedPrs}, a human has to look at that`);
+  if (u.mergedPrs < prev.upstream.mergedPrs && sameSearch("upstream")) throw new Error(`merged count went down from ${prev.upstream.mergedPrs} to ${u.mergedPrs}, a human has to look at that`);
+  if (u.bugFixes < prev.upstream.bugFixes && sameSearch("bugFixes")) throw new Error(`bug fix count went down from ${prev.upstream.bugFixes} to ${u.bugFixes}, a human has to look at that`);
   const before = prev.projects?.length ?? 0;
   if (before >= 4 && next.projects.length < before / 2) throw new Error(`project list shrank from ${before} to ${next.projects.length}`);
 }
@@ -50,7 +52,7 @@ export async function refresh({ root = process.cwd(), fetchFn = fetch, token, to
   const heroText = renderHero(next);
   const ranked = rankCheckers(checkers, next.checkedBy.measured);
   const pageText = checkedPageMd(ranked, next);
-  const readmeText = applyBlocks(readFileSync(at("README.md"), "utf8"), next, heroText, checkedReadmeMd(ranked, next));
+  const readmeText = applyBlocks(readFileSync(at("README.md"), "utf8"), next, heroText, checkedReadmeMd(ranked));
   assertCheckedConsistent({ readme: readmeText, page: pageText, hero: heroText, count: checkers.length });
 
   // Compare what would be written with what is on disk. That covers new numbers, a new day

@@ -139,3 +139,13 @@ test('the full list of checkers is checked as soon as the README links to it, an
   assert.deepEqual(pagesToCheck('[all](checked-by-others.md)', () => true), ['README.md', 'checked-by-others.md'])
   assert.throws(() => pagesToCheck('[all](checked-by-others.md)', () => false), /that file is missing/)
 })
+
+test('an <a name> anchor counts as a target, so a heading can carry a changing number', async () => {
+  const { checkAnchors, anchorNames } = await import('./links-check.mjs')
+  const readme = '[x](#other-engineers-checked-my-work)\n\n<a name="other-engineers-checked-my-work"></a>\n\n## 74 other engineers have checked my work so far\n'
+  assert.deepEqual(anchorNames(readme), ['other-engineers-checked-my-work'])
+  const out = await checkAnchors({ readme, urls: [], fetchFn: async () => ({ status: 200, text: async () => '' }) })
+  assert.deepEqual(out.problems, [])
+  const gone = await checkAnchors({ readme: readme.replace('<a name="other-engineers-checked-my-work"></a>', ''), urls: [], fetchFn: async () => ({ status: 200, text: async () => '' }) })
+  assert.equal(gone.problems.length, 1, 'without the anchor the link is reported')
+})

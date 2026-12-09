@@ -73,6 +73,11 @@ export function headingSlugs(markdown) {
   return out
 }
 
+// GitHub keeps <a name="..."> and <a id="..."> anchors (with a prefix it resolves itself), so a link may point at one.
+export function anchorNames(markdown) {
+  return [...markdown.matchAll(/<a\s+(?:name|id)="([^"]+)"/gi)].map((m) => m[1].toLowerCase())
+}
+
 export function internalAnchors(markdown) {
   return [...markdown.matchAll(/\]\(#([^)\s]+)\)/g)].map((m) => decodeURIComponent(m[1]).toLowerCase())
 }
@@ -88,6 +93,7 @@ export async function checkAnchors({ readme, urls, fetchFn }) {
   const problems = []
   const unclear = []
   const own = headingSlugs(readme)
+  for (const a of anchorNames(readme)) own.add(a)
   for (const f of internalAnchors(readme)) if (!own.has(f)) problems.push(`#${f} (no such heading in this README)`)
   const cache = new Map()
   for (const url of urls) {
@@ -98,7 +104,9 @@ export async function checkAnchors({ readme, urls, fetchFn }) {
       try {
         const res = await fetchFn(target.raw, { method: 'GET', redirect: 'follow', signal: AbortSignal.timeout(20000) })
         if (res.status !== 200) { unclear.push(`${res.status} ${target.raw}`); continue }
-        slugs = headingSlugs(await res.text())
+        const text = await res.text()
+        slugs = headingSlugs(text)
+        for (const a of anchorNames(text)) slugs.add(a)
         cache.set(target.raw, slugs)
       } catch (e) {
         unclear.push(`error:${e && e.name ? e.name : 'unknown'} ${target.raw}`)
