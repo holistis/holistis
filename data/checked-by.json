@@ -1,0 +1,1773 @@
+{
+  "schema": 1,
+  "about": "Every engineer or maintainer team outside my own projects who checked my work in public: one entry per checker, with the links where anyone can see it. Edit by hand, only after opening the public link. scripts/refresh.mjs makes the count in the hero, the top 10 in README.md and the full list in checked-by-others.md from this file, ordered by measured size on GitHub, never by hand.",
+  "checkers": [
+    {
+      "id": "ruben-fiszel",
+      "who": "Ruben Fiszel (Windmill founder)",
+      "handles": [
+        "rubenfiszel"
+      ],
+      "project": "windmill-labs/windmill",
+      "kind": "merged",
+      "short": "Merged my fix for a home page owner filter that reset itself on every page refresh",
+      "long": "Ruben Fiszel, founder of Windmill, merged pull request 9680 on 2026-06-19, about 70 minutes after it was opened. The fix keeps a Svelte effect from clearing the owner filter loaded from the URL once the workspace store resolves. There is no written review, only the merge.",
+      "date": "2026-06-19",
+      "links": [
+        {
+          "text": "pull request 9680",
+          "url": "https://github.com/windmill-labs/windmill/pull/9680"
+        },
+        {
+          "text": "merge commit 960c55e",
+          "url": "https://github.com/windmill-labs/windmill/commit/960c55e1f38cdabc3e19f6f411dc22a93e21d061"
+        }
+      ]
+    },
+    {
+      "id": "activepieces-maintainers",
+      "who": "Activepieces maintainers",
+      "handles": [
+        "sanket-a11y"
+      ],
+      "project": "activepieces/activepieces",
+      "kind": "merged",
+      "short": "Approved and merged my move of Cal.com triggers off the retired API v1, which failed with HTTP 410",
+      "long": "sanket-a11y approved, without a written comment, and merged pull request 13806 on 2026-06-24. After Cal.com shut down API v1, every Cal.com trigger failed with HTTP 410 (issue 13509, reported by another user); the fix moves webhook registration to API v2.",
+      "date": "2026-06-24",
+      "links": [
+        {
+          "text": "approval",
+          "url": "https://github.com/activepieces/activepieces/pull/13806#pullrequestreview-4561312678"
+        },
+        {
+          "text": "pull request 13806",
+          "url": "https://github.com/activepieces/activepieces/pull/13806"
+        }
+      ]
+    },
+    {
+      "id": "open-design-maintainers",
+      "who": "Open Design maintainers",
+      "handles": [
+        "nettee",
+        "AmyShang-alt",
+        "lefarcen"
+      ],
+      "project": "nexu-io/open-design",
+      "kind": "merged",
+      "short": "Reviewed, QA-tested with 27 tests and a real Vela run, and merged my bug fix for Vela model ids",
+      "long": "nettee approved after reviewing the runtime change and the added daemon tests, and AmyShang-alt recorded a QA pass (27 tests, plus a smoke test in a real Vela environment) and merged pull request 5078 on 2026-07-03; lefarcen wrote that the extra regression coverage 'made this one materially better'. The fix normalizes Vela model ids on the path fetchModels actually uses (issue 4410).",
+      "date": "2026-07-02",
+      "links": [
+        {
+          "text": "QA approval",
+          "url": "https://github.com/nexu-io/open-design/pull/5078#pullrequestreview-4622339607"
+        },
+        {
+          "text": "review",
+          "url": "https://github.com/nexu-io/open-design/pull/5078#pullrequestreview-4619171743"
+        },
+        {
+          "text": "their comment",
+          "url": "https://github.com/nexu-io/open-design/pull/5078#issuecomment-4879748775"
+        }
+      ]
+    },
+    {
+      "id": "hossein-webdev",
+      "who": "hossein-webdev (vibe-check)",
+      "handles": [
+        "hossein-webdev"
+      ],
+      "project": "hossein-webdev/vibe-check",
+      "kind": "merged",
+      "short": "Reviewed and merged my Solidity security skill and wrote that its fix snippets are correct",
+      "long": "Reviewed and merged my 300-line solidity-security skill into the vibe-check pack, writing that its ten vulnerability classes are the ones that recur in audit findings and that its fix snippets are correct, and shipped it in v3.1.0. It is a new skill he invited, not a fix to a bug in his project.",
+      "date": "2026-07-23",
+      "links": [
+        {
+          "text": "pull request 2",
+          "url": "https://github.com/hossein-webdev/vibe-check/pull/2"
+        },
+        {
+          "text": "his review",
+          "url": "https://github.com/hossein-webdev/vibe-check/pull/2#issuecomment-5054890966"
+        }
+      ]
+    },
+    {
+      "id": "mihir-kanzariya",
+      "who": "Mihir Kanzariya",
+      "handles": [
+        "mihir-kanzariya"
+      ],
+      "project": "",
+      "kind": "found-bug",
+      "short": "Found my MCP paywall settled payment before the tool ran, so a failed call still charged the caller",
+      "long": "In a dev.to comment on my article about mcp-paywall, my x402 payment proxy for MCP servers, Mihir pointed out that payment was settled before the upstream tool call, so an upstream error or crash after settlement left the caller charged for nothing, and asked whether the nonce check was atomic. I replied that both points were right, moved settlement to after a successful upstream call with a forced-crash test, and narrowed the nonce race without fully closing it. Mihir reasoned from the article, not the code, and my reply describes the fix but links no commit.",
+      "date": "2026-08-05",
+      "links": [
+        {
+          "text": "Mihir's comment",
+          "url": "https://dev.to/mihirkanzariya/comment/3cf7g"
+        },
+        {
+          "text": "my reply",
+          "url": "https://dev.to/holistis/comment/3cl6h"
+        },
+        {
+          "text": "the article",
+          "url": "https://dev.to/holistis/a-payment-gateway-for-mcp-servers-and-the-security-bugs-i-found-in-my-own-code-first-337"
+        }
+      ]
+    },
+    {
+      "id": "jeffrey-agabaenwere",
+      "who": "Jeffrey Agabaenwere (BountyForge)",
+      "handles": [
+        "Jeffreyxdev"
+      ],
+      "project": "BountyForge-xyz/Skills",
+      "kind": "uses",
+      "short": "Built my 7-gate finding validation method into BountyForge's bug bounty skill, with a credit row",
+      "long": "Version 3.1.0 of the BountyForge skill (commit 2a6034b, dated 11 August 2026) added references/al-mizaan-gates.md, integrated from my bug-bounty-intelligence-mcp as a deep-validation layer for borderline findings, and credits my repository in its README. This is an adoption of the written method, not a run or test of my code.",
+      "date": "2026-08-11",
+      "links": [
+        {
+          "text": "commit 2a6034b",
+          "url": "https://github.com/BountyForge-xyz/Skills/commit/2a6034bb2f15b9a9fd031a5a5d954c7068c4d0ce"
+        },
+        {
+          "text": "credit row",
+          "url": "https://github.com/BountyForge-xyz/Skills/blob/068399d6309b58d413daeb5b14ac691301302373/README.md"
+        }
+      ]
+    },
+    {
+      "id": "ye-yi7",
+      "who": "YE-YI7 (ASM)",
+      "handles": [
+        "YE-YI7"
+      ],
+      "project": "YE-YI7/asm-spec",
+      "kind": "found-bug",
+      "short": "Ran my published capacity-attest, found its checker exited 0 without validating, and fixed it",
+      "long": "From September to November 2026 YE-YI7 checked capacity-attest hands-on: recomputed the claimId and signer of a public claim, added a pinned fixture to their own asm-spec repo that verifies it with capacity-attest 0.2.0 (pull request 18), and ran 148 of 148 tests in an isolated checkout. They found that the documented npx command failed with E404 and that the fiscal checker exited 0 with no output when started through npm's bin link, fixed the second in my pull request 261 (merged 2026-11-14, 909 of 909 tests), and confirmed the published 0.14.1 from a clean directory. All their runs used synthetic files, with no live payments.",
+      "date": "2026-09-01",
+      "links": [
+        {
+          "text": "fix pull request 261",
+          "url": "https://github.com/holistis/tokenizen/pull/261"
+        },
+        {
+          "text": "their bug report",
+          "url": "https://github.com/modelcontextprotocol/registry/discussions/1300#discussioncomment-19609643"
+        },
+        {
+          "text": "their asm-spec fixture",
+          "url": "https://github.com/YE-YI7/asm-spec/pull/18"
+        }
+      ]
+    },
+    {
+      "id": "playwright-maintainers",
+      "who": "Playwright maintainers",
+      "handles": [
+        "dgozman",
+        "yury-s"
+      ],
+      "project": "microsoft/playwright",
+      "kind": "confirmed",
+      "short": "Changed Playwright's CI timeout advice after my issue 42533, in the docs and the generated config",
+      "long": "Dmitry Gozman wrote and merged pull request 42563 the day after my issue 42533, approved by Yury Semikhatsky: the CI docs now recommend globalTimeout instead of a job-level timeout that cancels an over-running suite with no report. He made the matching change in create-playwright's generated config and workflow (pull request 181). It was a documentation gap, not a code bug.",
+      "date": "2026-09-04",
+      "links": [
+        {
+          "text": "my issue 42533",
+          "url": "https://github.com/microsoft/playwright/issues/42533"
+        },
+        {
+          "text": "pull request 42563",
+          "url": "https://github.com/microsoft/playwright/pull/42563"
+        },
+        {
+          "text": "create-playwright 181",
+          "url": "https://github.com/microsoft/create-playwright/pull/181"
+        }
+      ]
+    },
+    {
+      "id": "embryospace",
+      "who": "EmbryoSpace (BSVKey)",
+      "handles": [
+        "EmbryoSpace"
+      ],
+      "project": "EmbryoSpace/bsv-capacity-attest",
+      "kind": "uses",
+      "short": "Built a Bitcoin SV version of my delivery claims that keeps my claim id hash byte for byte",
+      "long": "Built bsv-capacity-attest, a Bitcoin SV adapter for my capacity-attest delivery claims that keeps the content-addressed claim id route byte for byte and changes only the address encoding and the signature envelope. It went into YE-YI7/asm-spec as pull request 19, merged on 7 September 2026. It builds on my format; it does not run my verifier, which accepts only 0x addresses.",
+      "date": "2026-09-06",
+      "links": [
+        {
+          "text": "pull request 19",
+          "url": "https://github.com/YE-YI7/asm-spec/pull/19"
+        },
+        {
+          "text": "their README",
+          "url": "https://github.com/EmbryoSpace/bsv-capacity-attest/blob/350005f89efed7d858adfb7d672a4af93a2cb869/README.md"
+        }
+      ]
+    },
+    {
+      "id": "goun7",
+      "who": "goun7 (Tamga)",
+      "handles": [
+        "goun7"
+      ],
+      "project": "goun7/tamga-protocol",
+      "kind": "recomputed",
+      "short": "Recomputed my 7 capacity-attest test vectors with his own Python verifier, all 7 matched",
+      "long": "Wrote a stdlib-only Python verifier that shares no code with mine and got my verdict on 7 of 7 capacity-attest vectors, both negative controls included; the vectors are vendored as a regression test in Tamga. He also read my two test attestations back from Base mainnet, replayed my two fixtures from a fresh clone (8 of 8 and 9 of 9), ran my agent-receipt-verify suite (704 passed) and pointed out a missing test vector that I then added.",
+      "date": "2026-09-06",
+      "links": [
+        {
+          "text": "7 of 7 in Python",
+          "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-5687398497"
+        },
+        {
+          "text": "fixture replay",
+          "url": "https://github.com/x402-foundation/x402/issues/3379#issuecomment-5618286573"
+        },
+        {
+          "text": "vendored vectors",
+          "url": "https://github.com/goun7/tamga-protocol/tree/25067438390054c373c337798c1b3198e2ceb7a1/tests/vendor-capacity-attest"
+        }
+      ]
+    },
+    {
+      "id": "kawacu-kennedy",
+      "who": "KAWACU Kennedy",
+      "handles": [
+        "kawacukennedy"
+      ],
+      "project": "",
+      "kind": "found-bug",
+      "short": "Resolved my 2 attestations on Base mainnet and found 2 fields in my text that the spec lacks",
+      "long": "Reviewing my documentation pull request 18 to OM World, he resolved both EAS attestations I cited on Base mainnet (schema, attester, timestamps) and found that my text mapped two fields, proof_id and settlement_reference, that the OM World spec does not have. I fixed it in acee2e2, he re-verified the fix, and maintainer Fei Yang (flyoung588) merged the pull request on 2026-10-20. He reviewed as an outside contributor, not as an OM World maintainer.",
+      "date": "2026-09-07",
+      "links": [
+        {
+          "text": "his review",
+          "url": "https://github.com/omworldprotocol/om-world/pull/18#pullrequestreview-5132525792"
+        },
+        {
+          "text": "his re-check",
+          "url": "https://github.com/omworldprotocol/om-world/pull/18#issuecomment-5583476361"
+        }
+      ]
+    },
+    {
+      "id": "mastra-maintainers",
+      "who": "Mastra maintainers",
+      "handles": [
+        "abhiaiyer91",
+        "wardpeet"
+      ],
+      "project": "mastra-ai/mastra",
+      "kind": "confirmed",
+      "short": "Deleted the CI workflow I flagged for a script-injection pattern, in pull request 23366",
+      "long": "After my issue 23298 showed that a reusable workflow pasted its inputs straight into a shell script, Abhi Aiyer merged pull request 23366 the same day, approved by Ward Peeters, which deletes that workflow and its only caller and closes the issue. My own fix pull request was closed unmerged, and as my issue said, the pattern was not exploitable at the time because every caller passed fixed values.",
+      "date": "2026-09-08",
+      "links": [
+        {
+          "text": "my issue 23298",
+          "url": "https://github.com/mastra-ai/mastra/issues/23298"
+        },
+        {
+          "text": "pull request 23366",
+          "url": "https://github.com/mastra-ai/mastra/pull/23366"
+        }
+      ]
+    },
+    {
+      "id": "thomas-wiecki",
+      "who": "Thomas Wiecki (PyMC Labs)",
+      "handles": [
+        "twiecki"
+      ],
+      "project": "pymc-labs/pymc-marketing",
+      "kind": "confirmed",
+      "short": "Merged the fix with thanks for my report and published a High advisory crediting me as reporter",
+      "long": "Thomas Wiecki merged pull request 2984 on 9 September 2026 with a note thanking me for pointing out the problem and suggesting a fix, and on 10 September published GHSA-72xh-gfpr-v9hx, severity High, with me credited as reporter. Public issue text reached an AI triage workflow that had shell access and credentials; the fix replaced it with a tool-free call. I reported it by email, so the report itself is not public.",
+      "date": "2026-09-09",
+      "links": [
+        {
+          "text": "advisory",
+          "url": "https://github.com/pymc-labs/pymc-marketing/security/advisories/GHSA-72xh-gfpr-v9hx"
+        },
+        {
+          "text": "his note on the fix",
+          "url": "https://github.com/pymc-labs/pymc-marketing/pull/2984#issuecomment-5600649508"
+        }
+      ]
+    },
+    {
+      "id": "cloud-foundry-terraform-provider-maintainers",
+      "who": "Cloud Foundry Terraform provider maintainers",
+      "handles": [
+        "ANUGRAHG"
+      ],
+      "project": "cloudfoundry/terraform-provider-cloudfoundry",
+      "kind": "merged",
+      "short": "Approved and merged my fix for a nil-pointer crash when creating managed service instances",
+      "long": "Anugrah Gupta (SAP) approved ('lgtm') and merged pull request 592 on 2026-09-10. The provider crashed with a nil pointer during terraform apply when the API left out maintenance_info (issue 590, reported by another user, who also suggested the guard); I added the guard and a test that panics on the old code.",
+      "date": "2026-09-10",
+      "links": [
+        {
+          "text": "approval",
+          "url": "https://github.com/cloudfoundry/terraform-provider-cloudfoundry/pull/592#pullrequestreview-5163760700"
+        },
+        {
+          "text": "pull request 592",
+          "url": "https://github.com/cloudfoundry/terraform-provider-cloudfoundry/pull/592"
+        }
+      ]
+    },
+    {
+      "id": "kaluli123123",
+      "who": "kaluli123123",
+      "handles": [
+        "kaluli123123"
+      ],
+      "project": "",
+      "kind": "confirmed",
+      "short": "Confirmed my report that n8n's Poutine CI gate fails open and corrected my jq exit codes",
+      "long": "kaluli123123, an outside contributor and not n8n staff, confirmed my issue 38018 (the Poutine security scan in n8n's CI passes when results.sarif is missing or broken) and measured with jq 1.7.1 that the exit codes are 4, 2 and 5, not 1 as my report said. An n8n member closed his fix, pull request 38517, without merging it because the problem had not shown up in their CI, and my issue is still open.",
+      "date": "2026-09-12",
+      "links": [
+        {
+          "text": "his comment",
+          "url": "https://github.com/n8n-io/n8n/issues/38018#issuecomment-5646361590"
+        },
+        {
+          "text": "his pull request 38517 (closed)",
+          "url": "https://github.com/n8n-io/n8n/pull/38517"
+        }
+      ]
+    },
+    {
+      "id": "stelar-digital",
+      "who": "Stelar Digital",
+      "handles": [
+        "StelarDigital"
+      ],
+      "project": "StelarDigital/x402-receipts",
+      "kind": "reproduced",
+      "short": "Ran my metered test vector with my verifier from a fresh clone: 12 of 12 checks passed",
+      "long": "Stelar Digital reported on 15 September 2026 that they cloned tokenizen and ran my verify-metered-example.mjs on the capacity-attest metered test vector: 12 of 12 checks green, with no network call. That is a reproduction with my own verifier, not a second implementation. On 23 September they put two of my claimIds, unmodified, into their own RFC 6962 Merkle batch next to two synthetic delivery receipts; all 4 inclusion proofs verified and 4 tamper cases were caught.",
+      "date": "2026-09-15",
+      "links": [
+        {
+          "text": "their run",
+          "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-5680708467"
+        },
+        {
+          "text": "their Merkle batch",
+          "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-5798402436"
+        }
+      ]
+    },
+    {
+      "id": "david-liedle",
+      "who": "David Liedle (shell-mcp)",
+      "handles": [
+        "DavidLiedle"
+      ],
+      "project": "devrelopers/shell-mcp",
+      "kind": "confirmed",
+      "short": "Merged my fix for a find -exec command-injection bypass and confirmed it was a zero-config bypass",
+      "long": "Reviewed and merged my pull request that denies find -exec, -execdir, -ok, -okdir and -delete whatever the allowlist says. He wrote that find was in the default allowlist, so -exec was a bypass that needed no configuration, and that he would follow up with related hardening.",
+      "date": "2026-09-18",
+      "links": [
+        {
+          "text": "pull request 1",
+          "url": "https://github.com/devrelopers/shell-mcp/pull/1"
+        },
+        {
+          "text": "his comment",
+          "url": "https://github.com/devrelopers/shell-mcp/pull/1#issuecomment-5732075351"
+        }
+      ]
+    },
+    {
+      "id": "sattyam-jain",
+      "who": "Sattyam Jain",
+      "handles": [
+        "sattyamjjain"
+      ],
+      "project": "",
+      "kind": "found-bug",
+      "short": "Found that my mem0 rate-limit fix keyed on IP, so behind a proxy all tenants shared one bucket",
+      "long": "Sattyam Jain read the diff of my mem0 pull request 7270 and showed that the limiter it reused keys on the source IP, so behind a reverse proxy every tenant shares one bucket and a stolen key used from several IPs is not limited; he also noted that the counters are in memory per worker. I confirmed it and moved the three routes to a credential-keyed limiter with 11 tests on my branch. He is not a mem0 maintainer, and the pull request is closed and was never merged.",
+      "date": "2026-09-19",
+      "links": [
+        {
+          "text": "his review",
+          "url": "https://github.com/mem0ai/mem0/issues/7260#issuecomment-5744154396"
+        },
+        {
+          "text": "my fix after it",
+          "url": "https://github.com/mem0ai/mem0/issues/7260#issuecomment-5937839146"
+        }
+      ]
+    },
+    {
+      "id": "nutstrut",
+      "who": "nutstrut (Default Settlement)",
+      "handles": [
+        "nutstrut"
+      ],
+      "project": "nutstrut/default-settlement-verifier",
+      "kind": "confirmed",
+      "short": "Confirmed the fixture and verifier he cited were not public, as I reported, and published them",
+      "long": "In x402 issue 2833 I reported that the test fixture and verify script nutstrut cited for his resolver-authority result (4 of 4 tests passing) were in none of his public repositories. He called it a distribution mistake on his side and published them the same day in commit ee3fb1e (v1 and v2 fixtures, verifiers and reports); NSPG13 then confirmed the files resolve. This was a gap in published evidence, not a bug in his code.",
+      "date": "2026-09-21",
+      "links": [
+        {
+          "text": "his reply",
+          "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-5760475086"
+        },
+        {
+          "text": "commit ee3fb1e",
+          "url": "https://github.com/nutstrut/default-settlement-verifier/commit/ee3fb1ed9e0b294eaef83d086afae225f54c09ca"
+        },
+        {
+          "text": "my report",
+          "url": "https://github.com/x402-foundation/x402/issues/2833#issuecomment-5757751739"
+        }
+      ]
+    },
+    {
+      "id": "goose-maintainers",
+      "who": "goose maintainers",
+      "handles": [
+        "alexhancock"
+      ],
+      "project": "aaif-goose/goose",
+      "kind": "confirmed",
+      "short": "Approved and merged the fix for my issue on 4 unpinned GitHub Actions tags in goose CI",
+      "long": "My issue 11914 listed 4 GitHub Actions references in goose workflows that used mutable tags instead of pinned commits. Maintainer alexhancock approved and merged pull request 11989, which says Fixes #11914 and pins exactly those references, and closed the issue as completed on 29 September 2026. The fix was written by another contributor, not by me, and it is a hardening change, not a vulnerability.",
+      "date": "2026-09-29",
+      "links": [
+        {
+          "text": "issue 11914",
+          "url": "https://github.com/aaif-goose/goose/issues/11914"
+        },
+        {
+          "text": "pull request 11989",
+          "url": "https://github.com/aaif-goose/goose/pull/11989"
+        }
+      ]
+    },
+    {
+      "id": "predge",
+      "who": "Predge",
+      "handles": [
+        "predge-ai"
+      ],
+      "project": "predgeAI/erc8004-outcome-validator",
+      "kind": "uses",
+      "short": "Based the metered block of their ERC-8004 feedback draft on my spec, pinned by commit",
+      "long": "Their grounded-feedback draft for ERC-8004 takes its measured block from my capacity-attest and links my spec and test vector, pinned at commit 15442769, as the source of truth (first published 2026-10-02, still so on 2026-11-27). After I pointed out two gaps in their mapping they fixed both in pull request 2, with two new vectors that their Node and Python verifiers check. It is a draft in their own repository, not part of the ERC-8004 standard.",
+      "date": "2026-10-02",
+      "links": [
+        {
+          "text": "their draft, pinned",
+          "url": "https://github.com/predgeAI/erc8004-outcome-validator/blob/b459018f46da9db68b7527f0a7c275c4e5580a63/grounded-feedback/README.md#metered-delivery-measured"
+        },
+        {
+          "text": "their fix, pull request 2",
+          "url": "https://github.com/predgeAI/erc8004-outcome-validator/pull/2"
+        },
+        {
+          "text": "their comment",
+          "url": "https://github.com/erc-8004/erc-8004-contracts/issues/99#issuecomment-5961909312"
+        }
+      ]
+    },
+    {
+      "id": "federico-blanco-sanchez-llanos",
+      "who": "Federico Blanco Sánchez-Llanos (invinoveritas)",
+      "handles": [
+        "babyblueviper1"
+      ],
+      "project": "babyblueviper1/invinoveritas",
+      "kind": "recomputed",
+      "short": "Recomputed my 2 commitment vectors and checked my 3 live receipts with his own code: all matched",
+      "long": "On 16 October 2026 he recomputed both commitment vectors of my x402 pull request 3830 from the spec text in Python, with no code from me, and they matched byte for byte; on 17 October his check_live.py, which shares no code with my verifier, traced all 3 of my live Base Sepolia receipts to the settlements I listed (buyer and seller were the same party). He also fixed his own checker and service after my reports, and later reported missing rows in my x402-run-index and a scoping gap in x402-receipt-matrix.",
+      "date": "2026-10-16",
+      "links": [
+        {
+          "text": "his recompute",
+          "url": "https://github.com/x402-foundation/x402/pull/3830#issuecomment-6212818699"
+        },
+        {
+          "text": "his live run",
+          "url": "https://github.com/x402-foundation/x402/pull/3827#issuecomment-6230063003"
+        },
+        {
+          "text": "gap he reported",
+          "url": "https://github.com/holistis/x402-receipt-matrix/issues/2"
+        }
+      ]
+    },
+    {
+      "id": "aleksey-safonov",
+      "who": "Aleksey Safonov (safal207)",
+      "handles": [
+        "safal207"
+      ],
+      "project": "",
+      "kind": "found-bug",
+      "short": "Rebuilt the signed bytes from my benchmark and showed one of my claims named the wrong field",
+      "long": "He reconstructed the signed preimage from my published benchmark (bench/robustness.mjs at 7d97926) and showed that the mutation I had described as raising the paid amount changed a feedback rating instead, while both Ed25519 signatures still verified. I wrote that he was right, corrected the claim in public and kept the old text visible. He did not re-run my full 11 of 12 checker result.",
+      "date": "2026-10-17",
+      "links": [
+        {
+          "text": "his reconstruction",
+          "url": "https://github.com/x402-foundation/x402/issues/3758#issuecomment-6241575847"
+        },
+        {
+          "text": "my correction",
+          "url": "https://github.com/x402-foundation/x402/issues/3758#issuecomment-6248443025"
+        }
+      ]
+    },
+    {
+      "id": "hheskihoran",
+      "who": "hheskihoran (INAM Protocol)",
+      "handles": [
+        "hheskihoran"
+      ],
+      "project": "inamprotocol/inam-protocol",
+      "kind": "recomputed",
+      "short": "Recomputed my receipt hashes with his own code, countersigned one, and found 5 gaps in my spec",
+      "long": "INAM Protocol's maintainer reviewed my Rejection Receipt proposal from the text alone on 17 Nov 2026, reproduced its example receipt_id with his own RFC 8785 code and reported five gaps, which I confirmed and fixed the same day. He also made a paid Base Sepolia (test network) call to my live endpoint, recomputed both hashes from the bytes he saved, verified my signature with INAM's own SDK and countersigned the receipt; since 17 Oct 2026 INAM's docs link agent-receipt-verify as an independent implementation (pull request 143). He states he did not run my checker or vectors and has not audited its code.",
+      "date": "2026-10-17",
+      "links": [
+        {
+          "text": "his spec review",
+          "url": "https://github.com/x402-foundation/x402/pull/4215#issuecomment-6956302795"
+        },
+        {
+          "text": "countersigned receipt",
+          "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-6987126636"
+        },
+        {
+          "text": "pull request 143",
+          "url": "https://github.com/inamprotocol/inam-protocol/pull/143"
+        }
+      ]
+    },
+    {
+      "id": "iamonuwa",
+      "who": "iamonuwa (Kanon)",
+      "handles": [
+        "iamonuwa"
+      ],
+      "project": "iamonuwa/kanon",
+      "kind": "confirmed",
+      "short": "Confirmed 2 gaps I found in Kanon, his x402 test-vector corpus, and fixed one of them in his spec",
+      "long": "Onuwa Nnachi Isaac, who maintains Kanon, an EIP-3009 test-vector corpus for x402, wrote that both gaps I reported are real: Kanon's verifier accepts overpayment where the x402 Go and Python facilitators reject it, and its spec did not say whose nonces seen_nonces holds. He tracked both in issue 34 and fixed the nonce wording in his spec with pull request 51 on 24 Oct 2026; the overpayment case waits on the x402 spec. This confirms findings in his project, it is not a run of my verifier.",
+      "date": "2026-10-18",
+      "links": [
+        {
+          "text": "his comment",
+          "url": "https://github.com/x402-foundation/x402/issues/2725#issuecomment-6250602186"
+        },
+        {
+          "text": "pull request 51",
+          "url": "https://github.com/iamonuwa/kanon/pull/51"
+        },
+        {
+          "text": "issue 34",
+          "url": "https://github.com/iamonuwa/kanon/issues/34"
+        }
+      ]
+    },
+    {
+      "id": "nginx-ui-maintainers",
+      "who": "nginx-ui maintainers",
+      "handles": [
+        "0xJacky"
+      ],
+      "project": "0xJacky/nginx-ui",
+      "kind": "confirmed",
+      "short": "Published a High advisory crediting my report: OTP step-up missing on 3 endpoints, fixed in 2.9.0",
+      "long": "Maintainer 0xJacky published advisory GHSA-qpxq-mr8m-wcf2 on 22 October 2026, severity High, with me credited as reporter: the one-time-password step-up was missing on system restart, the core-upgrade websocket and the upstream socket update. It follows up an earlier advisory, GHSA-h246-wpgf-vmq5, and is patched in version 2.9.0.",
+      "date": "2026-10-22",
+      "links": [
+        {
+          "text": "advisory",
+          "url": "https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-qpxq-mr8m-wcf2"
+        }
+      ]
+    },
+    {
+      "id": "x402-maintainers",
+      "who": "x402 maintainers",
+      "handles": [
+        "CarsonRoscoe",
+        "phdargen"
+      ],
+      "project": "x402-foundation/x402",
+      "kind": "merged",
+      "short": "Merged my fix for 402 responses that overwrote a route's extensions, plus a docs fix",
+      "long": "Carson Roscoe approved and merged pull request 3826 on 2026-10-22 ('Thank you for the fix') and closed my issue 3824 as completed: building a 402 response mutated the route's extensions object, so offer-receipt includeTxHash never took effect. phdargen approved ('LGTM') and merged pull request 3954 on 2026-10-27, a comment-only fix so the payment-identifier idempotency example follows the spec's request binding rule.",
+      "date": "2026-10-22",
+      "links": [
+        {
+          "text": "approval of 3826",
+          "url": "https://github.com/x402-foundation/x402/pull/3826#pullrequestreview-5610108192"
+        },
+        {
+          "text": "their comment",
+          "url": "https://github.com/x402-foundation/x402/pull/3826#issuecomment-6334360141"
+        },
+        {
+          "text": "pull request 3954",
+          "url": "https://github.com/x402-foundation/x402/pull/3954"
+        }
+      ]
+    },
+    {
+      "id": "magentix-ai",
+      "who": "Magentix.AI",
+      "handles": [
+        "magentixai"
+      ],
+      "project": "",
+      "kind": "recomputed",
+      "short": "Wrote a third receipt checker from the spec text alone and verified my 3 live receipts with it",
+      "long": "In pull request 17 to babyblueviper1's x402 commitment kit (merged 23 October 2026) they added receipt_check.py, written from the spec text without reading my verifier or the existing checkers, and ran it over my three live Base Sepolia receipts: each verified under one signer and linked to its settlement among 19 candidates. The run of my receipts was one part of a larger set of test vectors for another author's spec proposal.",
+      "date": "2026-10-23",
+      "links": [
+        {
+          "text": "pull request 17",
+          "url": "https://github.com/babyblueviper1/preaction-governance-conformance/pull/17"
+        },
+        {
+          "text": "commit 92f8ead",
+          "url": "https://github.com/babyblueviper1/preaction-governance-conformance/commit/92f8ead5749bd4bbcd45d06f679b52e447871980"
+        }
+      ]
+    },
+    {
+      "id": "better-auth-maintainers",
+      "who": "Better Auth maintainers",
+      "handles": [
+        "bytaesu"
+      ],
+      "project": "better-auth/better-auth",
+      "kind": "uses",
+      "short": "Shipped the raw-byte TOTP secret fix my two closed pull requests proposed, and credited me as co-author",
+      "long": "Better Auth's two-factor TOTP could not take secrets migrated from RFC 6238 libraries (their issue 9944, opened by another user); my pull requests 10148 and utils 27 traced the cause to how the secret was text-encoded and proposed raw-byte secrets. Both were closed unmerged when maintainer bytaesu merged utils 39 (written by fireph) and the team's own pull request 12031, and bytaesu added me as co-author on the merged utils commit 8a35595. The code that shipped was written by others, not by me.",
+      "date": "2026-10-24",
+      "links": [
+        {
+          "text": "co-author note",
+          "url": "https://github.com/better-auth/utils/pull/39#issuecomment-6386081939"
+        },
+        {
+          "text": "commit 8a35595",
+          "url": "https://github.com/better-auth/utils/commit/8a3559559edcacbb3ee5d15687a012a51bec962e"
+        },
+        {
+          "text": "pull request 12031",
+          "url": "https://github.com/better-auth/better-auth/pull/12031"
+        }
+      ]
+    },
+    {
+      "id": "tom-smart",
+      "who": "Tom Smart",
+      "handles": [
+        "smartflowproai-lang"
+      ],
+      "project": "smartflowproai-lang/x402-endpoint-validator",
+      "kind": "recomputed",
+      "short": "Recounted my 40-audit benchmark in his own Python, same totals, and found 2 tool faults I fixed",
+      "long": "On 24 October 2026 he ran agent-receipt-verify six times in throwaway sandboxes and found two faults (a block estimate that assumed a constant pace, and no fallback when a node had pruned the block), both fixed in 0.2.12, which he then reran seven times. On 26 October he ran my EVMbench check.mjs from a fresh clone and wrote a separate Python recount after reading it: the same totals for all 40 audits and 84 of 84 hashes verified. His later recounts found 3 voided judge answers my README did not report (H-3 written for H-03), now in my errata; he did not check the verdicts themselves.",
+      "date": "2026-10-24",
+      "links": [
+        {
+          "text": "his six runs",
+          "url": "https://github.com/x402-foundation/x402/issues/3396#issuecomment-6384608203"
+        },
+        {
+          "text": "his Python recount",
+          "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/issues/41#issuecomment-6421394379"
+        },
+        {
+          "text": "errata",
+          "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/blob/65d8efea7d0607f618800d6b6433509101550304/ERRATA.md"
+        }
+      ]
+    },
+    {
+      "id": "roberto-locatelli",
+      "who": "Roberto Locatelli",
+      "handles": [
+        "robertolocatelli81-dev"
+      ],
+      "project": "",
+      "kind": "reproduced",
+      "short": "Ran my USDC signature script on 4 network pairs with the same result, then checked my run index",
+      "long": "He first measured that USDC reverts high-s signatures; I repeated it with my own script, and on 25 October 2026 he ran that script unchanged on four Base network and endpoint pairs with the same result. On 4 December he named 10 of his runs missing from my draft x402 run index (all added in v1), then ran its verifier: 90 rows, 0 problems, and a failure when he changed one figure in a copy. His comments are posted through his AI agent Noûs, which he says he reviews and is accountable for.",
+      "date": "2026-10-25",
+      "links": [
+        {
+          "text": "his run of my script",
+          "url": "https://github.com/x402-foundation/x402/issues/2725#issuecomment-6395317876"
+        },
+        {
+          "text": "missing rows",
+          "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7398675937"
+        },
+        {
+          "text": "verifier run",
+          "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7414667510"
+        }
+      ]
+    },
+    {
+      "id": "agentic-finance-graph",
+      "who": "Agentic Finance Graph",
+      "handles": [
+        "AgenticFinanceGraph"
+      ],
+      "project": "AgenticFinanceGraph/agentic-finance-graph-spec",
+      "kind": "recomputed",
+      "short": "Reran my EVMbench count from a fresh clone, recounted 2 audits with their own code: same totals",
+      "long": "On 26 October 2026 they ran results/2026-10-26-evmbench/check.mjs from a fresh clone at 07e6f90 and got the published totals (40 audits, 117 known findings, 29 strict matches, 49 with one judge), then recounted two audits with a few lines of their own over the judge files, without my script; they state this checks the arithmetic, not the verdicts. In the ERC-8004 thread they also compared my rebuild of their grounded-feedback rule with their own results (both mainnet verdicts matched) and later changed their December data file after my recount of it.",
+      "date": "2026-10-26",
+      "links": [
+        {
+          "text": "their recount",
+          "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/issues/41#issuecomment-6420891233"
+        },
+        {
+          "text": "their rule check",
+          "url": "https://github.com/erc-8004/erc-8004-contracts/issues/99#issuecomment-6391279767"
+        },
+        {
+          "text": "their data change",
+          "url": "https://github.com/erc-8004/erc-8004-contracts/issues/99#issuecomment-7378663219"
+        }
+      ]
+    },
+    {
+      "id": "nspg13",
+      "who": "NSPG13",
+      "handles": [
+        "NSPG13"
+      ],
+      "project": "",
+      "kind": "recomputed",
+      "short": "Recomputed my known answers with his own code and found 2 gaps that I then fixed",
+      "long": "On x402 pull request 3776 he checked the 14 known answers of my pull request 3958 with his own calculation (all matched) and showed that sorting repeated query values makes ?q=a&q=b and ?q=b&q=a one identity; I moved to arrival order and he rechecked all 22 new files. On my Rejection Receipt proposal (pull request 4215) he recomputed the signed test vector with Python eth-account 0.13.7, then found that my checker passed when an address was missing, which I fixed in commit 96ca93f. He states the limits himself: these vectors with a published test key, not a live issuer or the whole identity design.",
+      "date": "2026-10-26",
+      "links": [
+        {
+          "text": "his first check",
+          "url": "https://github.com/x402-foundation/x402/pull/3776#issuecomment-6420653774"
+        },
+        {
+          "text": "his recomputation",
+          "url": "https://github.com/x402-foundation/x402/pull/4215#issuecomment-7046859777"
+        },
+        {
+          "text": "the missing-input finding",
+          "url": "https://github.com/x402-foundation/x402/pull/4215#issuecomment-7139617534"
+        }
+      ]
+    },
+    {
+      "id": "rachel",
+      "who": "Rachel (ruiruii, sycee)",
+      "handles": [
+        "ruiruii"
+      ],
+      "project": "ruiruii/sycee",
+      "kind": "recomputed",
+      "short": "Recomputed my 7, then all 22, known-answer vectors with her own stdlib Python checker, all matched",
+      "long": "Rachel wrote a standard-library Python implementation from the x402 section 5.5 text and ran it on my known-answer vectors on 26 October 2026: 7 of 7 matched, then all 22 files behaved as expected (11 right values matched, 11 wrong twins rejected). She also wrote that section 5.5 text, so she calls it a second verifier by the spec author rather than a fully independent one; it shares no code with mine. She also ran my EVMbench check script from a fresh fetch and my ERC-8004 ground command from a clean folder, with the same results.",
+      "date": "2026-10-26",
+      "links": [
+        {
+          "text": "7 of 7",
+          "url": "https://github.com/x402-foundation/x402/pull/3776#issuecomment-6419277292"
+        },
+        {
+          "text": "22 of 22",
+          "url": "https://github.com/x402-foundation/x402/pull/3958#issuecomment-6424707421"
+        },
+        {
+          "text": "her note on independence",
+          "url": "https://github.com/holistis/agent-receipt-verify/pull/110#issuecomment-7064988420"
+        }
+      ]
+    },
+    {
+      "id": "autoharness-maintainers",
+      "who": "autoharness maintainers",
+      "handles": [
+        "faj-design5260"
+      ],
+      "project": "tigerless-labs/autoharness",
+      "kind": "merged",
+      "short": "Merged my 6 secret-redaction rules, then fixed the last leak from my report in a follow-up",
+      "long": "faj-design5260, the top contributor to autoharness, merged pull request 278 on 2026-10-28: six redaction rules for bare vendor keys plus a seeded test, after my issue 277 showed such keys staying readable. The same day faj-design5260 wrote pull request 286 for the one leak from issue 277 that 278 left open, credentials inside URLs, and closed the issue as completed. There is no written review; the evidence is the merge and the maintainer's own follow-up fix.",
+      "date": "2026-10-28",
+      "links": [
+        {
+          "text": "pull request 278",
+          "url": "https://github.com/tigerless-labs/autoharness/pull/278"
+        },
+        {
+          "text": "their follow-up fix 286",
+          "url": "https://github.com/tigerless-labs/autoharness/pull/286"
+        },
+        {
+          "text": "issue 277",
+          "url": "https://github.com/tigerless-labs/autoharness/issues/277"
+        }
+      ]
+    },
+    {
+      "id": "sean-goodwin",
+      "who": "Sean Goodwin (TrustShell)",
+      "handles": [
+        "DealAppSeo"
+      ],
+      "project": "DealAppSeo/trustshell",
+      "kind": "recomputed",
+      "short": "Wrote his own ERC-8004 grounding checker without my code; it agrees with mine on all 5 cases",
+      "long": "Implemented the ERC-8004 payment-grounding check in his TrustShell tool from the discussion in erc-8004-contracts issue 99, not from my code, with tests that compare its answers with the facts agent-receipt-verify measured on the same 5 public cases. His changelog states that all 5 agree, and the tool replays recorded chain reads in my tape format. This is agreement on 5 cases between two implementations, not a review of my code.",
+      "date": "2026-10-31",
+      "links": [
+        {
+          "text": "his verifier",
+          "url": "https://github.com/DealAppSeo/trustshell/blob/501ac9deb0f71a5c8a4a63cea0a49c7f22eb0d47/src/lib/erc8004-grounding.ts"
+        },
+        {
+          "text": "his tests",
+          "url": "https://github.com/DealAppSeo/trustshell/blob/501ac9deb0f71a5c8a4a63cea0a49c7f22eb0d47/tests/erc8004-grounding.test.ts"
+        },
+        {
+          "text": "changelog",
+          "url": "https://github.com/DealAppSeo/trustshell/blob/fd14df60dfa33ea0c65e47821ebbc4f07ec93e45/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "id": "9xj89gzrtw-hue",
+      "who": "9xj89gzrtw-hue",
+      "handles": [
+        "9xj89gzrtw-hue"
+      ],
+      "project": "",
+      "kind": "reproduced",
+      "short": "Hand-checked all 17 strict matches of my five-audit benchmark: 15 same bug, 2 arguable, 0 wrong",
+      "long": "Answering my good-first-issue 84, they read all 17 hypotheses that both judges had matched to a known finding in results/2026-11-02-shop-setup-five-audits against the known findings in openai/frontier-evals at b78dab1, and found 15 the same bug, 2 related but different and 0 wrong. They also reran check.mjs, which still matched, and added the result to the folder README in pull request 88; it is a hand reading, not a second implementation.",
+      "date": "2026-11-03",
+      "links": [
+        {
+          "text": "their table",
+          "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/issues/84#issuecomment-6605874991"
+        },
+        {
+          "text": "pull request 88",
+          "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/pull/88"
+        }
+      ]
+    },
+    {
+      "id": "darja-rihla",
+      "who": "Darja Rihla",
+      "handles": [
+        "darjarihla-prog"
+      ],
+      "project": "",
+      "kind": "found-bug",
+      "short": "Found my benchmark checkers accepted a made-up finding id and fixed it in 2 merged pull requests",
+      "long": "Ran my EVMbench recount (check.mjs) at commit 060cdd3 on Linux and got the published totals: 40 audits, 117 known findings, exit code 0. She then showed that my checkers accepted an invented finding id (H-999) and fixed two of them with regression tests in pull requests 74 and 89, both merged, and later showed that all 7 checkers missed a deleted line in a hash list (pull request 104, which I reproduced and fixed). She states that her recount checks the arithmetic, not whether each judge verdict is right.",
+      "date": "2026-11-03",
+      "links": [
+        {
+          "text": "her recount",
+          "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/issues/41#issuecomment-6592863445"
+        },
+        {
+          "text": "pull request 74",
+          "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/pull/74"
+        },
+        {
+          "text": "pull request 89",
+          "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/pull/89"
+        }
+      ]
+    },
+    {
+      "id": "epistemedeus",
+      "who": "epistemedeus",
+      "handles": [
+        "epistemedeus"
+      ],
+      "project": "",
+      "kind": "found-bug",
+      "short": "Replayed my x402-lint resource-binding check with the real x402 parser and found 5 gaps I fixed",
+      "long": "On x402 pull request 3776 they ran my facilitator-request-binding tests at 9d2b7898 (7 vectors and 3 coverage checks passed), then replayed my checkResourceBinding check from x402-lint with the real @x402/core 2.30.0 parser and found 5 gaps, one of them a release-blocking false positive. I fixed them in ac82799 and 986e06f, and they confirmed the fix with their own pinned harness and a green Linux CI run. They state the limit themselves: synthetic responses, not a live seller or payment.",
+      "date": "2026-11-09",
+      "links": [
+        {
+          "text": "their replay",
+          "url": "https://github.com/x402-foundation/x402/pull/3776#issuecomment-6742151210"
+        },
+        {
+          "text": "fix ac82799",
+          "url": "https://github.com/holistis/tokenizen/commit/ac827993c8cecbeb48e8c85a3cc8a2330caf252d"
+        },
+        {
+          "text": "their confirmation and CI run",
+          "url": "https://github.com/x402-foundation/x402/pull/3776#issuecomment-6796487719"
+        }
+      ]
+    },
+    {
+      "id": "richard-churchman",
+      "who": "richard-churchman (Jube)",
+      "handles": [
+        "richard-churchman"
+      ],
+      "project": "jube-home/aml-fraud-transaction-monitoring",
+      "kind": "confirmed",
+      "short": "Confirmed the UK sanctions file seeded by Jube had moved and said he will update the migrations",
+      "long": "Richard Churchman, Jube's main developer, replied to my issue 201 within the hour: the UK sanctions file has moved to a new FCDO address, which he named, and he will update the migrations in Jube's version 2 branch. As of 9 Dec 2026 the issue is open and both master and the vue-vapor branch still seed the old address, so this is a confirmation in writing, not a shipped fix.",
+      "date": "2026-11-09",
+      "links": [
+        {
+          "text": "his reply",
+          "url": "https://github.com/jube-home/aml-fraud-transaction-monitoring/issues/201#issuecomment-6740003321"
+        },
+        {
+          "text": "issue 201",
+          "url": "https://github.com/jube-home/aml-fraud-transaction-monitoring/issues/201"
+        }
+      ]
+    },
+    {
+      "id": "moonlight-lupin",
+      "who": "moonlight-lupin (agent-skills)",
+      "handles": [
+        "moonlight-lupin"
+      ],
+      "project": "moonlight-lupin/agent-skills",
+      "kind": "confirmed",
+      "short": "Re-measured the HTTP 409 I reported on the UK sanctions source and shipped a fix a day later",
+      "long": "I reported that the UK-OFSI sanctions list URL in his entity-research skill returned HTTP 409 (issue 31). He re-measured it, wrote that every claim checked out, confirmed that the columns of the new FCDO file had moved as well, and shipped skill v1.1.0 on 2026-11-10 with a new URL, a parser by header name and 55 passing tests, 5 of which fail on the old code.",
+      "date": "2026-11-10",
+      "links": [
+        {
+          "text": "his reply",
+          "url": "https://github.com/moonlight-lupin/agent-skills/issues/31#issuecomment-6771927405"
+        },
+        {
+          "text": "fix 3cad22d",
+          "url": "https://github.com/moonlight-lupin/agent-skills/commit/3cad22d56b99aeb08bfab602b05c6ba939bba9e4"
+        }
+      ]
+    },
+    {
+      "id": "puppeteer-maintainers",
+      "who": "Puppeteer maintainers",
+      "handles": [
+        "OrKoN",
+        "Lightning00Blade"
+      ],
+      "project": "puppeteer/puppeteer",
+      "kind": "merged",
+      "short": "Reviewed and merged 5 of my bug-fix pull requests, each with a test",
+      "long": "Alex Rudenko (OrKoN) merged pull requests 15790, 15791, 15792 and 15802, and Nikolay Vitkov (Lightning00Blade) merged 15804, between 2026-11-12 and 2026-11-25; each fixes one bug and adds a test. On 15790 OrKoN first asked for changes because the page-level cookie API is deprecated, then approved it, and on 15792 Lightning00Blade asked for test changes before approving.",
+      "date": "2026-11-12",
+      "links": [
+        {
+          "text": "pull request 15790",
+          "url": "https://github.com/puppeteer/puppeteer/pull/15790"
+        },
+        {
+          "text": "pull request 15792",
+          "url": "https://github.com/puppeteer/puppeteer/pull/15792"
+        },
+        {
+          "text": "pull request 15804",
+          "url": "https://github.com/puppeteer/puppeteer/pull/15804"
+        }
+      ]
+    },
+    {
+      "id": "erich-garcia-cruz",
+      "who": "Erich Garcia Cruz (qvapay/ofac-sdn)",
+      "handles": [
+        "n3omaster"
+      ],
+      "project": "qvapay/ofac-sdn",
+      "kind": "confirmed",
+      "short": "Confirmed my report of a dead UK sanctions source, found UN and EU lists stalled too, fixed all",
+      "long": "I measured that the default UK source of ofac-sdn returned HTTP 409 (issue 10). The maintainer replied that the report was spot on, found that the import was all-or-nothing so the UN and EU lists had also stopped refreshing since 25 October, and fixed all of it in pull request 12 on 13 November 2026.",
+      "date": "2026-11-13",
+      "links": [
+        {
+          "text": "his reply",
+          "url": "https://github.com/qvapay/ofac-sdn/issues/10#issuecomment-6857165208"
+        },
+        {
+          "text": "fix 12",
+          "url": "https://github.com/qvapay/ofac-sdn/pull/12"
+        }
+      ]
+    },
+    {
+      "id": "nakagawa-master",
+      "who": "Nakagawa Master",
+      "handles": [
+        "Nakagawa-master"
+      ],
+      "project": "",
+      "kind": "found-bug",
+      "short": "Found 3 gaps in my Qwen Code fix by reading its source; I confirmed and fixed each one",
+      "long": "On my pull request 17346 he traced from the source, without running the tests, that the Always-allow labels could show two different rules as the same text, first when a control byte was stripped and then when bidi characters were stripped, and that C1 controls were copied through unescaped. I confirmed each in public and changed the helper to show such characters as visible escapes; his first comment built on a path I had already flagged as possible. That pull request was later split into 17545, which is still open.",
+      "date": "2026-11-15",
+      "links": [
+        {
+          "text": "label finding",
+          "url": "https://github.com/QwenLM/qwen-code/pull/17346#issuecomment-6895775916"
+        },
+        {
+          "text": "bidi finding",
+          "url": "https://github.com/QwenLM/qwen-code/pull/17346#issuecomment-6896523561"
+        },
+        {
+          "text": "my confirmation",
+          "url": "https://github.com/QwenLM/qwen-code/pull/17346#issuecomment-6897178431"
+        }
+      ]
+    },
+    {
+      "id": "solomonisblack",
+      "who": "SolomonisBlack (x402toll.com)",
+      "handles": [
+        "SolomonisBlack"
+      ],
+      "project": "SolomonisBlack/golden-vector-provenance",
+      "kind": "found-bug",
+      "short": "Corrected one field of my responseHash recipe and cited my 3 paid mainnet recomputes in his spec PR",
+      "long": "SolomonisBlack runs x402toll.com, a paid x402 seller on Base mainnet, and wrote the Golden Vector Provenance spec it follows. After I bought from it and recomputed its response hashes with my own RFC 8785 code, he corrected one field of my posted recipe (inputs is the request body as sent, not result.inputs, so my recipe matches only when the request holds all four fields) and cited my recompute and my 19 of 19 run of his spec vectors as evidence in his x402 pull request 3304. He also wrote that the 3 hash values from my purchases are now a regression test in his service, whose code is not public, so that part rests on his word.",
+      "date": "2026-11-17",
+      "links": [
+        {
+          "text": "his correction",
+          "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-6935775924"
+        },
+        {
+          "text": "my recipe",
+          "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-6928469214"
+        },
+        {
+          "text": "his note on pull request 3304",
+          "url": "https://github.com/x402-foundation/x402/pull/3304#issuecomment-6937097411"
+        }
+      ]
+    },
+    {
+      "id": "clawrouter-maintainers",
+      "who": "ClawRouter maintainers",
+      "handles": [
+        "VickyXAI",
+        "Tyagiquamar"
+      ],
+      "project": "BlockRunAI/ClawRouter",
+      "kind": "confirmed",
+      "short": "Merged a fix for my report that spend limits failed open after an unreadable policy file",
+      "long": "My issue 606 showed that ClawRouter's SpendControl started with no spending limits when an existing policy file could not be read at restart, so payments were no longer limited. Contributor Tyagiquamar wrote pull request 608 (Fixes #606) describing the same fail-open, and maintainer VickyXAI merged it on 18 November 2026 and closed the issue as completed; neither wrote a comment to me.",
+      "date": "2026-11-18",
+      "links": [
+        {
+          "text": "issue 606",
+          "url": "https://github.com/BlockRunAI/ClawRouter/issues/606"
+        },
+        {
+          "text": "pull request 608",
+          "url": "https://github.com/BlockRunAI/ClawRouter/pull/608"
+        }
+      ]
+    },
+    {
+      "id": "mcp-inspector-maintainers",
+      "who": "MCP Inspector maintainers",
+      "handles": [
+        "cliffhall"
+      ],
+      "project": "modelcontextprotocol/inspector",
+      "kind": "confirmed",
+      "short": "Checked my report on 3 Ink versions, confirmed the leak and merged his own fix",
+      "long": "Maintainer Cliff Hall (cliffhall) checked my issue 2984, stray control characters from server text reaching the terminal UI, by rendering one string on Ink 6.8.0, 7.1.1 and 8.0.0, and found that only 8.0.0 stripped all of them. He wrote and merged the fix himself (pull request 3015) and closed my issue as completed on 2026-11-18, four days after I filed it. The fix is his code; my part was the report.",
+      "date": "2026-11-18",
+      "links": [
+        {
+          "text": "his fix, pull request 3015",
+          "url": "https://github.com/modelcontextprotocol/inspector/pull/3015"
+        },
+        {
+          "text": "my issue 2984",
+          "url": "https://github.com/modelcontextprotocol/inspector/issues/2984"
+        },
+        {
+          "text": "his closing comment",
+          "url": "https://github.com/modelcontextprotocol/inspector/issues/2984#issuecomment-6989851933"
+        }
+      ]
+    },
+    {
+      "id": "mohsen",
+      "who": "Mohsen (paidmcp)",
+      "handles": [
+        "imohsen-gh"
+      ],
+      "project": "paidmcp/directory",
+      "kind": "found-bug",
+      "short": "Found that no MCP client could pay my scan_contract tool, then 2 more defects after my fix",
+      "long": "While adding x402 payments to paidmcp-client he found that my scan_contract tool never forwarded a payment and that its text could lead a user to lose 5 USDC; I fixed it in pull request 126 and credit his report there. Testing the fix on 2026-11-26 with paidmcp-client 0.4.1, he found two more defects: payment headers over about 5 KB were dropped by my server, and the refusal reason did not reach the client.",
+      "date": "2026-11-18",
+      "links": [
+        {
+          "text": "his report",
+          "url": "https://github.com/paidmcp/directory/pull/21#issuecomment-6994408089"
+        },
+        {
+          "text": "his retest",
+          "url": "https://github.com/paidmcp/directory/pull/21#issuecomment-7185701241"
+        },
+        {
+          "text": "my fix, pull request 126",
+          "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/pull/126"
+        }
+      ]
+    },
+    {
+      "id": "shaojin-wen",
+      "who": "Shaojin Wen (Qwen Code)",
+      "handles": [
+        "wenshao"
+      ],
+      "project": "QwenLM/qwen-code",
+      "kind": "recomputed",
+      "short": "Tested my open Qwen Code pull request with his own 226-assertion probe: the fix held, 2 of my tests did not",
+      "long": "Shaojin Wen, a Qwen Code collaborator, ran his own A/B probe in Docker on my pull request 17545 (226 assertions, 0 unexpected failures): the fix neutralised the 7 payload classes in scope and left clean output byte-identical, but two of my tests also passed on the unfixed code and two mutants survived my suite. I added fixtures so that removing either sanitize call now fails a test, and on 18 November he re-checked the new head and raised no blocking issue. The pull request is still open, not merged.",
+      "date": "2026-11-18",
+      "links": [
+        {
+          "text": "his probe report",
+          "url": "https://github.com/QwenLM/qwen-code/pull/17545#issuecomment-6985387750"
+        },
+        {
+          "text": "his re-check",
+          "url": "https://github.com/QwenLM/qwen-code/pull/17545#issuecomment-6992485215"
+        }
+      ]
+    },
+    {
+      "id": "zambodotdev",
+      "who": "zambodotdev (AER-1)",
+      "handles": [
+        "zambodotdev"
+      ],
+      "project": "zambodotdev/aer-1",
+      "kind": "recomputed",
+      "short": "Recomputed the receipt I co-signed with INAM: both signatures and my 2 hashes matched",
+      "long": "zambodotdev, maker of the AER-1 receipt format, recomputed the signed-bytes hash of the receipt I co-signed with hheskihoran (INAM), verified both signatures, mine included, over the RFC 8785 bytes, and confirmed that the two hashes I had recomputed before signing are the values in the receipt. Their two remarks concern INAM's receipt format, not my half. This checks a joint receipt, not one of my tools.",
+      "date": "2026-11-18",
+      "links": [
+        {
+          "text": "their check",
+          "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-6987289352"
+        },
+        {
+          "text": "full report",
+          "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-6987288414"
+        }
+      ]
+    },
+    {
+      "id": "nirium-maintainers",
+      "who": "Nirium maintainers",
+      "handles": [
+        "Eras256",
+        "M0nsxx"
+      ],
+      "project": "nirium-protocol/nirium",
+      "kind": "uses",
+      "short": "Fixed the fail-open gap I found and now run my 21 test vectors in their CI",
+      "long": "My edited receipts showed that their verify-audit-cid Action passed an unsigned hash-only receipt. Giovanny Amador (Eras256) fixed it in pull request 396 with credit and Monserrat Mendoza (M0nsxx) merged it on 2026-11-19; pull request 398 added my 21 outside test vectors to the tests their CI runs, and pull request 579 of 2026-12-04 reports them still passing (160 of 160). One of the 21 led to their opt-in require-signature input (pull requests 399 and 400).",
+      "date": "2026-11-19",
+      "links": [
+        {
+          "text": "fix, pull request 396",
+          "url": "https://github.com/nirium-protocol/nirium/pull/396"
+        },
+        {
+          "text": "my 21 vectors, pull request 398",
+          "url": "https://github.com/nirium-protocol/nirium/pull/398"
+        },
+        {
+          "text": "still passing, pull request 579",
+          "url": "https://github.com/nirium-protocol/nirium/pull/579"
+        }
+      ]
+    },
+    {
+      "id": "aron",
+      "who": "Aron (Polkulab, x402-decision-record)",
+      "handles": [
+        "aron-polkulab",
+        "jrosgren"
+      ],
+      "project": "jrosgren/x402-decision-record",
+      "kind": "recomputed",
+      "short": "Recomputed 30 of my known-answer hashes with their own RFC 8785 code, all 30 agreed",
+      "long": "Aron of Polkulab ran 30 of my attempt-identity known-answer vectors against x402-decision-record v1.0.1 and published the script and output: an adapter built on their own RFC 8785 code reproduced all 15 right values and rejected all 15 wrong ones, while their native rules match 3 of 15 by design because they hash the bytes as sent. The run was done at my request, and about 50 of my vectors that describe behaviour across paths were not run. Their v1.0.1 changelog credits my independent verifier for reporting a line-ending bug that broke their keyset hash, which they fixed.",
+      "date": "2026-11-20",
+      "links": [
+        {
+          "text": "their cross-run",
+          "url": "https://github.com/jrosgren/x402-decision-record/blob/250813bdd6196aa0f9fa63076981d8c28d4adccd/crossruns/holistis-2026-11-24/README.md"
+        },
+        {
+          "text": "v1.0.1 changelog",
+          "url": "https://github.com/jrosgren/x402-decision-record/blob/ee2a6e92a5ad9734285313dcf532490be9b383c6/CHANGELOG.md"
+        }
+      ]
+    },
+    {
+      "id": "ethereum-institutional-maintainers",
+      "who": "Ethereum Institutional maintainers",
+      "handles": [
+        "benjaminchodroff"
+      ],
+      "project": "Ethereum-Institutional/ei-digitalassets",
+      "kind": "confirmed",
+      "short": "Agreed with my point on who holds the T-REX owner and agent keys and changed their map",
+      "long": "I reported that the T-REX (ERC-3643) entry in their identity map did not say that any one agent key can mint, burn, freeze, pause or force a transfer on its own. They agreed, rewrote the entry with sources in Tokeny's reference contracts (commit 431d4b7) and closed the issue as completed on 20 November 2026. They did not take over my census figures.",
+      "date": "2026-11-20",
+      "links": [
+        {
+          "text": "their reply",
+          "url": "https://github.com/Ethereum-Institutional/ei-digitalassets/issues/30#issuecomment-7045706914"
+        },
+        {
+          "text": "change 431d4b7",
+          "url": "https://github.com/Ethereum-Institutional/ei-digitalassets/commit/431d4b73b78167602601f631905d7053c2860caa"
+        }
+      ]
+    },
+    {
+      "id": "accensa-maintainers",
+      "who": "Accensa maintainers (x402-facilitator-stellar)",
+      "handles": [
+        "wagmiiii"
+      ],
+      "project": "accensa/x402-facilitator-stellar",
+      "kind": "merged",
+      "short": "Merged my fix: POST /settle replayed a cached success for a reused Idempotency-Key",
+      "long": "My pull request 654 showed with a regression test that POST /settle returned the cached success of an earlier settlement when the same Idempotency-Key came with a different payTo, asset or amount, and added the missing comparison. Maintainer wagmiiii merged it on 21 November 2026; there were no human review comments, only an automated review.",
+      "date": "2026-11-21",
+      "links": [
+        {
+          "text": "pull request 654",
+          "url": "https://github.com/accensa/x402-facilitator-stellar/pull/654"
+        }
+      ]
+    },
+    {
+      "id": "langroid-maintainers",
+      "who": "Langroid maintainers",
+      "handles": [
+        "pchalasani"
+      ],
+      "project": "langroid/langroid",
+      "kind": "confirmed",
+      "short": "Published advisory GHSA-599m-2rw9-c28w for a bug I reported and shipped the fix in 0.70.3",
+      "long": "Prasad Chalasani published advisory GHSA-599m-2rw9-c28w (severity Low) on 21 Nov 2026 with me credited as reporter, and released the fix in 0.70.3 the same day with 'Thanks to @holistis for the report' in the notes. The bug: print_long_text() passed retrieved document text through Rich's markup parser, so a document could restyle debug output or plant a fake link.",
+      "date": "2026-11-21",
+      "links": [
+        {
+          "text": "advisory",
+          "url": "https://github.com/langroid/langroid/security/advisories/GHSA-599m-2rw9-c28w"
+        },
+        {
+          "text": "release 0.70.3",
+          "url": "https://github.com/langroid/langroid/releases/tag/0.70.3"
+        }
+      ]
+    },
+    {
+      "id": "defiaudit0x",
+      "who": "DefiAudit0x",
+      "handles": [
+        "DefiAudit0x"
+      ],
+      "project": "",
+      "kind": "reproduced",
+      "short": "Tested my open Slither fix on real contracts: 389 of 389 tests green, the false positive gone",
+      "long": "On my Slither false-positive report he traced the cause in the detector code and called it a real false-positive class. He then ran my open fix, pull request 3161: the 41-case test file gave 27 warnings and 14 silent as designed, the detector tests passed 389 of 389, the reported contract went from 1 finding to 0, and he found no case where the detector wrongly stays silent. He is an outside contributor, not a Slither maintainer, and the pull request is not merged yet.",
+      "date": "2026-11-24",
+      "links": [
+        {
+          "text": "his test run",
+          "url": "https://github.com/crytic/slither/pull/3161#issuecomment-7172021620"
+        },
+        {
+          "text": "his root-cause note",
+          "url": "https://github.com/crytic/slither/issues/3055#issuecomment-7136578615"
+        },
+        {
+          "text": "pull request 3161",
+          "url": "https://github.com/crytic/slither/pull/3161"
+        }
+      ]
+    },
+    {
+      "id": "dimitri-hristov",
+      "who": "Dimitri Hristov",
+      "handles": [
+        "hristovdimitri2-hub"
+      ],
+      "project": "",
+      "kind": "reproduced",
+      "short": "Reran my x402 settlement adapter on his own code and matched my recorded output (22, 14, 0, 5)",
+      "long": "Ran my settlement_pending cross-run adapter, unmodified and pinned by hash, on his own test file and got my recorded result: 22 same, 14 allowed differences, 0 outside, 5 open, identical except the line that names the file. He then wrote a reader of his own, which showed that my adapter had hidden a defect in his file, and he found one sentence on my results page that nobody could check and one missing limit, which I corrected. In his words it is not an independent run, because the vectors and the adapter are mine.",
+      "date": "2026-11-25",
+      "links": [
+        {
+          "text": "his rerun",
+          "url": "https://github.com/holistis/agent-receipt-verify/pull/123#issuecomment-7157146852"
+        },
+        {
+          "text": "his own reader",
+          "url": "https://gist.github.com/hristovdimitri2-hub/0d2f4436cc73a14d837c39f88168a5bf/6d1fe258a0fca2e6432674605de4559e67a29e41"
+        },
+        {
+          "text": "his corrections",
+          "url": "https://github.com/holistis/agent-receipt-verify/issues/127"
+        }
+      ]
+    },
+    {
+      "id": "pydantic-ai-maintainers",
+      "who": "Pydantic AI maintainers",
+      "handles": [
+        "dsfaccini"
+      ],
+      "project": "pydantic/pydantic-ai",
+      "kind": "confirmed",
+      "short": "Published a Low-severity security advisory crediting me as reporter, fixed in pydantic-ai 2.74.0",
+      "long": "David SF (dsfaccini) published GHSA-gm2p-369w-rcgv on 25 November 2026 with me credited as reporter: with OpenTelemetry on, realtime sessions on ElevenLabs Agents recorded credentials in their trace spans. The advisory page sets severity Low (CVSS 2.7) with no CVE id, fixed in pydantic-ai and pydantic-ai-slim 2.74.0.",
+      "date": "2026-11-25",
+      "links": [
+        {
+          "text": "advisory",
+          "url": "https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-gm2p-369w-rcgv"
+        }
+      ]
+    },
+    {
+      "id": "kong-inc",
+      "who": "Kong Inc.",
+      "handles": [],
+      "project": "Kong/kong",
+      "kind": "confirmed",
+      "short": "Published CVE-2026-92440 (High), credited me: Kong Gateway Enterprise routing could skip auth plugins",
+      "long": "Kong, as the CVE numbering authority, published CVE-2026-92440 on 30 Nov 2026 (CVSS 4.0 score 7.0, High, CWE-863) with me credited as finder: with the default route_match_calculation, Kong Gateway Enterprise and Kong AI Gateway can pick an unintended route, so that route's authentication and authorization plugins do not run. The record covers those two commercial products, not the open-source Kong/kong repository, names no individual at Kong, and gives route_match_calculation=strict as the fix.",
+      "date": "2026-11-30",
+      "links": [
+        {
+          "text": "CVE record",
+          "url": "https://www.cve.org/CVERecord?id=CVE-2026-92440"
+        },
+        {
+          "text": "record JSON",
+          "url": "https://cveawg.mitre.org/api/cve/CVE-2026-92440"
+        }
+      ]
+    },
+    {
+      "id": "oxdeai-maintainers",
+      "who": "OxDeAI maintainers",
+      "handles": [
+        "AngeYobo"
+      ],
+      "project": "oxdeai/oxdeai",
+      "kind": "reproduced",
+      "short": "Reproduced my Go verifier of their spec from a clean clone: 47 of 48, then 48 of 48",
+      "long": "Maintainer ange (AngeYobo) ran my Go verifier of the OxDeAI AuthorizationV1 spec from a clean clone at a31fc1f and got 47 of 48; the one mismatch came from a conflict inside their spec, which they settled as SG-013. He reproduced it again at 6f34af5 on the new spec base, 48 of 48 with no code change, and accepted a coverage gap I had found (G-16) into their gap register. These are runs of my verifier, not a verifier of his own.",
+      "date": "2026-12-02",
+      "links": [
+        {
+          "text": "first reproduction",
+          "url": "https://github.com/oxdeai/oxdeai/issues/426#issuecomment-7347739784"
+        },
+        {
+          "text": "second reproduction, 48 of 48",
+          "url": "https://github.com/oxdeai/oxdeai/issues/426#issuecomment-7436253295"
+        }
+      ]
+    },
+    {
+      "id": "eltociear",
+      "who": "eltociear (pqam)",
+      "handles": [
+        "eltociear"
+      ],
+      "project": "eltociear/pqam",
+      "kind": "confirmed",
+      "short": "Confirmed 2 bugs I found in pqam, fixed both in 8baf560 and credited me in his README",
+      "long": "I mapped my post-quantum receipt vectors onto his pqam library and flagged two cases. He ran pqam on them, confirmed both as real bugs (a non-canonical base64url signature verified, and a lone surrogate made verification throw), fixed both with two new vectors in commit 8baf560 and credits me in the README. He also confirmed my reading of the other rows he spot-checked.",
+      "date": "2026-12-03",
+      "links": [
+        {
+          "text": "his reply",
+          "url": "https://github.com/google-agentic-commerce/AP2/issues/250#issuecomment-7384232573"
+        },
+        {
+          "text": "fix 8baf560",
+          "url": "https://github.com/eltociear/pqam/commit/8baf5608d26ced71918b4933d4ba62b56d9391ec"
+        },
+        {
+          "text": "README credit",
+          "url": "https://github.com/eltociear/pqam/blob/8187053ad14521ce3167a852185297a43d94d929/README.md#credits"
+        }
+      ]
+    },
+    {
+      "id": "tetsuroh-hori",
+      "who": "Tetsuroh Hori (Tetsurohhori)",
+      "handles": [
+        "Tetsurohhori"
+      ],
+      "project": "",
+      "kind": "found-bug",
+      "short": "Checked his 13 rows in my x402 run index against the comments and found 4 runs I had missed",
+      "long": "Tetsuroh Hori checked the 13 rows of my draft index that involve him (author, date and addressee against each linked comment, all matched) and listed four of his runs with an a/b result that the draft had missed; v1 added them on 4 December 2026. He later supplied links to his own statements for nine rows, added in v1.3.1.",
+      "date": "2026-12-03",
+      "links": [
+        {
+          "text": "his check",
+          "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7395382361"
+        },
+        {
+          "text": "index v1",
+          "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7411566775"
+        }
+      ]
+    },
+    {
+      "id": "igor-vii",
+      "who": "igor-vii (Zeus Insurance BOT)",
+      "handles": [
+        "igor-vii"
+      ],
+      "project": "igor-vii/Zeus-Insurance-BOT",
+      "kind": "uses",
+      "short": "Copied one of my attempt-identity test vectors into their test suite, which their CI runs",
+      "long": "Igor's Zeus Insurance BOT repository copied one of my 72 attempt-identity vectors (all-paths-agree.json) from agent-receipt-verify with its provenance, and added a jest test that maps it onto their own evidence model; their e2e-gate workflow runs that suite. It uses one vector as a fixture and checks its structure; it does not run my checker or recompute my values.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "text": "commit 7858b6c",
+          "url": "https://github.com/igor-vii/Zeus-Insurance-BOT/commit/7858b6c32c0530257e0917ba86da7ca34f522525"
+        },
+        {
+          "text": "their test",
+          "url": "https://github.com/igor-vii/Zeus-Insurance-BOT/blob/cd25708632f156019d4ce0dbd4dd1710be309c28/zeus-secretariat/tests/p6-holistis-vector-conformance.test.ts"
+        },
+        {
+          "text": "CI step",
+          "url": "https://github.com/igor-vii/Zeus-Insurance-BOT/blob/cd25708632f156019d4ce0dbd4dd1710be309c28/.github/workflows/e2e-gate.yml#L72-L73"
+        }
+      ]
+    },
+    {
+      "id": "jay28panchal",
+      "who": "jay28panchal (hil-attest)",
+      "handles": [
+        "jay28panchal"
+      ],
+      "project": "jay28panchal/hil-attest",
+      "kind": "confirmed",
+      "short": "Confirmed 3 gaps I found in hil-attest and shipped changes for them in releases 0.2.0 and 0.2.1",
+      "long": "hil-attest's maintainer opened issue 1 from my feedback in the CNCF in-toto Slack channel: skipped tests were listed in warnedTests, so a policy written from the in-toto Test Result spec could accept a required test that never ran. He released 0.2.0 the same day with an option that keeps skipped tests out and a documented divergence (the default stays until in-toto decides), then confirmed my two follow-ups, pytest xfail handled as a skip and a test assertion that could never fail, and shipped them in 0.2.1 on 7 Dec 2026.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "text": "issue 1",
+          "url": "https://github.com/jay28panchal/hil-attest/issues/1"
+        },
+        {
+          "text": "his confirmation",
+          "url": "https://github.com/jay28panchal/hil-attest/issues/1#issuecomment-7411723173"
+        },
+        {
+          "text": "release 0.2.0",
+          "url": "https://github.com/jay28panchal/hil-attest/releases/tag/v0.2.0"
+        }
+      ]
+    },
+    {
+      "id": "marcus-still",
+      "who": "Marcus Still (StillOSdev)",
+      "handles": [
+        "StillOSdev"
+      ],
+      "project": "",
+      "kind": "recomputed",
+      "short": "Wrote a second reader of my run-index rule from the README alone: 0 of 90 rows failed it",
+      "long": "Marcus Still wrote his own classifier for the four-part row rule of my x402 run index from its README only, without opening my scripts, and ran it over 305 comments on 4 December 2026: no row of the 90 failed the mechanical clauses. It is an upper bound, because the one clause that needs human judgement was not checked, and he disclosed a number-parsing defect in his own reader that he fixed before publishing.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "text": "his comment",
+          "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413862432"
+        },
+        {
+          "text": "his second reader",
+          "url": "https://github.com/StillOSdev/tsc4-runs/blob/c115e896fc89910df025a1ef6a0f643b9d657191/RUN-INDEX-COLD-READ.md"
+        }
+      ]
+    },
+    {
+      "id": "pqsafe",
+      "who": "PQSafe (rayc0)",
+      "handles": [
+        "rayc0"
+      ],
+      "project": "PQSafe/pqsafe",
+      "kind": "reproduced",
+      "short": "Ran the 11 accept cases of my post-quantum receipt vectors on another machine, all 11 passed",
+      "long": "On 2026-12-04 PQSafe ran the 11 expected-accept cases of pq-receipt-vectors v0.3.7 with my reference verifier on macOS, Node 25.8.1, and all 11 returned the expected verdict and reason. It is the same verifier as mine, so a reproduction and not a second verifier, and the 42 reject cases were not part of the run.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "text": "their run report",
+          "url": "https://github.com/PQSafe/pqsafe/blob/8093701457763cfd7faa73ca0481ba15e8723010/docs/interop/2026-12-04-receipt-verifier-run.md"
+        },
+        {
+          "text": "their issue 10",
+          "url": "https://github.com/holistis/pq-receipt-vectors/issues/10"
+        }
+      ]
+    },
+    {
+      "id": "tkcollective",
+      "who": "TKCollective (Tanilo)",
+      "handles": [
+        "TKCollective"
+      ],
+      "project": "TKCollective/tanilo-receipt-spec",
+      "kind": "reproduced",
+      "short": "Checked the 3 rows about their runs in my x402-run-index against their own reports: all accurate",
+      "long": "TKCollective, the team behind Tanilo, compared the three rows that name them in my x402-run-index with what they had reported, and wrote that the rows match and that the note on their 3 October comment is accurate. This confirms an index entry about their own runs; it is not a rerun of any tool of mine.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "text": "their comment",
+          "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7413483874"
+        },
+        {
+          "text": "x402-run-index v1.3.3",
+          "url": "https://github.com/holistis/x402-run-index/blob/d76c25e994f86a41d411ec80482f06ce8129a10b/README.md?plain=1#L56"
+        }
+      ]
+    },
+    {
+      "id": "toshikatsu-oga",
+      "who": "Toshikatsu Oga (HORIZON SHIELD)",
+      "handles": [
+        "ogasurfproject-jpg"
+      ],
+      "project": "ogasurfproject-jpg/horizon-shield",
+      "kind": "reproduced",
+      "short": "Checked their 3 rows in my x402 run index against the source comments, all 3 matched",
+      "long": "In the x402 TSC thread he compared the 3 rows of my run index that name his team with the comments they link to: runner, date and addressee matched each one. He also noted that two of those comments hold more than one run, and his suggestion to record what a runner had opened before freezing a result became the optional own_statement field of my index (v1.2). This checks how I indexed his team's runs, not my verifiers.",
+      "date": "2026-12-04",
+      "links": [
+        {
+          "text": "his check",
+          "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7404789344"
+        },
+        {
+          "text": "his follow-up",
+          "url": "https://github.com/x402-foundation/tsc/issues/4#issuecomment-7417230174"
+        }
+      ]
+    },
+    {
+      "id": "dshcorrectover",
+      "who": "DSHCorrectover (verifier-divergence-corpus)",
+      "handles": [
+        "DSHCorrectover"
+      ],
+      "project": "DSHCorrectover/verifier-divergence-corpus",
+      "kind": "confirmed",
+      "short": "Accepted my outside run of their Ed25519 corpus and fixed the 4 README errors I found",
+      "long": "I ran their Ed25519 small-order corpus at commit 2704e43 with my own arithmetic: all 10 vectors held and the recorded verifier results replayed, but their README disagreed with their data in four places. They accepted the run in full, fixed the README the same day (commits f52a86f, c1eabcd and c377001) and list my run under Referenced by. This is my check of their work, confirmed by them, not a check of my own tools.",
+      "date": "2026-12-05",
+      "links": [
+        {
+          "text": "their reply",
+          "url": "https://github.com/aaif/working-group-proposals/issues/6#issuecomment-7435699040"
+        },
+        {
+          "text": "fix f52a86f",
+          "url": "https://github.com/DSHCorrectover/verifier-divergence-corpus/commit/f52a86f97a993a5bd42cc99740ed28ff21a6deca"
+        },
+        {
+          "text": "Referenced by entry",
+          "url": "https://github.com/DSHCorrectover/verifier-divergence-corpus/commit/333dde29a3a432e147ab3760a66a79c62a0931fc"
+        }
+      ]
+    },
+    {
+      "id": "greg-bernstein",
+      "who": "Greg Bernstein (W3C spec editor)",
+      "handles": [
+        "Wind4Greg"
+      ],
+      "project": "w3c/vc-di-quantum-resistant",
+      "kind": "merged",
+      "short": "Approved and merged my 3 one-word fixes to a W3C post-quantum spec: 'Good catches! Thanks.'",
+      "long": "Greg Bernstein, an editor of the W3C Quantum-Resistant Cryptosuites v1.0 spec, approved twice and merged pull request 54 on 2026-12-07: three one-word fixes found while checking the spec's test vectors (the secret key encoding said public key, twice, and the SLH-DSA section said ML-DSA). In issue 53 the editor confirmed my reading of proofEncoding and wrote that the token will be renamed to base64url in VC Data Integrity and in this spec; that rename is announced, not yet merged. The fixes are editorial and change no normative requirement.",
+      "date": "2026-12-07",
+      "links": [
+        {
+          "text": "approval",
+          "url": "https://github.com/w3c/vc-di-quantum-resistant/pull/54#pullrequestreview-6227241038"
+        },
+        {
+          "text": "pull request 54",
+          "url": "https://github.com/w3c/vc-di-quantum-resistant/pull/54"
+        },
+        {
+          "text": "their answer in issue 53",
+          "url": "https://github.com/w3c/vc-di-quantum-resistant/issues/53#issuecomment-7494422500"
+        }
+      ]
+    },
+    {
+      "id": "mcp-customs",
+      "who": "MCP Customs",
+      "handles": [
+        "mcpcustoms"
+      ],
+      "project": "mcpcustoms/mcp-customs",
+      "kind": "found-bug",
+      "short": "Reviewed my path-traversal fix for Cloudflare's MCP server and found 3 symlink gaps, which I fixed",
+      "long": "MCP Customs, who first reported the unchecked path in Cloudflare's container MCP server (issue 401), read my fix branch on 8 and 9 December 2026 and showed three gaps in turn: a plain '..' check misses symlinks, mkdir -p ran before the new real-path check, and a dangling symlink slipped past the walk-up loop. I confirmed the first two in the thread and fixed all three on my branch, the third in commit e716205. The fix is a branch on my fork, not a change Cloudflare has merged, and the account does not name the person behind it.",
+      "date": "2026-12-08",
+      "links": [
+        {
+          "text": "their first review",
+          "url": "https://github.com/cloudflare/mcp-server-cloudflare/issues/401#issuecomment-7531337648"
+        },
+        {
+          "text": "the mkdir finding",
+          "url": "https://github.com/cloudflare/mcp-server-cloudflare/issues/401#issuecomment-7551333275"
+        },
+        {
+          "text": "fix e716205",
+          "url": "https://github.com/holistis/mcp-server-cloudflare/commit/e716205754817b096a16479511f1c7eadf76b06c"
+        }
+      ]
+    },
+    {
+      "id": "nono-maintainers",
+      "who": "nono maintainers",
+      "handles": [
+        "SequeI"
+      ],
+      "project": "nolabs-ai/nono",
+      "kind": "confirmed",
+      "short": "Merged a fix for the IPv6 localhost gap I reported and closed my issue as completed",
+      "long": "I reported that nono's open_urls gate never treats the IPv6 loopback address [::1] as localhost, because url::Url::host_str() keeps the brackets (issue 2308). An outside contributor, goul4rt, wrote the fix with the same root cause in the same three files, and maintainer Aleks (SequeI) approved and merged it on 2026-12-08 and closed my issue as completed. The fix is not my code, and my follow-up issue 2432 and pull request 2433 are still open.",
+      "date": "2026-12-08",
+      "links": [
+        {
+          "text": "my issue 2308",
+          "url": "https://github.com/nolabs-ai/nono/issues/2308"
+        },
+        {
+          "text": "the fix, pull request 2415",
+          "url": "https://github.com/nolabs-ai/nono/pull/2415"
+        }
+      ]
+    },
+    {
+      "id": "prokura-maintainers",
+      "who": "Bilton (Prokura)",
+      "handles": [
+        "taheri-h"
+      ],
+      "project": "prokura-network/prokura-verify",
+      "kind": "confirmed",
+      "short": "Added 13 boundary tests to both their verifiers and fixed their docs a day after my report",
+      "long": "I reported two gaps found by reading their docs against the code (issue 16): the exact boundary instant of the key-window lookup was never tested, and docs/reason-codes.md described a decide() function that is not in the repository. A day later maintainer Bilton (taheri-h) merged pull request 18, which adds 13 shared boundary cases to the Python and TypeScript verifiers (46 to 59 tests each), rewrites the reason-codes section and credits my report. The new tests passed on the existing code, so this was a gap in tests and docs, not a bug in the verifiers.",
+      "date": "2026-12-09",
+      "links": [
+        {
+          "text": "my issue 16",
+          "url": "https://github.com/prokura-network/prokura-verify/issues/16"
+        },
+        {
+          "text": "their pull request 18",
+          "url": "https://github.com/prokura-network/prokura-verify/pull/18"
+        }
+      ]
+    },
+    {
+      "id": "tracekit-maintainers",
+      "who": "Tracekit maintainers",
+      "handles": [
+        "LoopGlitch26"
+      ],
+      "project": "Cygnux-Labs/Tracekit",
+      "kind": "confirmed",
+      "short": "Confirmed the policy-rollback gap I reported and checked my 3 corrections against their code",
+      "long": "I proposed that Tracekit's signed evidence should record which policy version was live when each decision was made. A maintainer wrote that this is a real gap, since a rollback to an older policy is invisible today, checked my three corrections against their main branch, confirmed the design and put it on the project roadmap. No code has been merged yet; the maintainers left the pull request to me.",
+      "date": "2026-12-09",
+      "links": [
+        {
+          "text": "their reply",
+          "url": "https://github.com/Cygnux-Labs/Tracekit/issues/1367#issuecomment-7539830422"
+        },
+        {
+          "text": "design confirmed",
+          "url": "https://github.com/Cygnux-Labs/Tracekit/issues/1367#issuecomment-7548496029"
+        },
+        {
+          "text": "roadmap",
+          "url": "https://github.com/Cygnux-Labs/Tracekit/issues/1397"
+        }
+      ]
+    }
+  ]
+}

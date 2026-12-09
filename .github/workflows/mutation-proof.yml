@@ -1,0 +1,28 @@
+name: Mutation proof
+
+# Plants faults in the checker list, the scout, the hero and the refresh, one at a time, in a copy of scripts/.
+# Every fault must make a test fail. A fault that survives, or a pattern that no longer exists in the code,
+# fails this run, so a test that stopped testing is noticed. Read-only: it never writes to the repository.
+
+on:
+  pull_request:
+    paths:
+      - "scripts/**"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+
+permissions: {}
+
+jobs:
+  mutation-proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Every planted fault must be caught
+        run: node scripts/mutation-proof.mjs

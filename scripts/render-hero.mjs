@@ -99,10 +99,19 @@ export function renderHero(ev) {
   const fixNames = esc(fitNames(up.bugFixProjects ?? []));
   const fixLine = `${up.bugFixes} BUG ${up.bugFixes === 1 ? "FIX" : "FIXES"}${fixNames ? ` IN ${fixNames}` : ""}`;
 
+  // The number of outside engineers on data/checked-by.json. It sits with the other counts, not in the receipt
+  // picture, because most of them checked other work than receipts. Older evidence without it keeps three lines.
+  const checked = ev.checkedBy?.count;
+  if (checked !== undefined && (!Number.isInteger(checked) || checked < 0)) throw new Error("evidence.checkedBy.count must be a non-negative integer");
+  const hasChecked = Number.isInteger(checked) && checked > 0;
+  const checkedLine = hasChecked ? `${checked} OUTSIDE ${checked === 1 ? "ENGINEER" : "ENGINEERS"} CHECKED, CONFIRMED, MERGED OR USED MY WORK` : "";
+  const ys = hasChecked ? { rule: 332, dot: 354, l1: 358, l2: 378, l3: 398, l4: 420 } : { rule: 338, dot: 362, l1: 366, l2: 387, l4: 410 };
+
   const desc =
     `Abdellah Ouadoudi directs AI agents that ship real fixes and keep the receipts. ` +
     `Counted from public GitHub data on ${ev.date}: ${total} pull requests merged, ${up.mergedPrs} of them in ${up.projects} projects owned by others ` +
     `(${up.bugFixes} bug fixes). ` +
+    (hasChecked ? `${checked} ${checked === 1 ? "engineer" : "engineers"} outside my own projects checked, confirmed, merged or used the work in public, each one listed with a link below. ` : "") +
     `The graphic shows a receipt that is paid, delivered and signed, then checked by us and checked by someone else.`;
 
   const tiles = TILES.map((t) => tile(t)).join("");
@@ -194,11 +203,12 @@ export function renderHero(ev) {
     <text class="reveal r4" x="72" y="258" fill="#F5C26B" font-family="${SANS}" font-size="46" font-weight="800" letter-spacing="-1.4">and keep the receipts.</text>
     <text class="reveal r5" x="72" y="308" fill="#A9BBB1" font-family="${SANS}" font-size="14">Agent trust infrastructure · x402 receipts · open source security</text>
     <g class="reveal r6">
-      <line x1="72" y1="338" x2="640" y2="338" stroke="#22372E"/>
-      <circle class="live" cx="78" cy="362" r="5" fill="#34D399"/>
-      <text x="94" y="366" fill="#B4C6BC" font-size="12.5" letter-spacing=".5">${total} PRS MERGED · ${up.mergedPrs} IN OTHER PEOPLE'S PROJECTS</text>
-      <text x="94" y="387" fill="#B4C6BC" font-size="12" letter-spacing=".1">${fixLine}</text>
-      <text x="94" y="410" fill="#7C998B" font-size="11" letter-spacing=".8">COUNTED FROM PUBLIC GITHUB DATA · ${esc(ev.date)} UTC</text>
+      <line x1="72" y1="${ys.rule}" x2="640" y2="${ys.rule}" stroke="#22372E"/>
+      <circle class="live" cx="78" cy="${ys.dot}" r="5" fill="#34D399"/>
+      <text x="94" y="${ys.l1}" fill="#B4C6BC" font-size="12.5" letter-spacing=".5">${total} PRS MERGED · ${up.mergedPrs} IN OTHER PEOPLE'S PROJECTS</text>
+      <text x="94" y="${ys.l2}" fill="#B4C6BC" font-size="12" letter-spacing=".1">${fixLine}</text>${hasChecked ? `
+      <text x="94" y="${ys.l3}" fill="#9BE8C6" font-size="12" letter-spacing=".1">${esc(checkedLine)}</text>` : ""}
+      <text x="94" y="${ys.l4}" fill="#7C998B" font-size="11" letter-spacing=".8">COUNTED FROM PUBLIC GITHUB DATA · ${esc(ev.date)} UTC</text>
     </g>
   </g>
 
