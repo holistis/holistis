@@ -273,9 +273,9 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19044,
+        "reach": 19045,
         "unit": "stars",
-        "stars": 19044,
+        "stars": 19045,
         "followers": 514
       },
       {
@@ -287,9 +287,9 @@
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111689,
+        "reach": 111691,
         "unit": "stars",
-        "stars": 111689,
+        "stars": 111691,
         "followers": 127
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57485,
+        "reach": 57486,
         "unit": "stars",
-        "stars": 57485,
+        "stars": 57486,
         "followers": 144
       },
       {
@@ -597,17 +597,17 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31243,
+        "reach": 31244,
         "unit": "stars",
-        "stars": 31243,
+        "stars": 31244,
         "followers": 4136
       },
       {
         "id": "zambodotdev",
-        "reach": 11,
+        "reach": 12,
         "unit": "followers",
         "stars": 4,
-        "followers": 11
+        "followers": 12
       },
       {
         "id": "nirium-maintainers",
