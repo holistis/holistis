@@ -101,9 +101,16 @@
         "mergedAt": "2026-11-17"
       }
     ],
-    "sent": 149,
-    "open": 50,
+    "sent": 150,
+    "open": 51,
     "openLatest": [
+      {
+        "repo": "Cygnux-Labs/Tracekit",
+        "number": 1416,
+        "title": "feat: policy-liveness binding, a verifier checks policy_hash/engine against what was actually live (#1367)",
+        "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1416",
+        "openedAt": "2026-12-09"
+      },
       {
         "repo": "nolabs-ai/nono",
         "number": 2433,
@@ -138,13 +145,6 @@
         "title": "fix(cli): sanitize terminal control sequences in the shell command confirmation",
         "url": "https://github.com/QwenLM/qwen-code/pull/17346",
         "openedAt": "2026-11-15"
-      },
-      {
-        "repo": "Aider-AI/aider",
-        "number": 5981,
-        "title": "io: strip ANSI/control characters from confirm_ask subject before display",
-        "url": "https://github.com/Aider-AI/aider/pull/5981",
-        "openedAt": "2026-11-14"
       }
     ]
   },
