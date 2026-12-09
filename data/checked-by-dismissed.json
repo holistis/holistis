@@ -1,0 +1,5 @@
+{
+  "about": "The weekly scan (scripts/scout-checkers.mjs) proposes people who may have checked my work since the date in since. A person who is not a checker goes here with the link of that one thread (url, an issue or pull request link without a #fragment) and the reason. Leave out url to never propose that login again.",
+  "since": "2026-12-09",
+  "dismissed": []
+}

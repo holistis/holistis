@@ -36,7 +36,32 @@ export const repo = (name, over = {}) => ({
 
 export const FEATURED = { seed: ["tokenizen", "muraqib", "postmortems"], topic: "profile-featured", hideTopic: "profile-hidden", max: 12 };
 
-export function fakeFetch({ upstream = UPSTREAM, fixes = FIXES, open = OPEN, ownTotal = 200, total, sent, repos, releases = {}, incomplete = false, failRepos = false } = {}) {
+// Twelve made-up outside checkers: more than the ten the README shows, so the cut is always tested.
+export const checker = (id, over = {}) => ({
+  id,
+  who: `Checker ${id}`,
+  handles: [`user-${id}`],
+  project: `org-${id}/repo-${id}`,
+  kind: "reproduced",
+  short: `Ran the vectors for case ${id} on their own machine`,
+  long: `Ran the vectors for case ${id} on their own machine and posted the output in public.`,
+  date: "2026-10-20",
+  links: [{ text: "their comment", url: `https://github.com/org-${id}/repo-${id}/issues/1#issuecomment-1001` }],
+  ...over,
+});
+
+const KIND_CYCLE = ["recomputed", "found-bug", "reproduced", "confirmed", "merged", "uses"];
+export const CHECKERS = Array.from({ length: 12 }, (_, i) => {
+  const id = `c${String(i + 1).padStart(2, "0")}`;
+  return checker(id, { kind: KIND_CYCLE[i % KIND_CYCLE.length] });
+});
+export const checkedData = (list = CHECKERS) => ({ schema: 1, checkers: list });
+
+// Stars grow with the number, so c12 is the largest and the file order (c01 first) is the opposite of the ranking.
+export const STARS = Object.fromEntries(CHECKERS.map((c, i) => [c.project, (i + 1) * 1000]));
+export const FOLLOWERS = Object.fromEntries(CHECKERS.map((c) => [c.handles[0], 5]));
+
+export function fakeFetch({ upstream = UPSTREAM, fixes = FIXES, open = OPEN, ownTotal = 200, total, sent, repos, releases = {}, incomplete = false, failRepos = false, stars = STARS, followers = FOLLOWERS } = {}) {
   const reposList = repos ?? [repo("tokenizen"), repo("muraqib"), repo("postmortems"), repo("holistis"), repo("scratch-test")];
   const json = (body, status = 200) => ({ ok: status >= 200 && status < 300, status, json: async () => body });
   const calls = [];
@@ -67,6 +92,10 @@ export function fakeFetch({ upstream = UPSTREAM, fixes = FIXES, open = OPEN, own
     }
     const m = u.pathname.match(/^\/repos\/holistis\/([\w.-]+)\/releases\/latest$/);
     if (m) return releases[m[1]] ? json(releases[m[1]]) : json({ message: "Not Found" }, 404);
+    const r = u.pathname.match(/^\/repos\/([\w.-]+\/[\w.-]+)$/);
+    if (r) return stars[r[1]] === undefined ? json({ message: "Not Found" }, 404) : json({ stargazers_count: stars[r[1]] });
+    const p = u.pathname.match(/^\/users\/([\w-]+)$/);
+    if (p) return followers[p[1]] === undefined ? json({ message: "Not Found" }, 404) : json({ followers: followers[p[1]] });
     return json({}, 404);
   };
   fn.calls = calls;

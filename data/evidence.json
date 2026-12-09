@@ -101,9 +101,16 @@
         "mergedAt": "2026-11-17"
       }
     ],
-    "sent": 149,
-    "open": 50,
+    "sent": 150,
+    "open": 51,
     "openLatest": [
+      {
+        "repo": "Cygnux-Labs/Tracekit",
+        "number": 1416,
+        "title": "feat: policy-liveness binding, a verifier checks policy_hash/engine against what was actually live (#1367)",
+        "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1416",
+        "openedAt": "2026-12-09"
+      },
       {
         "repo": "nolabs-ai/nono",
         "number": 2433,
@@ -138,13 +145,6 @@
         "title": "fix(cli): sanitize terminal control sequences in the shell command confirmation",
         "url": "https://github.com/QwenLM/qwen-code/pull/17346",
         "openedAt": "2026-11-15"
-      },
-      {
-        "repo": "Aider-AI/aider",
-        "number": 5981,
-        "title": "io: strip ANSI/control characters from confirm_ask subject before display",
-        "url": "https://github.com/Aider-AI/aider/pull/5981",
-        "openedAt": "2026-11-14"
       }
     ]
   },
@@ -260,5 +260,519 @@
       "updated": "2026-12-01",
       "release": null
     }
-  ]
+  ],
+  "checkedBy": {
+    "count": 74,
+    "byKind": {
+      "recomputed": 13,
+      "found-bug": 12,
+      "reproduced": 9,
+      "confirmed": 24,
+      "merged": 10,
+      "uses": 6
+    },
+    "measured": [
+      {
+        "id": "ruben-fiszel",
+        "reach": 19043,
+        "unit": "stars",
+        "stars": 19043,
+        "followers": 514
+      },
+      {
+        "id": "activepieces-maintainers",
+        "reach": 25972,
+        "unit": "stars",
+        "stars": 25972,
+        "followers": 8
+      },
+      {
+        "id": "open-design-maintainers",
+        "reach": 111669,
+        "unit": "stars",
+        "stars": 111669,
+        "followers": 127
+      },
+      {
+        "id": "hossein-webdev",
+        "reach": 2,
+        "unit": "stars",
+        "stars": 2,
+        "followers": 0
+      },
+      {
+        "id": "mihir-kanzariya",
+        "reach": 9,
+        "unit": "followers",
+        "followers": 9
+      },
+      {
+        "id": "jeffrey-agabaenwere",
+        "reach": 29,
+        "unit": "followers",
+        "stars": 0,
+        "followers": 29
+      },
+      {
+        "id": "ye-yi7",
+        "reach": 3,
+        "unit": "stars",
+        "stars": 3,
+        "followers": 3
+      },
+      {
+        "id": "playwright-maintainers",
+        "reach": 102173,
+        "unit": "stars",
+        "stars": 102173,
+        "followers": 415
+      },
+      {
+        "id": "embryospace",
+        "reach": 5,
+        "unit": "followers",
+        "stars": 0,
+        "followers": 5
+      },
+      {
+        "id": "goun7",
+        "reach": 1,
+        "unit": "stars",
+        "stars": 1,
+        "followers": 0
+      },
+      {
+        "id": "kawacu-kennedy",
+        "reach": 23,
+        "unit": "followers",
+        "followers": 23
+      },
+      {
+        "id": "mastra-maintainers",
+        "reach": 30107,
+        "unit": "stars",
+        "stars": 30107,
+        "followers": 604
+      },
+      {
+        "id": "thomas-wiecki",
+        "reach": 3272,
+        "unit": "followers",
+        "stars": 1323,
+        "followers": 3272
+      },
+      {
+        "id": "cloud-foundry-terraform-provider-maintainers",
+        "reach": 19,
+        "unit": "stars",
+        "stars": 19,
+        "followers": 6
+      },
+      {
+        "id": "kaluli123123",
+        "reach": 5,
+        "unit": "followers",
+        "followers": 5
+      },
+      {
+        "id": "stelar-digital",
+        "reach": 2,
+        "unit": "stars",
+        "stars": 2,
+        "followers": 0
+      },
+      {
+        "id": "david-liedle",
+        "reach": 74,
+        "unit": "followers",
+        "stars": 2,
+        "followers": 74
+      },
+      {
+        "id": "sattyam-jain",
+        "reach": 48,
+        "unit": "followers",
+        "followers": 48
+      },
+      {
+        "id": "nutstrut",
+        "reach": 4,
+        "unit": "followers",
+        "stars": 0,
+        "followers": 4
+      },
+      {
+        "id": "goose-maintainers",
+        "reach": 57479,
+        "unit": "stars",
+        "stars": 57479,
+        "followers": 144
+      },
+      {
+        "id": "predge",
+        "reach": 2,
+        "unit": "stars",
+        "stars": 2,
+        "followers": 2
+      },
+      {
+        "id": "federico-blanco-sanchez-llanos",
+        "reach": 30,
+        "unit": "followers",
+        "stars": 9,
+        "followers": 30
+      },
+      {
+        "id": "aleksey-safonov",
+        "reach": 13,
+        "unit": "followers",
+        "followers": 13
+      },
+      {
+        "id": "hheskihoran",
+        "reach": 3,
+        "unit": "stars",
+        "stars": 3,
+        "followers": 2
+      },
+      {
+        "id": "iamonuwa",
+        "reach": 307,
+        "unit": "followers",
+        "stars": 4,
+        "followers": 307
+      },
+      {
+        "id": "nginx-ui-maintainers",
+        "reach": 11956,
+        "unit": "stars",
+        "stars": 11956,
+        "followers": 288
+      },
+      {
+        "id": "x402-maintainers",
+        "reach": 6860,
+        "unit": "stars",
+        "stars": 6860,
+        "followers": 144
+      },
+      {
+        "id": "magentix-ai",
+        "reach": 3,
+        "unit": "followers",
+        "followers": 3
+      },
+      {
+        "id": "better-auth-maintainers",
+        "reach": 31040,
+        "unit": "stars",
+        "stars": 31040,
+        "followers": 106
+      },
+      {
+        "id": "tom-smart",
+        "reach": 2,
+        "unit": "stars",
+        "stars": 2,
+        "followers": 2
+      },
+      {
+        "id": "roberto-locatelli",
+        "reach": 3,
+        "unit": "followers",
+        "followers": 3
+      },
+      {
+        "id": "agentic-finance-graph",
+        "reach": 0,
+        "unit": "stars",
+        "stars": 0,
+        "followers": 0
+      },
+      {
+        "id": "nspg13",
+        "reach": 6,
+        "unit": "followers",
+        "followers": 6
+      },
+      {
+        "id": "rachel",
+        "reach": 1,
+        "unit": "followers",
+        "stars": 0,
+        "followers": 1
+      },
+      {
+        "id": "autoharness-maintainers",
+        "reach": 10506,
+        "unit": "stars",
+        "stars": 10506,
+        "followers": 10
+      },
+      {
+        "id": "sean-goodwin",
+        "reach": 28,
+        "unit": "followers",
+        "stars": 0,
+        "followers": 28
+      },
+      {
+        "id": "9xj89gzrtw-hue",
+        "reach": 0,
+        "unit": "none",
+        "followers": 0
+      },
+      {
+        "id": "darja-rihla",
+        "reach": 2,
+        "unit": "followers",
+        "followers": 2
+      },
+      {
+        "id": "epistemedeus",
+        "reach": 1,
+        "unit": "followers",
+        "followers": 1
+      },
+      {
+        "id": "richard-churchman",
+        "reach": 119,
+        "unit": "stars",
+        "stars": 119,
+        "followers": 10
+      },
+      {
+        "id": "moonlight-lupin",
+        "reach": 141,
+        "unit": "stars",
+        "stars": 141,
+        "followers": 9
+      },
+      {
+        "id": "puppeteer-maintainers",
+        "reach": 95952,
+        "unit": "stars",
+        "stars": 95952,
+        "followers": 954
+      },
+      {
+        "id": "erich-garcia-cruz",
+        "reach": 193,
+        "unit": "followers",
+        "stars": 4,
+        "followers": 193
+      },
+      {
+        "id": "nakagawa-master",
+        "reach": 2,
+        "unit": "followers",
+        "followers": 2
+      },
+      {
+        "id": "solomonisblack",
+        "reach": 0,
+        "unit": "stars",
+        "stars": 0,
+        "followers": 0
+      },
+      {
+        "id": "clawrouter-maintainers",
+        "reach": 6675,
+        "unit": "stars",
+        "stars": 6675,
+        "followers": 19
+      },
+      {
+        "id": "mcp-inspector-maintainers",
+        "reach": 11457,
+        "unit": "stars",
+        "stars": 11457,
+        "followers": 409
+      },
+      {
+        "id": "mohsen",
+        "reach": 0,
+        "unit": "stars",
+        "stars": 0,
+        "followers": 0
+      },
+      {
+        "id": "shaojin-wen",
+        "reach": 31239,
+        "unit": "stars",
+        "stars": 31239,
+        "followers": 4135
+      },
+      {
+        "id": "zambodotdev",
+        "reach": 11,
+        "unit": "followers",
+        "stars": 4,
+        "followers": 11
+      },
+      {
+        "id": "nirium-maintainers",
+        "reach": 7,
+        "unit": "followers",
+        "stars": 6,
+        "followers": 7
+      },
+      {
+        "id": "aron",
+        "reach": 1,
+        "unit": "stars",
+        "stars": 1,
+        "followers": 0
+      },
+      {
+        "id": "ethereum-institutional-maintainers",
+        "reach": 43,
+        "unit": "followers",
+        "stars": 0,
+        "followers": 43
+      },
+      {
+        "id": "accensa-maintainers",
+        "reach": 17,
+        "unit": "stars",
+        "stars": 17,
+        "followers": 11
+      },
+      {
+        "id": "langroid-maintainers",
+        "reach": 4157,
+        "unit": "stars",
+        "stars": 4157,
+        "followers": 340
+      },
+      {
+        "id": "defiaudit0x",
+        "reach": 3,
+        "unit": "followers",
+        "followers": 3
+      },
+      {
+        "id": "dimitri-hristov",
+        "reach": 1,
+        "unit": "followers",
+        "followers": 1
+      },
+      {
+        "id": "pydantic-ai-maintainers",
+        "reach": 21615,
+        "unit": "stars",
+        "stars": 21615,
+        "followers": 60
+      },
+      {
+        "id": "kong-inc",
+        "reach": 44472,
+        "unit": "stars",
+        "stars": 44472
+      },
+      {
+        "id": "oxdeai-maintainers",
+        "reach": 20,
+        "unit": "stars",
+        "stars": 20,
+        "followers": 12
+      },
+      {
+        "id": "eltociear",
+        "reach": 1930,
+        "unit": "followers",
+        "stars": 0,
+        "followers": 1930
+      },
+      {
+        "id": "tetsuroh-hori",
+        "reach": 2,
+        "unit": "followers",
+        "followers": 2
+      },
+      {
+        "id": "igor-vii",
+        "reach": 4,
+        "unit": "followers",
+        "stars": 2,
+        "followers": 4
+      },
+      {
+        "id": "jay28panchal",
+        "reach": 0,
+        "unit": "stars",
+        "stars": 0,
+        "followers": 0
+      },
+      {
+        "id": "marcus-still",
+        "reach": 2,
+        "unit": "followers",
+        "followers": 2
+      },
+      {
+        "id": "pqsafe",
+        "reach": 1,
+        "unit": "stars",
+        "stars": 1,
+        "followers": 1
+      },
+      {
+        "id": "tkcollective",
+        "reach": 7,
+        "unit": "followers",
+        "stars": 1,
+        "followers": 7
+      },
+      {
+        "id": "toshikatsu-oga",
+        "reach": 14,
+        "unit": "followers",
+        "stars": 4,
+        "followers": 14
+      },
+      {
+        "id": "dshcorrectover",
+        "reach": 2,
+        "unit": "followers",
+        "stars": 0,
+        "followers": 2
+      },
+      {
+        "id": "greg-bernstein",
+        "reach": 36,
+        "unit": "followers",
+        "stars": 7,
+        "followers": 36
+      },
+      {
+        "id": "mcp-customs",
+        "reach": 2,
+        "unit": "stars",
+        "stars": 2,
+        "followers": 0
+      },
+      {
+        "id": "nono-maintainers",
+        "reach": 5279,
+        "unit": "stars",
+        "stars": 5279,
+        "followers": 29
+      },
+      {
+        "id": "prokura-maintainers",
+        "reach": 2,
+        "unit": "followers",
+        "stars": 0,
+        "followers": 2
+      },
+      {
+        "id": "tracekit-maintainers",
+        "reach": 1014,
+        "unit": "stars",
+        "stars": 1014,
+        "followers": 206
+      }
+    ]
+  }
 }

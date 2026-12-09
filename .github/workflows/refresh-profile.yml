@@ -1,13 +1,19 @@
 name: Refresh profile evidence
 
 # Recounts merged pull requests and featured repositories from GitHub and rewrites
-# the generated parts of this profile (README blocks, assets/hero.svg, data/evidence.json).
+# the generated parts of this profile (README blocks, assets/hero.svg, data/evidence.json,
+# and the full list of outside checkers in checked-by-others.md).
 # It fails closed: any odd answer from GitHub leaves the last verified profile live.
+# A merged change to data/checked-by.json runs it at once, so a new checker shows up within minutes.
 
 on:
   workflow_dispatch:
   schedule:
     - cron: "11,41 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - data/checked-by.json
 
 permissions: {}
 
@@ -48,7 +54,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/hero.svg data/evidence.json
+          git add README.md assets/hero.svg data/evidence.json checked-by-others.md
           git commit -m "chore: refresh profile evidence"
           git pull --rebase origin main
           git push

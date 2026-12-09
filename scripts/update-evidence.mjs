@@ -37,7 +37,7 @@ const isoDay = (s) => {
   return s.slice(0, 10);
 };
 
-async function api(fetchFn, token, path, { allow404 = false } = {}) {
+export async function api(fetchFn, token, path, { allow404 = false } = {}) {
   const res = await fetchFn(`${API}${path}`, {
     headers: {
       accept: "application/vnd.github+json",

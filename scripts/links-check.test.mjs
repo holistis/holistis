@@ -132,3 +132,10 @@ test('checkAnchors reads each file once even when several links point into it', 
   assert.equal(out.problems.length, 0)
   assert.equal(reads, 1)
 })
+
+test('the full list of checkers is checked as soon as the README links to it, and a missing list fails', async () => {
+  const { pagesToCheck } = await import('./links-check.mjs')
+  assert.deepEqual(pagesToCheck('# no list here', () => false), ['README.md'])
+  assert.deepEqual(pagesToCheck('[all](checked-by-others.md)', () => true), ['README.md', 'checked-by-others.md'])
+  assert.throws(() => pagesToCheck('[all](checked-by-others.md)', () => false), /that file is missing/)
+})

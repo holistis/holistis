@@ -1,0 +1,35 @@
+name: Scout for new checkers
+
+# Once a week, looks on GitHub for people who may have checked my work and are not on the list yet.
+# Read-only: it never posts, comments or opens an issue, so nobody is pinged and no other project gets
+# a cross-reference from this repository. The names go to the job summary, and the run stays red until
+# each one is added to data/checked-by.json or dismissed in data/checked-by-dismissed.json.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 6 * * 1"
+
+permissions: {}
+
+concurrency:
+  group: scout-checkers
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    if: github.repository == 'holistis/holistis'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Tests
+        run: node --test scripts/scout-checkers.test.mjs scripts/checked-by.test.mjs scripts/checked-by-data.test.mjs
+
+      - name: Look for new checkers
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/scout-checkers.mjs

@@ -87,14 +87,17 @@ export function heroMd(heroSvg) {
   const v = createHash("sha1").update(heroSvg).digest("hex").slice(0, 8);
   return (
     `<div align="center">\n` +
-    `<img src="./assets/hero.svg?v=${v}" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The merged pull request counts are taken from GitHub and written out below." />\n` +
+    `<img src="./assets/hero.svg?v=${v}" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The numbers in the picture, merged pull requests and the engineers who checked the work, are written out below." />\n` +
     `</div>`
   );
 }
 
-export function applyBlocks(readme, ev, heroSvg) {
+// checkedBlock is the rendered list of outside checkers (scripts/checked-by.mjs). When it is given,
+// the README must hold the profile:checked markers, or this throws like every other block.
+export function applyBlocks(readme, ev, heroSvg, checkedBlock) {
   let out = replaceBlock(readme, "hero", heroMd(heroSvg));
   out = replaceBlock(out, "summary", summaryMd(ev));
+  if (checkedBlock !== undefined) out = replaceBlock(out, "checked", checkedBlock);
   out = replaceBlock(out, "merged", mergedMd(ev));
   out = replaceBlock(out, "fixes", fixesMd(ev));
   out = replaceBlock(out, "projects", projectsMd(ev));

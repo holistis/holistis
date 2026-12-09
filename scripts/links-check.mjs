@@ -125,10 +125,31 @@ export async function run({ readme, known, fetchFn }) {
   return { exit: verdict.newlyDead.length || anchors.problems.length ? 1 : 0, report: lines.join('\n') }
 }
 
+// The README and the full list of outside checkers it links to. The list is required once the README points at it.
+export function pagesToCheck(readme, exists) {
+  const pages = ['README.md']
+  if (readme.includes('checked-by-others.md')) {
+    if (!exists('checked-by-others.md')) throw new Error('README.md links to checked-by-others.md, but that file is missing')
+    pages.push('checked-by-others.md')
+  }
+  return pages
+}
+
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const readme = fs.readFileSync(new URL('../README.md', import.meta.url), 'utf8')
-  const known = JSON.parse(fs.readFileSync(new URL('../data/known-dead-links.json', import.meta.url), 'utf8'))
-  const { exit, report } = await run({ readme, known, fetchFn: fetch })
-  console.log(report)
+  const at = (f) => new URL(`../${f}`, import.meta.url)
+  const known = JSON.parse(fs.readFileSync(at('data/known-dead-links.json'), 'utf8'))
+  let exit = 0
+  let pages
+  try {
+    pages = pagesToCheck(fs.readFileSync(at('README.md'), 'utf8'), (f) => fs.existsSync(at(f)))
+  } catch (e) {
+    console.log(e.message)
+    process.exit(2)
+  }
+  for (const page of pages) {
+    const r = await run({ readme: fs.readFileSync(at(page), 'utf8'), known, fetchFn: fetch })
+    console.log(`${page}\n${r.report}\n`)
+    exit = Math.max(exit, r.exit)
+  }
   process.exit(exit)
 }

@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 import { collectEvidence } from "./update-evidence.mjs";
 import { renderHero } from "./render-hero.mjs";
 import { applyBlocks } from "./render-readme.mjs";
+import { validateCheckers, collectReach, rankCheckers, checkedReadmeMd, checkedPageMd, assertCheckedConsistent, KINDS, PAGE } from "./checked-by.mjs";
 
 // A lower number than before, or a list that suddenly shrank, is more likely a broken
 // answer from GitHub than the truth. A human decides about that, never the bot.
@@ -18,6 +19,13 @@ export function assertSane(prev, next) {
   if (u.openLatest.length > Math.min(6, u.open)) throw new Error("open list is longer than the open count allows");
   if (u.latestMerged !== undefined && u.latestMerged.length > Math.min(5, u.mergedPrs)) throw new Error("merged list is longer than the merged count allows");
   if (next.totals.mergedPrs < u.mergedPrs) throw new Error("total merged is smaller than merged upstream");
+  const cb = next.checkedBy;
+  if (cb !== undefined) {
+    if (!Number.isInteger(cb.count) || !Array.isArray(cb.measured) || cb.count !== cb.measured.length) throw new Error("checked-by count does not match the measured list");
+    const byKind = Object.keys(KINDS).reduce((sum, k) => sum + (cb.byKind?.[k] ?? 0), 0);
+    if (byKind !== cb.count) throw new Error("checked-by kinds do not add up to the count");
+    for (const m of cb.measured) if (!Number.isInteger(m.reach) || m.reach < 0) throw new Error(`checked-by size of ${m.id} is not a count`);
+  }
   if (!prev) return;
   if (prev.totals && next.totals.mergedPrs < prev.totals.mergedPrs) throw new Error(`total merged went down from ${prev.totals.mergedPrs} to ${next.totals.mergedPrs}, a human has to look at that`);
   if (u.mergedPrs < prev.upstream.mergedPrs) throw new Error(`merged count went down from ${prev.upstream.mergedPrs} to ${u.mergedPrs}, a human has to look at that`);
@@ -30,24 +38,31 @@ export async function refresh({ root = process.cwd(), fetchFn = fetch, token, to
   const at = (f) => join(root, f);
   const prev = existsSync(at("data/evidence.json")) ? JSON.parse(readFileSync(at("data/evidence.json"), "utf8")) : null;
   const featured = JSON.parse(readFileSync(at("data/featured.json"), "utf8"));
+  if (!existsSync(at("data/checked-by.json"))) throw new Error("data/checked-by.json is missing");
+  const checkers = validateCheckers(JSON.parse(readFileSync(at("data/checked-by.json"), "utf8")), { today });
 
   const next = await collectEvidence({ fetchFn, token, today, featured });
+  next.checkedBy = await collectReach({ fetchFn, token, checkers });
   assertSane(prev, next);
 
   // Render everything in memory first, so a failure never leaves half a profile on disk.
   const evidenceText = `${JSON.stringify(next, null, 2)}\n`;
   const heroText = renderHero(next);
-  const readmeText = applyBlocks(readFileSync(at("README.md"), "utf8"), next, heroText);
+  const ranked = rankCheckers(checkers, next.checkedBy.measured);
+  const pageText = checkedPageMd(ranked, next);
+  const readmeText = applyBlocks(readFileSync(at("README.md"), "utf8"), next, heroText, checkedReadmeMd(ranked, next));
+  assertCheckedConsistent({ readme: readmeText, page: pageText, hero: heroText, count: checkers.length });
 
   // Compare what would be written with what is on disk. That covers new numbers, a new day
   // (the date moves, so at most one commit a day) and a changed template alike.
   const onDisk = (f) => (existsSync(at(f)) ? readFileSync(at(f), "utf8") : null);
-  if (onDisk("data/evidence.json") === evidenceText && onDisk("assets/hero.svg") === heroText && onDisk("README.md") === readmeText) {
+  if (onDisk("data/evidence.json") === evidenceText && onDisk("assets/hero.svg") === heroText && onDisk("README.md") === readmeText && onDisk(PAGE) === pageText) {
     return { changed: false, evidence: next };
   }
 
   if (!dry) {
     writeFileSync(at("assets/hero.svg"), heroText);
+    writeFileSync(at(PAGE), pageText);
     writeFileSync(at("README.md"), readmeText);
     writeFileSync(at("data/evidence.json"), evidenceText);
   }
@@ -59,7 +74,9 @@ if (isMain) {
   refresh({ token: process.env.GITHUB_TOKEN, dry: process.argv.includes("--dry") })
     .then((r) => {
       const u = r.evidence.upstream;
-      console.log(r.changed ? `updated: ${u.mergedPrs} merged PRs in ${u.projects} projects, ${u.bugFixes} bug fixes, ${r.evidence.projects.length} featured repositories` : "nothing changed");
+      const cb = r.evidence.checkedBy;
+      for (const m of cb.measured) if (m.notFound) console.warn(`warning: ${m.id}: ${m.notFound.join(" and ")} no longer found on GitHub, measured as 0`);
+      console.log(r.changed ? `updated: ${u.mergedPrs} merged PRs in ${u.projects} projects, ${u.bugFixes} bug fixes, ${r.evidence.projects.length} featured repositories, ${cb.count} outside checkers` : "nothing changed");
     })
     .catch((e) => {
       console.error(`refresh failed, nothing was changed: ${e.message}`);
