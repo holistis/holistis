@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19051,
+        "reach": 19052,
         "unit": "stars",
-        "stars": 19051,
+        "stars": 19052,
         "followers": 514
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 25988,
+        "reach": 25989,
         "unit": "stars",
-        "stars": 25988,
+        "stars": 25989,
         "followers": 8
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111739,
+        "reach": 111743,
         "unit": "stars",
-        "stars": 111739,
+        "stars": 111743,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102227,
+        "reach": 102229,
         "unit": "stars",
-        "stars": 102227,
+        "stars": 102229,
         "followers": 415
       },
       {
@@ -443,9 +443,9 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11958,
+        "reach": 11957,
         "unit": "stars",
-        "stars": 11958,
+        "stars": 11957,
         "followers": 288
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31052,
+        "reach": 31054,
         "unit": "stars",
-        "stars": 31052,
+        "stars": 31054,
         "followers": 106
       },
       {
@@ -552,7 +552,7 @@
         "reach": 95957,
         "unit": "stars",
         "stars": 95957,
-        "followers": 956
+        "followers": 955
       },
       {
         "id": "erich-garcia-cruz",
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31252,
+        "reach": 31253,
         "unit": "stars",
-        "stars": 31252,
+        "stars": 31253,
         "followers": 4138
       },
       {
@@ -639,9 +639,9 @@
       },
       {
         "id": "langroid-maintainers",
-        "reach": 4157,
+        "reach": 4158,
         "unit": "stars",
-        "stars": 4157,
+        "stars": 4158,
         "followers": 340
       },
       {
@@ -767,9 +767,9 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1016,
+        "reach": 1017,
         "unit": "stars",
-        "stars": 1016,
+        "stars": 1017,
         "followers": 206
       }
     ]
