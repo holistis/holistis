@@ -1189,23 +1189,27 @@
     },
     {
       "id": "zambodotdev",
-      "who": "zambodotdev (AER-1)",
+      "who": "zambodotdev",
       "handles": [
         "zambodotdev"
       ],
-      "project": "zambodotdev/aer-1",
+      "project": "",
       "kind": "recomputed",
-      "short": "Recomputed the receipt I co-signed with INAM: both signatures and my 2 hashes matched",
-      "long": "zambodotdev, maker of the AER-1 receipt format, recomputed the signed-bytes hash of the receipt I co-signed with hheskihoran (INAM), verified both signatures, mine included, over the RFC 8785 bytes, and confirmed that the two hashes I had recomputed before signing are the values in the receipt. Their two remarks concern INAM's receipt format, not my half. This checks a joint receipt, not one of my tools.",
-      "date": "2026-11-18",
+      "short": "Recomputed 22 known-answer vectors from scratch, then reproduced 2 bugs I had found",
+      "long": "zambodotdev independently recomputed all 22 known-answer vectors for x402 section 5.5 from scratch, Python standard library only, none of my code: 22 of 22 matched. Building parse-boundary vectors afterward, they reproduced, with their own naive serializer, the same two crashes I had found in a shared Python reference checker, and confirmed in Node the large-integer divergence RFC 8785 itself names. Earlier, recomputed a joint AER-1 receipt I co-signed with INAM; both signatures and my hashes matched.",
+      "date": "2026-12-10",
       "links": [
         {
-          "text": "their check",
-          "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-6987289352"
+          "text": "22 of 22 reproduced",
+          "url": "https://github.com/x402-foundation/wg-identity/issues/61#issuecomment-7561922939"
         },
         {
-          "text": "full report",
-          "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-6987288414"
+          "text": "parse-boundary reproduced",
+          "url": "https://github.com/x402-foundation/wg-identity/issues/61#issuecomment-7591669433"
+        },
+        {
+          "text": "AER-1 receipt check",
+          "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-6987289352"
         }
       ]
     },
