@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26003,
+        "reach": 26004,
         "unit": "stars",
-        "stars": 26003,
+        "stars": 26004,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111849,
+        "reach": 111850,
         "unit": "stars",
-        "stars": 111849,
+        "stars": 111850,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102286,
+        "reach": 102288,
         "unit": "stars",
-        "stars": 102286,
+        "stars": 102288,
         "followers": 415
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57518,
+        "reach": 57517,
         "unit": "stars",
-        "stars": 57518,
+        "stars": 57517,
         "followers": 144
       },
       {
@@ -586,7 +586,7 @@
         "reach": 11464,
         "unit": "stars",
         "stars": 11464,
-        "followers": 409
+        "followers": 410
       },
       {
         "id": "mohsen",
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31275,
+        "reach": 31277,
         "unit": "stars",
-        "stars": 31275,
+        "stars": 31277,
         "followers": 4142
       },
       {
@@ -766,9 +766,9 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1016,
+        "reach": 1015,
         "unit": "stars",
-        "stars": 1016,
+        "stars": 1015,
         "followers": 206
       }
     ]
