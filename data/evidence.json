@@ -287,9 +287,9 @@
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111764,
+        "reach": 111768,
         "unit": "stars",
-        "stars": 111764,
+        "stars": 111768,
         "followers": 128
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30121,
+        "reach": 30122,
         "unit": "stars",
-        "stars": 30121,
+        "stars": 30122,
         "followers": 604
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57496,
+        "reach": 57499,
         "unit": "stars",
-        "stars": 57496,
+        "stars": 57499,
         "followers": 144
       },
       {
@@ -450,9 +450,9 @@
       },
       {
         "id": "x402-maintainers",
-        "reach": 6863,
+        "reach": 6864,
         "unit": "stars",
-        "stars": 6863,
+        "stars": 6864,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31055,
+        "reach": 31056,
         "unit": "stars",
-        "stars": 31055,
+        "stars": 31056,
         "followers": 106
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31262,
+        "reach": 31264,
         "unit": "stars",
-        "stars": 31262,
+        "stars": 31264,
         "followers": 4139
       },
       {
@@ -753,9 +753,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5286,
+        "reach": 5287,
         "unit": "stars",
-        "stars": 5286,
+        "stars": 5287,
         "followers": 29
       },
       {
@@ -770,7 +770,7 @@
         "reach": 1017,
         "unit": "stars",
         "stars": 1017,
-        "followers": 205
+        "followers": 206
       }
     ]
   }
