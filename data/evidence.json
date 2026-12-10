@@ -152,6 +152,18 @@
   },
   "projects": [
     {
+      "name": "bug-bounty-intelligence-mcp",
+      "url": "https://github.com/holistis/bug-bounty-intelligence-mcp",
+      "description": "MCP server that scans Solidity repos through a 7-gate verification framework (Al-Mizaan) to cut LLM false positives, benchmarked against Slither; free pattern-search...",
+      "homepage": null,
+      "updated": "2026-12-10",
+      "release": {
+        "tag": "v1.0.3",
+        "date": "2026-07-29",
+        "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/releases/tag/v1.0.3"
+      }
+    },
+    {
       "name": "agent-receipt-verify",
       "url": "https://github.com/holistis/agent-receipt-verify",
       "description": "MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors.",
@@ -232,18 +244,6 @@
       "release": null
     },
     {
-      "name": "bug-bounty-intelligence-mcp",
-      "url": "https://github.com/holistis/bug-bounty-intelligence-mcp",
-      "description": "MCP server that scans Solidity repos through a 7-gate verification framework (Al-Mizaan) to cut LLM false positives, benchmarked against Slither; free pattern-search...",
-      "homepage": null,
-      "updated": "2026-12-05",
-      "release": {
-        "tag": "v1.0.3",
-        "date": "2026-07-29",
-        "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/releases/tag/v1.0.3"
-      }
-    },
-    {
       "name": "claude-memory-trim",
       "url": "https://github.com/holistis/claude-memory-trim",
       "description": "Keeps Claude Code session memory lean by rotating session logs between hot and cold storage. Cuts token cost at session start by 60-80%.",
@@ -287,9 +287,9 @@
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111847,
+        "reach": 111849,
         "unit": "stars",
-        "stars": 111847,
+        "stars": 111849,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102285,
+        "reach": 102286,
         "unit": "stars",
-        "stars": 102285,
+        "stars": 102286,
         "followers": 415
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57516,
+        "reach": 57517,
         "unit": "stars",
-        "stars": 57516,
+        "stars": 57517,
         "followers": 144
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31275,
+        "reach": 31276,
         "unit": "stars",
-        "stars": 31275,
+        "stars": 31276,
         "followers": 4142
       },
       {
@@ -664,9 +664,9 @@
       },
       {
         "id": "kong-inc",
-        "reach": 44475,
+        "reach": 44476,
         "unit": "stars",
-        "stars": 44475
+        "stars": 44476
       },
       {
         "id": "oxdeai-maintainers",
