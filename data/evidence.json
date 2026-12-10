@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 25984,
+        "reach": 25985,
         "unit": "stars",
-        "stars": 25984,
+        "stars": 25985,
         "followers": 8
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111729,
+        "reach": 111731,
         "unit": "stars",
-        "stars": 111729,
+        "stars": 111731,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102216,
+        "reach": 102220,
         "unit": "stars",
-        "stars": 102216,
+        "stars": 102220,
         "followers": 415
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30117,
+        "reach": 30118,
         "unit": "stars",
-        "stars": 30117,
+        "stars": 30118,
         "followers": 604
       },
       {
@@ -678,10 +678,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1931,
+        "reach": 1932,
         "unit": "followers",
         "stars": 0,
-        "followers": 1931
+        "followers": 1932
       },
       {
         "id": "tetsuroh-hori",
