@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19049,
+        "reach": 19050,
         "unit": "stars",
-        "stars": 19049,
+        "stars": 19050,
         "followers": 514
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 25985,
+        "reach": 25984,
         "unit": "stars",
-        "stars": 25985,
+        "stars": 25984,
         "followers": 8
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111731,
+        "reach": 111732,
         "unit": "stars",
-        "stars": 111731,
+        "stars": 111732,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102220,
+        "reach": 102223,
         "unit": "stars",
-        "stars": 102220,
+        "stars": 102223,
         "followers": 415
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30118,
+        "reach": 30119,
         "unit": "stars",
-        "stars": 30118,
+        "stars": 30119,
         "followers": 604
       },
       {
@@ -658,9 +658,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21622,
+        "reach": 21621,
         "unit": "stars",
-        "stars": 21622,
+        "stars": 21621,
         "followers": 61
       },
       {
@@ -753,9 +753,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5286,
+        "reach": 5285,
         "unit": "stars",
-        "stars": 5286,
+        "stars": 5285,
         "followers": 29
       },
       {
