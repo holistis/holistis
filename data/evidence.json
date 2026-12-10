@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 25990,
+        "reach": 25989,
         "unit": "stars",
-        "stars": 25990,
+        "stars": 25989,
         "followers": 8
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111748,
+        "reach": 111752,
         "unit": "stars",
-        "stars": 111748,
+        "stars": 111752,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102232,
+        "reach": 102235,
         "unit": "stars",
-        "stars": 102232,
+        "stars": 102235,
         "followers": 415
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57493,
+        "reach": 57495,
         "unit": "stars",
-        "stars": 57493,
+        "stars": 57495,
         "followers": 144
       },
       {
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95957,
+        "reach": 95958,
         "unit": "stars",
-        "stars": 95957,
+        "stars": 95958,
         "followers": 955
       },
       {
@@ -597,10 +597,10 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31256,
+        "reach": 31257,
         "unit": "stars",
-        "stars": 31256,
-        "followers": 4138
+        "stars": 31257,
+        "followers": 4139
       },
       {
         "id": "zambodotdev",
