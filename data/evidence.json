@@ -156,7 +156,7 @@
       "url": "https://github.com/holistis/agent-receipt-verify",
       "description": "MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors.",
       "homepage": null,
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "release": {
         "tag": "v0.2.1",
         "date": "2026-10-17",
@@ -273,9 +273,9 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19055,
+        "reach": 19056,
         "unit": "stars",
-        "stars": 19055,
+        "stars": 19056,
         "followers": 514
       },
       {
@@ -287,9 +287,9 @@
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111775,
+        "reach": 111777,
         "unit": "stars",
-        "stars": 111775,
+        "stars": 111777,
         "followers": 128
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30124,
+        "reach": 30125,
         "unit": "stars",
-        "stars": 30124,
+        "stars": 30125,
         "followers": 604
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31265,
+        "reach": 31266,
         "unit": "stars",
-        "stars": 31265,
+        "stars": 31266,
         "followers": 4139
       },
       {
@@ -658,9 +658,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21627,
+        "reach": 21628,
         "unit": "stars",
-        "stars": 21627,
+        "stars": 21628,
         "followers": 61
       },
       {
@@ -753,9 +753,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5288,
+        "reach": 5289,
         "unit": "stars",
-        "stars": 5288,
+        "stars": 5289,
         "followers": 29
       },
       {
