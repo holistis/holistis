@@ -273,9 +273,9 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19062,
+        "reach": 19063,
         "unit": "stars",
-        "stars": 19062,
+        "stars": 19063,
         "followers": 514
       },
       {
@@ -287,9 +287,9 @@
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111845,
+        "reach": 111847,
         "unit": "stars",
-        "stars": 111845,
+        "stars": 111847,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102283,
+        "reach": 102285,
         "unit": "stars",
-        "stars": 102283,
+        "stars": 102285,
         "followers": 415
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57515,
+        "reach": 57516,
         "unit": "stars",
-        "stars": 57515,
+        "stars": 57516,
         "followers": 144
       },
       {
