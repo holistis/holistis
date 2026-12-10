@@ -287,9 +287,9 @@
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111755,
+        "reach": 111759,
         "unit": "stars",
-        "stars": 111755,
+        "stars": 111759,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102237,
+        "reach": 102238,
         "unit": "stars",
-        "stars": 102237,
+        "stars": 102238,
         "followers": 415
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30120,
+        "reach": 30121,
         "unit": "stars",
-        "stars": 30120,
+        "stars": 30121,
         "followers": 604
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57495,
+        "reach": 57496,
         "unit": "stars",
-        "stars": 57495,
+        "stars": 57496,
         "followers": 144
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 10508,
+        "reach": 10509,
         "unit": "stars",
-        "stars": 10508,
+        "stars": 10509,
         "followers": 10
       },
       {
@@ -552,7 +552,7 @@
         "reach": 95958,
         "unit": "stars",
         "stars": 95958,
-        "followers": 955
+        "followers": 954
       },
       {
         "id": "erich-garcia-cruz",
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11460,
+        "reach": 11459,
         "unit": "stars",
-        "stars": 11460,
+        "stars": 11459,
         "followers": 409
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31257,
+        "reach": 31260,
         "unit": "stars",
-        "stars": 31257,
+        "stars": 31260,
         "followers": 4139
       },
       {
@@ -770,7 +770,7 @@
         "reach": 1017,
         "unit": "stars",
         "stars": 1017,
-        "followers": 206
+        "followers": 205
       }
     ]
   }
