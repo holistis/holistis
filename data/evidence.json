@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 718
+    "mergedPrs": 719
   },
   "upstream": {
     "mergedPrs": 37,
@@ -148,7 +148,7 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 681
+    "mergedPrs": 682
   },
   "projects": [
     {
@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 25996,
+        "reach": 25998,
         "unit": "stars",
-        "stars": 25996,
+        "stars": 25998,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111824,
+        "reach": 111827,
         "unit": "stars",
-        "stars": 111824,
+        "stars": 111827,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102267,
+        "reach": 102268,
         "unit": "stars",
-        "stars": 102267,
+        "stars": 102268,
         "followers": 415
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57511,
+        "reach": 57512,
         "unit": "stars",
-        "stars": 57511,
+        "stars": 57512,
         "followers": 144
       },
       {
@@ -606,7 +606,6 @@
         "id": "zambodotdev",
         "reach": 12,
         "unit": "followers",
-        "stars": 4,
         "followers": 12
       },
       {
