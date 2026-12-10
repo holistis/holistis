@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19057,
+        "reach": 19058,
         "unit": "stars",
-        "stars": 19057,
+        "stars": 19058,
         "followers": 514
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 25992,
+        "reach": 25991,
         "unit": "stars",
-        "stars": 25992,
+        "stars": 25991,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111787,
+        "reach": 111795,
         "unit": "stars",
-        "stars": 111787,
+        "stars": 111795,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102250,
+        "reach": 102251,
         "unit": "stars",
-        "stars": 102250,
+        "stars": 102251,
         "followers": 415
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30125,
+        "reach": 30126,
         "unit": "stars",
-        "stars": 30125,
+        "stars": 30126,
         "followers": 604
       },
       {
@@ -542,9 +542,9 @@
       },
       {
         "id": "moonlight-lupin",
-        "reach": 141,
+        "reach": 142,
         "unit": "stars",
-        "stars": 141,
+        "stars": 142,
         "followers": 9
       },
       {
@@ -552,7 +552,7 @@
         "reach": 95958,
         "unit": "stars",
         "stars": 95958,
-        "followers": 954
+        "followers": 953
       },
       {
         "id": "erich-garcia-cruz",
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31266,
+        "reach": 31267,
         "unit": "stars",
-        "stars": 31266,
+        "stars": 31267,
         "followers": 4142
       },
       {
