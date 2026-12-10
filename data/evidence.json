@@ -273,9 +273,9 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19054,
+        "reach": 19055,
         "unit": "stars",
-        "stars": 19054,
+        "stars": 19055,
         "followers": 514
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102243,
+        "reach": 102245,
         "unit": "stars",
-        "stars": 102243,
+        "stars": 102245,
         "followers": 415
       },
       {
@@ -355,10 +355,10 @@
       },
       {
         "id": "thomas-wiecki",
-        "reach": 3272,
+        "reach": 3273,
         "unit": "followers",
         "stars": 1323,
-        "followers": 3272
+        "followers": 3273
       },
       {
         "id": "cloud-foundry-terraform-provider-maintainers",
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11460,
+        "reach": 11461,
         "unit": "stars",
-        "stars": 11460,
+        "stars": 11461,
         "followers": 409
       },
       {
@@ -658,9 +658,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21626,
+        "reach": 21627,
         "unit": "stars",
-        "stars": 21626,
+        "stars": 21627,
         "followers": 61
       },
       {
