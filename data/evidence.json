@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 25990,
+        "reach": 25991,
         "unit": "stars",
-        "stars": 25990,
+        "stars": 25991,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111777,
+        "reach": 111780,
         "unit": "stars",
-        "stars": 111777,
+        "stars": 111780,
         "followers": 128
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30125,
+        "reach": 30124,
         "unit": "stars",
-        "stars": 30125,
+        "stars": 30124,
         "followers": 604
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57501,
+        "reach": 57504,
         "unit": "stars",
-        "stars": 57501,
+        "stars": 57504,
         "followers": 144
       },
       {
@@ -576,9 +576,9 @@
       },
       {
         "id": "clawrouter-maintainers",
-        "reach": 6674,
+        "reach": 6675,
         "unit": "stars",
-        "stars": 6674,
+        "stars": 6675,
         "followers": 19
       },
       {
@@ -600,7 +600,7 @@
         "reach": 31266,
         "unit": "stars",
         "stars": 31266,
-        "followers": 4139
+        "followers": 4140
       },
       {
         "id": "zambodotdev",
@@ -658,9 +658,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21628,
+        "reach": 21629,
         "unit": "stars",
-        "stars": 21628,
+        "stars": 21629,
         "followers": 61
       },
       {
