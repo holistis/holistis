@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 722
+    "mergedPrs": 723
   },
   "upstream": {
     "mergedPrs": 37,
@@ -148,7 +148,7 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 685
+    "mergedPrs": 686
   },
   "projects": [
     {
@@ -287,9 +287,9 @@
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111833,
+        "reach": 111841,
         "unit": "stars",
-        "stars": 111833,
+        "stars": 111841,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102272,
+        "reach": 102283,
         "unit": "stars",
-        "stars": 102272,
+        "stars": 102283,
         "followers": 415
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57513,
+        "reach": 57514,
         "unit": "stars",
-        "stars": 57513,
+        "stars": 57514,
         "followers": 144
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11463,
+        "reach": 11464,
         "unit": "stars",
-        "stars": 11463,
+        "stars": 11464,
         "followers": 409
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31271,
+        "reach": 31272,
         "unit": "stars",
-        "stars": 31271,
+        "stars": 31272,
         "followers": 4142
       },
       {
@@ -657,9 +657,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21635,
+        "reach": 21636,
         "unit": "stars",
-        "stars": 21635,
+        "stars": 21636,
         "followers": 61
       },
       {
