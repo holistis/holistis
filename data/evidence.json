@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 723
+    "mergedPrs": 728
   },
   "upstream": {
     "mergedPrs": 37,
@@ -100,16 +100,9 @@
         "mergedAt": "2026-11-17"
       }
     ],
-    "sent": 151,
-    "open": 52,
+    "sent": 150,
+    "open": 51,
     "openLatest": [
-      {
-        "repo": "Cygnux-Labs/Tracekit",
-        "number": 1416,
-        "title": "feat: policy-liveness binding, a verifier checks policy_hash/engine against what was actually live (#1367)",
-        "url": "https://github.com/Cygnux-Labs/Tracekit/pull/1416",
-        "openedAt": "2026-12-09"
-      },
       {
         "repo": "nolabs-ai/nono",
         "number": 2433,
@@ -144,11 +137,18 @@
         "title": "fix(cli): sanitize terminal control sequences in the shell command confirmation",
         "url": "https://github.com/QwenLM/qwen-code/pull/17346",
         "openedAt": "2026-11-15"
+      },
+      {
+        "repo": "Aider-AI/aider",
+        "number": 5981,
+        "title": "io: strip ANSI/control characters from confirm_ask subject before display",
+        "url": "https://github.com/Aider-AI/aider/pull/5981",
+        "openedAt": "2026-11-14"
       }
     ]
   },
   "ownRepos": {
-    "mergedPrs": 686
+    "mergedPrs": 691
   },
   "projects": [
     {
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19065,
+        "reach": 19066,
         "unit": "stars",
-        "stars": 19065,
+        "stars": 19066,
         "followers": 514
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26019,
+        "reach": 26021,
         "unit": "stars",
-        "stars": 26019,
+        "stars": 26021,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111904,
+        "reach": 111916,
         "unit": "stars",
-        "stars": 111904,
+        "stars": 111916,
         "followers": 128
       },
       {
@@ -321,10 +321,10 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102313,
+        "reach": 102322,
         "unit": "stars",
-        "stars": 102313,
-        "followers": 415
+        "stars": 102322,
+        "followers": 416
       },
       {
         "id": "embryospace",
@@ -348,10 +348,10 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30139,
+        "reach": 30141,
         "unit": "stars",
-        "stars": 30139,
-        "followers": 604
+        "stars": 30141,
+        "followers": 603
       },
       {
         "id": "thomas-wiecki",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57539,
+        "reach": 57542,
         "unit": "stars",
-        "stars": 57539,
+        "stars": 57542,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31065,
+        "reach": 31064,
         "unit": "stars",
-        "stars": 31065,
+        "stars": 31064,
         "followers": 106
       },
       {
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95962,
+        "reach": 95961,
         "unit": "stars",
-        "stars": 95962,
+        "stars": 95961,
         "followers": 953
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31292,
+        "reach": 31297,
         "unit": "stars",
-        "stars": 31292,
+        "stars": 31297,
         "followers": 4145
       },
       {
@@ -657,10 +657,10 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21646,
+        "reach": 21648,
         "unit": "stars",
-        "stars": 21646,
-        "followers": 61
+        "stars": 21648,
+        "followers": 62
       },
       {
         "id": "kong-inc",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5298,
+        "reach": 5300,
         "unit": "stars",
-        "stars": 5298,
+        "stars": 5300,
         "followers": 29
       },
       {
@@ -766,10 +766,13 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1015,
-        "unit": "stars",
-        "stars": 1015,
-        "followers": 206
+        "reach": 206,
+        "unit": "followers",
+        "stars": null,
+        "followers": 206,
+        "notFound": [
+          "Cygnux-Labs/Tracekit"
+        ]
       }
     ]
   }
