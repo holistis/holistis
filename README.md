@@ -23,7 +23,7 @@ Where to look first:
 - [Building in public](https://github.com/users/holistis/projects/1) is a live board across my repositories. Every card is a real issue or pull request, and the status is the one GitHub reports.
 - [Other engineers checked my work](#other-engineers-checked-my-work) lists who recomputed it, found bugs in it, ran it, confirmed my reports, merged my pull requests or use it, the biggest projects first.
 - [Fixes merged in other people's projects](#fixes-merged-in-other-peoples-projects) and [security advisories with credit](#security-advisories-with-credit) are the work that maintainers accepted.
-- [A second implementation of AWS Marketplace Agentic Commerce's x402 rules](https://github.com/holistis/agentic-commerce-quote-check), run against AWS's shared fixtures (55 of 55 cases agree), with 27 extra negative test vectors and a mutation matrix that shows which rules the shared fixtures do not test. The published AWS SDKs for TypeScript and Python agree with 26 of the 27 vectors.
+- [A second implementation of AWS Marketplace Agentic Commerce's x402 rules](https://github.com/holistis/agentic-commerce-check), run against AWS's shared fixtures (55 of 55 cases agree), with 27 extra negative test vectors and a mutation matrix that shows which rules the shared fixtures do not test. The published AWS SDKs for TypeScript and Python agree with 26 of the 27 vectors.
 
 <a name="other-engineers-checked-my-work"></a>
 
