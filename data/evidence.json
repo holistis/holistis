@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19063,
+        "reach": 19064,
         "unit": "stars",
-        "stars": 19063,
+        "stars": 19064,
         "followers": 514
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26007,
+        "reach": 26008,
         "unit": "stars",
-        "stars": 26007,
+        "stars": 26008,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111863,
+        "reach": 111865,
         "unit": "stars",
-        "stars": 111863,
+        "stars": 111865,
         "followers": 128
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57524,
+        "reach": 57527,
         "unit": "stars",
-        "stars": 57524,
+        "stars": 57527,
         "followers": 144
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11464,
+        "reach": 11465,
         "unit": "stars",
-        "stars": 11464,
+        "stars": 11465,
         "followers": 410
       },
       {
@@ -657,9 +657,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21640,
+        "reach": 21641,
         "unit": "stars",
-        "stars": 21640,
+        "stars": 21641,
         "followers": 61
       },
       {
