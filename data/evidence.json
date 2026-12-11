@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "account": "holistis",
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "queries": {
     "total": "author:holistis is:pr is:merged is:public",
     "upstream": "author:holistis is:pr is:merged -user:holistis is:public",
@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26005,
+        "reach": 26006,
         "unit": "stars",
-        "stars": 26005,
+        "stars": 26006,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111850,
+        "reach": 111853,
         "unit": "stars",
-        "stars": 111850,
+        "stars": 111853,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102289,
+        "reach": 102291,
         "unit": "stars",
-        "stars": 102289,
+        "stars": 102291,
         "followers": 415
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30131,
+        "reach": 30130,
         "unit": "stars",
-        "stars": 30131,
+        "stars": 30130,
         "followers": 604
       },
       {
@@ -443,9 +443,9 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11958,
+        "reach": 11959,
         "unit": "stars",
-        "stars": 11958,
+        "stars": 11959,
         "followers": 288
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31277,
+        "reach": 31279,
         "unit": "stars",
-        "stars": 31277,
+        "stars": 31279,
         "followers": 4142
       },
       {
