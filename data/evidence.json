@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26016,
+        "reach": 26017,
         "unit": "stars",
-        "stars": 26016,
+        "stars": 26017,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111879,
+        "reach": 111884,
         "unit": "stars",
-        "stars": 111879,
+        "stars": 111884,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102301,
+        "reach": 102302,
         "unit": "stars",
-        "stars": 102301,
+        "stars": 102302,
         "followers": 415
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57532,
+        "reach": 57536,
         "unit": "stars",
-        "stars": 57532,
+        "stars": 57536,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31063,
+        "reach": 31064,
         "unit": "stars",
-        "stars": 31063,
+        "stars": 31064,
         "followers": 106
       },
       {
@@ -600,7 +600,7 @@
         "reach": 31284,
         "unit": "stars",
         "stars": 31284,
-        "followers": 4143
+        "followers": 4144
       },
       {
         "id": "zambodotdev",
@@ -664,9 +664,9 @@
       },
       {
         "id": "kong-inc",
-        "reach": 44476,
+        "reach": 44477,
         "unit": "stars",
-        "stars": 44476
+        "stars": 44477
       },
       {
         "id": "oxdeai-maintainers",
