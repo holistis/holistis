@@ -1,6 +1,6 @@
 <!-- profile:hero:start -->
 <div align="center">
-<img src="./assets/hero.svg?v=a1710944" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The numbers in the picture, merged pull requests and the engineers who checked the work, are written out below." />
+<img src="./assets/hero.svg?v=5e691e85" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The numbers in the picture, merged pull requests and the engineers who checked the work, are written out below." />
 </div>
 <!-- profile:hero:end -->
 
@@ -13,7 +13,7 @@ Open to roles and freelance work in AI agent infrastructure and orchestration, p
 <!-- profile:summary:start -->
 I direct AI agents to do real engineering work: research a problem, build the fix, verify it holds, and ship it.
 
-[728 pull requests merged](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests): 691 in my own repositories, where the tools below live, and [37 in other people's projects](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+is%3Apublic&type=pullrequests) across 24 projects, [11 of them bug fixes](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+fix+in%3Atitle+NOT+editorial+NOT+typo+is%3Apublic&type=pullrequests).
+[731 pull requests merged](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests): 694 in my own repositories, where the tools below live, and [37 in other people's projects](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+is%3Apublic&type=pullrequests) across 24 projects, [11 of them bug fixes](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+fix+in%3Atitle+NOT+editorial+NOT+typo+is%3Apublic&type=pullrequests).
 
 <sub>Counted from public GitHub data on 2026-12-11.</sub>
 <!-- profile:summary:end -->
@@ -43,7 +43,7 @@ Where to look first:
 | <img src="https://github.com/better-auth.png?size=40" width="20" height="20" alt="" /> Better Auth maintainers<br><sub>better-auth/better-auth · 31.1k stars</sub> | Shipped the raw-byte TOTP secret fix my two closed pull requests proposed, and credited me as co-author | [co-author note](https://github.com/better-auth/utils/pull/39#issuecomment-6386081939), [commit 8a35595](https://github.com/better-auth/utils/commit/8a3559559edcacbb3ee5d15687a012a51bec962e) |
 | <img src="https://github.com/mastra-ai.png?size=40" width="20" height="20" alt="" /> Mastra maintainers<br><sub>mastra-ai/mastra · 30.1k stars</sub> | Deleted the CI workflow I flagged for a script-injection pattern, in pull request 23366 | [my issue 23298](https://github.com/mastra-ai/mastra/issues/23298), [pull request 23366](https://github.com/mastra-ai/mastra/pull/23366) |
 | <img src="https://github.com/activepieces.png?size=40" width="20" height="20" alt="" /> Activepieces maintainers<br><sub>activepieces/activepieces · 26k stars</sub> | Approved and merged my move of Cal.com triggers off the retired API v1, which failed with HTTP 410 | [approval](https://github.com/activepieces/activepieces/pull/13806#pullrequestreview-4561312678), [pull request 13806](https://github.com/activepieces/activepieces/pull/13806) |
-| <img src="https://github.com/pydantic.png?size=40" width="20" height="20" alt="" /> Pydantic AI maintainers<br><sub>pydantic/pydantic-ai · 21.6k stars</sub> | Published a Low-severity security advisory crediting me as reporter, fixed in pydantic-ai 2.74.0 | [advisory](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-gm2p-369w-rcgv) |
+| <img src="https://github.com/pydantic.png?size=40" width="20" height="20" alt="" /> Pydantic AI maintainers<br><sub>pydantic/pydantic-ai · 21.7k stars</sub> | Published a Low-severity security advisory crediting me as reporter, fixed in pydantic-ai 2.74.0 | [advisory](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-gm2p-369w-rcgv) |
 
 <b>[See all 74, with what each one did, when, and every link](checked-by-others.md)</b>
 <!-- profile:checked:end -->
