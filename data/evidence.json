@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26012,
+        "reach": 26014,
         "unit": "stars",
-        "stars": 26012,
+        "stars": 26014,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111871,
+        "reach": 111875,
         "unit": "stars",
-        "stars": 111871,
+        "stars": 111875,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102294,
+        "reach": 102296,
         "unit": "stars",
-        "stars": 102294,
+        "stars": 102296,
         "followers": 415
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31061,
+        "reach": 31062,
         "unit": "stars",
-        "stars": 31061,
+        "stars": 31062,
         "followers": 106
       },
       {
@@ -597,10 +597,10 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31281,
+        "reach": 31283,
         "unit": "stars",
-        "stars": 31281,
-        "followers": 4142
+        "stars": 31283,
+        "followers": 4143
       },
       {
         "id": "zambodotdev",
