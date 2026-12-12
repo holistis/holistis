@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 736
+    "mergedPrs": 739
   },
   "upstream": {
     "mergedPrs": 37,
@@ -148,7 +148,7 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 699
+    "mergedPrs": 702
   },
   "projects": [
     {
@@ -156,11 +156,39 @@
       "url": "https://github.com/holistis/tokenizen",
       "description": "Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it...",
       "homepage": "https://tokenizen.nl",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "release": {
         "tag": "v0.5.0",
         "date": "2026-09-06",
         "url": "https://github.com/holistis/tokenizen/releases/tag/v0.5.0"
+      }
+    },
+    {
+      "name": "muraqib-agent-watch",
+      "url": "https://github.com/holistis/muraqib-agent-watch",
+      "description": "Free, instant capability check for any MCP server: what can it actually do, and does it say so",
+      "homepage": null,
+      "updated": "2026-12-12",
+      "release": null
+    },
+    {
+      "name": "automation-guardrails",
+      "url": "https://github.com/holistis/automation-guardrails",
+      "description": "Two small guardrails for Playwright/Puppeteer: verify you're on the right page, and fill contenteditable/rich-text editors without the silent double-write bug",
+      "homepage": null,
+      "updated": "2026-12-12",
+      "release": null
+    },
+    {
+      "name": "al-yad",
+      "url": "https://github.com/holistis/al-yad",
+      "description": "Yad: a free, open-source, local-first browser agent. Chrome extension (Part A, the hand) + local Companion (Part B, the brain). Your API key is encrypted on your...",
+      "homepage": "https://yadagent.com",
+      "updated": "2026-12-12",
+      "release": {
+        "tag": "v0.1.2-companion-npm-standin",
+        "date": "2026-09-11",
+        "url": "https://github.com/holistis/al-yad/releases/tag/v0.1.2-companion-npm-standin"
       }
     },
     {
@@ -188,18 +216,6 @@
       }
     },
     {
-      "name": "al-yad",
-      "url": "https://github.com/holistis/al-yad",
-      "description": "Yad: a free, open-source, local-first browser agent. Chrome extension (Part A, the hand) + local Companion (Part B, the brain). Your API key is encrypted on your...",
-      "homepage": "https://yadagent.com",
-      "updated": "2026-12-08",
-      "release": {
-        "tag": "v0.1.2-companion-npm-standin",
-        "date": "2026-09-11",
-        "url": "https://github.com/holistis/al-yad/releases/tag/v0.1.2-companion-npm-standin"
-      }
-    },
-    {
       "name": "muraqib",
       "url": "https://github.com/holistis/muraqib",
       "description": "Nightly Playwright QA that tells you when it stops watching. npx muraqib doctor finds the silent-cancel bug in any existing setup. Claude opens the fix PR. MIT, no...",
@@ -220,25 +236,9 @@
       "release": null
     },
     {
-      "name": "automation-guardrails",
-      "url": "https://github.com/holistis/automation-guardrails",
-      "description": "Two small guardrails for Playwright/Puppeteer: verify you're on the right page, and fill contenteditable/rich-text editors without the silent double-write bug",
-      "homepage": null,
-      "updated": "2026-12-05",
-      "release": null
-    },
-    {
       "name": "3ilm-mcp",
       "url": "https://github.com/holistis/3ilm-mcp",
       "description": "MCP server: 1,032 verified smart contract vulnerability findings from 10 Sherlock audit contests",
-      "homepage": null,
-      "updated": "2026-12-05",
-      "release": null
-    },
-    {
-      "name": "muraqib-agent-watch",
-      "url": "https://github.com/holistis/muraqib-agent-watch",
-      "description": "Free, instant capability check for any MCP server: what can it actually do, and does it say so",
       "homepage": null,
       "updated": "2026-12-05",
       "release": null
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19074,
+        "reach": 19076,
         "unit": "stars",
-        "stars": 19074,
+        "stars": 19076,
         "followers": 515
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26035,
+        "reach": 26038,
         "unit": "stars",
-        "stars": 26035,
+        "stars": 26038,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111994,
+        "reach": 112018,
         "unit": "stars",
-        "stars": 111994,
+        "stars": 112018,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102352,
+        "reach": 102372,
         "unit": "stars",
-        "stars": 102352,
+        "stars": 102372,
         "followers": 416
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30153,
+        "reach": 30160,
         "unit": "stars",
-        "stars": 30153,
+        "stars": 30160,
         "followers": 603
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57555,
+        "reach": 57560,
         "unit": "stars",
-        "stars": 57555,
+        "stars": 57560,
         "followers": 144
       },
       {
@@ -443,9 +443,9 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11963,
+        "reach": 11964,
         "unit": "stars",
-        "stars": 11963,
+        "stars": 11964,
         "followers": 288
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31075,
+        "reach": 31078,
         "unit": "stars",
-        "stars": 31075,
+        "stars": 31078,
         "followers": 106
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 9960,
+        "reach": 9961,
         "unit": "stars",
-        "stars": 9960,
+        "stars": 9961,
         "followers": 10
       },
       {
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95960,
+        "reach": 95962,
         "unit": "stars",
-        "stars": 95960,
+        "stars": 95962,
         "followers": 953
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11472,
+        "reach": 11473,
         "unit": "stars",
-        "stars": 11472,
+        "stars": 11473,
         "followers": 411
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31309,
+        "reach": 31319,
         "unit": "stars",
-        "stars": 31309,
+        "stars": 31319,
         "followers": 4145
       },
       {
@@ -660,13 +660,13 @@
         "reach": 21659,
         "unit": "stars",
         "stars": 21659,
-        "followers": 63
+        "followers": 64
       },
       {
         "id": "kong-inc",
-        "reach": 44473,
+        "reach": 44477,
         "unit": "stars",
-        "stars": 44473
+        "stars": 44477
       },
       {
         "id": "oxdeai-maintainers",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5312,
+        "reach": 5317,
         "unit": "stars",
-        "stars": 5312,
+        "stars": 5317,
         "followers": 29
       },
       {
@@ -766,9 +766,9 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1014,
+        "reach": 1015,
         "unit": "stars",
-        "stars": 1014,
+        "stars": 1015,
         "followers": 206
       }
     ]
