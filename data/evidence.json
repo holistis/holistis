@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19073,
+        "reach": 19074,
         "unit": "stars",
-        "stars": 19073,
+        "stars": 19074,
         "followers": 515
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26030,
+        "reach": 26035,
         "unit": "stars",
-        "stars": 26030,
+        "stars": 26035,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 111970,
+        "reach": 111994,
         "unit": "stars",
-        "stars": 111970,
+        "stars": 111994,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102341,
+        "reach": 102352,
         "unit": "stars",
-        "stars": 102341,
+        "stars": 102352,
         "followers": 416
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30152,
+        "reach": 30153,
         "unit": "stars",
-        "stars": 30152,
+        "stars": 30153,
         "followers": 603
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57551,
+        "reach": 57555,
         "unit": "stars",
-        "stars": 57551,
+        "stars": 57555,
         "followers": 144
       },
       {
@@ -443,9 +443,9 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11962,
+        "reach": 11963,
         "unit": "stars",
-        "stars": 11962,
+        "stars": 11963,
         "followers": 288
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31074,
+        "reach": 31075,
         "unit": "stars",
-        "stars": 31074,
+        "stars": 31075,
         "followers": 106
       },
       {
@@ -503,17 +503,17 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 10510,
+        "reach": 9960,
         "unit": "stars",
-        "stars": 10510,
+        "stars": 9960,
         "followers": 10
       },
       {
         "id": "sean-goodwin",
-        "reach": 28,
+        "reach": 29,
         "unit": "followers",
         "stars": 0,
-        "followers": 28
+        "followers": 29
       },
       {
         "id": "9xj89gzrtw-hue",
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95961,
+        "reach": 95960,
         "unit": "stars",
-        "stars": 95961,
+        "stars": 95960,
         "followers": 953
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11471,
+        "reach": 11472,
         "unit": "stars",
-        "stars": 11471,
+        "stars": 11472,
         "followers": 411
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31308,
+        "reach": 31309,
         "unit": "stars",
-        "stars": 31308,
+        "stars": 31309,
         "followers": 4145
       },
       {
@@ -657,22 +657,22 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21654,
+        "reach": 21659,
         "unit": "stars",
-        "stars": 21654,
-        "followers": 62
+        "stars": 21659,
+        "followers": 63
       },
       {
         "id": "kong-inc",
-        "reach": 44475,
+        "reach": 44473,
         "unit": "stars",
-        "stars": 44475
+        "stars": 44473
       },
       {
         "id": "oxdeai-maintainers",
-        "reach": 20,
+        "reach": 21,
         "unit": "stars",
-        "stars": 20,
+        "stars": 21,
         "followers": 13
       },
       {
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5310,
+        "reach": 5312,
         "unit": "stars",
-        "stars": 5310,
+        "stars": 5312,
         "followers": 29
       },
       {
