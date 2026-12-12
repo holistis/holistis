@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 739
+    "mergedPrs": 741
   },
   "upstream": {
     "mergedPrs": 37,
@@ -148,9 +148,17 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 702
+    "mergedPrs": 704
   },
   "projects": [
+    {
+      "name": "3ilm-mcp",
+      "url": "https://github.com/holistis/3ilm-mcp",
+      "description": "MCP server: 1,032 verified smart contract vulnerability findings from 10 Sherlock audit contests",
+      "homepage": null,
+      "updated": "2026-12-12",
+      "release": null
+    },
     {
       "name": "tokenizen",
       "url": "https://github.com/holistis/tokenizen",
@@ -236,14 +244,6 @@
       "release": null
     },
     {
-      "name": "3ilm-mcp",
-      "url": "https://github.com/holistis/3ilm-mcp",
-      "description": "MCP server: 1,032 verified smart contract vulnerability findings from 10 Sherlock audit contests",
-      "homepage": null,
-      "updated": "2026-12-05",
-      "release": null
-    },
-    {
       "name": "claude-memory-trim",
       "url": "https://github.com/holistis/claude-memory-trim",
       "description": "Keeps Claude Code session memory lean by rotating session logs between hot and cold storage. Cuts token cost at session start by 60-80%.",
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19076,
+        "reach": 19077,
         "unit": "stars",
-        "stars": 19076,
+        "stars": 19077,
         "followers": 515
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26038,
+        "reach": 26044,
         "unit": "stars",
-        "stars": 26038,
+        "stars": 26044,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112018,
+        "reach": 112045,
         "unit": "stars",
-        "stars": 112018,
+        "stars": 112045,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102372,
+        "reach": 102383,
         "unit": "stars",
-        "stars": 102372,
+        "stars": 102383,
         "followers": 416
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57560,
+        "reach": 57569,
         "unit": "stars",
-        "stars": 57560,
+        "stars": 57569,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31078,
+        "reach": 31077,
         "unit": "stars",
-        "stars": 31078,
+        "stars": 31077,
         "followers": 106
       },
       {
@@ -576,16 +576,16 @@
       },
       {
         "id": "clawrouter-maintainers",
-        "reach": 6675,
+        "reach": 6674,
         "unit": "stars",
-        "stars": 6675,
+        "stars": 6674,
         "followers": 19
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11473,
+        "reach": 11475,
         "unit": "stars",
-        "stars": 11473,
+        "stars": 11475,
         "followers": 411
       },
       {
@@ -597,16 +597,16 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31319,
+        "reach": 31325,
         "unit": "stars",
-        "stars": 31319,
+        "stars": 31325,
         "followers": 4145
       },
       {
         "id": "zambodotdev",
-        "reach": 13,
+        "reach": 14,
         "unit": "followers",
-        "followers": 13
+        "followers": 14
       },
       {
         "id": "nirium-maintainers",
@@ -657,10 +657,10 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21659,
+        "reach": 21665,
         "unit": "stars",
-        "stars": 21659,
-        "followers": 64
+        "stars": 21665,
+        "followers": 67
       },
       {
         "id": "kong-inc",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5317,
+        "reach": 5319,
         "unit": "stars",
-        "stars": 5317,
+        "stars": 5319,
         "followers": 29
       },
       {
@@ -766,9 +766,9 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1015,
+        "reach": 1014,
         "unit": "stars",
-        "stars": 1015,
+        "stars": 1014,
         "followers": 206
       }
     ]
