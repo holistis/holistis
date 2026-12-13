@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19081,
+        "reach": 19083,
         "unit": "stars",
-        "stars": 19081,
+        "stars": 19083,
         "followers": 516
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26051,
+        "reach": 26057,
         "unit": "stars",
-        "stars": 26051,
+        "stars": 26057,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112085,
+        "reach": 112106,
         "unit": "stars",
-        "stars": 112085,
+        "stars": 112106,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102407,
+        "reach": 102420,
         "unit": "stars",
-        "stars": 102407,
+        "stars": 102420,
         "followers": 416
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57581,
+        "reach": 57586,
         "unit": "stars",
-        "stars": 57581,
+        "stars": 57586,
         "followers": 144
       },
       {
@@ -443,16 +443,16 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11964,
+        "reach": 11963,
         "unit": "stars",
-        "stars": 11964,
-        "followers": 288
+        "stars": 11963,
+        "followers": 289
       },
       {
         "id": "x402-maintainers",
-        "reach": 6870,
+        "reach": 6869,
         "unit": "stars",
-        "stars": 6870,
+        "stars": 6869,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31083,
+        "reach": 31086,
         "unit": "stars",
-        "stars": 31083,
+        "stars": 31086,
         "followers": 106
       },
       {
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95961,
+        "reach": 95962,
         "unit": "stars",
-        "stars": 95961,
+        "stars": 95962,
         "followers": 953
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11478,
+        "reach": 11479,
         "unit": "stars",
-        "stars": 11478,
+        "stars": 11479,
         "followers": 412
       },
       {
@@ -641,7 +641,7 @@
         "reach": 4159,
         "unit": "stars",
         "stars": 4159,
-        "followers": 340
+        "followers": 341
       },
       {
         "id": "defiaudit0x",
@@ -657,9 +657,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21671,
+        "reach": 21673,
         "unit": "stars",
-        "stars": 21671,
+        "stars": 21673,
         "followers": 72
       },
       {
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5322,
+        "reach": 5325,
         "unit": "stars",
-        "stars": 5322,
+        "stars": 5325,
         "followers": 29
       },
       {
