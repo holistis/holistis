@@ -1,6 +1,6 @@
 <!-- profile:hero:start -->
 <div align="center">
-<img src="./assets/hero.svg?v=de0ab3a2" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The numbers in the picture, merged pull requests and the engineers who checked the work, are written out below." />
+<img src="./assets/hero.svg?v=6d91d9cf" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The numbers in the picture, merged pull requests and the engineers who checked the work, are written out below." />
 </div>
 <!-- profile:hero:end -->
 
@@ -27,9 +27,9 @@ Where to look first:
 <a name="other-engineers-checked-my-work"></a>
 
 <!-- profile:checked:start -->
-## 74 other engineers have checked my work so far
+## 75 other engineers have checked my work so far
 
-34 recomputed, ran or checked my work, or found a bug in it. 40 confirmed a problem I reported, merged a pull request of mine, or use my work in their own. Some did something small, and the full list says exactly what each one did.
+34 recomputed, ran or checked my work, or found a bug in it. 41 confirmed a problem I reported, merged a pull request of mine, or use my work in their own. Some did something small, and the full list says exactly what each one did.
 
 | Who | What they did | Where |
 |---|---|---|
@@ -38,13 +38,13 @@ Where to look first:
 | <img src="https://github.com/puppeteer.png?size=40" width="20" height="20" alt="" /> Puppeteer maintainers<br><sub>puppeteer/puppeteer · 96k stars</sub> | Reviewed and merged 5 of my bug-fix pull requests, each with a test | [pull request 15790](https://github.com/puppeteer/puppeteer/pull/15790), [pull request 15792](https://github.com/puppeteer/puppeteer/pull/15792) |
 | <img src="https://github.com/aaif-goose.png?size=40" width="20" height="20" alt="" /> goose maintainers<br><sub>aaif-goose/goose · 57.6k stars</sub> | Approved and merged the fix for my issue on 4 unpinned GitHub Actions tags in goose CI | [issue 11914](https://github.com/aaif-goose/goose/issues/11914), [pull request 11989](https://github.com/aaif-goose/goose/pull/11989) |
 | <img src="https://github.com/Kong.png?size=40" width="20" height="20" alt="" /> Kong Inc.<br><sub>Kong/kong · 44.5k stars</sub> | Published CVE-2026-92440 (High), credited me: Kong Gateway Enterprise routing could skip auth plugins | [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-92440), [record JSON](https://cveawg.mitre.org/api/cve/CVE-2026-92440) |
-| <img src="https://github.com/QwenLM.png?size=40" width="20" height="20" alt="" /> Shaojin Wen (Qwen Code)<br><sub>QwenLM/qwen-code · 31.3k stars</sub> | Tested my open Qwen Code pull request with his own 226-assertion probe: the fix held, 2 of my tests did not | [his probe report](https://github.com/QwenLM/qwen-code/pull/17545#issuecomment-6985387750), [his re-check](https://github.com/QwenLM/qwen-code/pull/17545#issuecomment-6992485215) |
+| <img src="https://github.com/QwenLM.png?size=40" width="20" height="20" alt="" /> Shaojin Wen (Qwen Code)<br><sub>QwenLM/qwen-code · 31.4k stars</sub> | Tested my open Qwen Code pull request with his own 226-assertion probe: the fix held, 2 of my tests did not | [his probe report](https://github.com/QwenLM/qwen-code/pull/17545#issuecomment-6985387750), [his re-check](https://github.com/QwenLM/qwen-code/pull/17545#issuecomment-6992485215) |
 | <img src="https://github.com/better-auth.png?size=40" width="20" height="20" alt="" /> Better Auth maintainers<br><sub>better-auth/better-auth · 31.1k stars</sub> | Shipped the raw-byte TOTP secret fix my two closed pull requests proposed, and credited me as co-author | [co-author note](https://github.com/better-auth/utils/pull/39#issuecomment-6386081939), [commit 8a35595](https://github.com/better-auth/utils/commit/8a3559559edcacbb3ee5d15687a012a51bec962e) |
 | <img src="https://github.com/mastra-ai.png?size=40" width="20" height="20" alt="" /> Mastra maintainers<br><sub>mastra-ai/mastra · 30.2k stars</sub> | Deleted the CI workflow I flagged for a script-injection pattern, in pull request 23366 | [my issue 23298](https://github.com/mastra-ai/mastra/issues/23298), [pull request 23366](https://github.com/mastra-ai/mastra/pull/23366) |
 | <img src="https://github.com/activepieces.png?size=40" width="20" height="20" alt="" /> Activepieces maintainers<br><sub>activepieces/activepieces · 26.1k stars</sub> | Approved and merged my move of Cal.com triggers off the retired API v1, which failed with HTTP 410 | [approval](https://github.com/activepieces/activepieces/pull/13806#pullrequestreview-4561312678), [pull request 13806](https://github.com/activepieces/activepieces/pull/13806) |
 | <img src="https://github.com/pydantic.png?size=40" width="20" height="20" alt="" /> Pydantic AI maintainers<br><sub>pydantic/pydantic-ai · 21.7k stars</sub> | Published a Low-severity security advisory crediting me as reporter, fixed in pydantic-ai 2.74.0 | [advisory](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-gm2p-369w-rcgv) |
 
-<b>[See all 74, with what each one did, when, and every link](checked-by-others.md)</b>
+<b>[See all 75, with what each one did, when, and every link](checked-by-others.md)</b>
 <!-- profile:checked:end -->
 
 I also compare formats in public: my crosswalk of x402 receipt terms against the trust levels and claim statuses of OWASP Agentic-Evidence, posted with a disclosure that I maintain one of the tools in this area ([first comment](https://github.com/OWASP/Agentic-Evidence/issues/34#issuecomment-7390753531), [follow-up](https://github.com/OWASP/Agentic-Evidence/issues/34#issuecomment-7411288213)), and a table of which x402 receipt proposals a stranger can check ([x402-receipt-matrix](https://github.com/holistis/x402-receipt-matrix)).

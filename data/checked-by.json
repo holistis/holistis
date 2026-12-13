@@ -1772,6 +1772,32 @@
           "url": "https://github.com/Cygnux-Labs/Tracekit/issues/1397"
         }
       ]
+    },
+    {
+      "id": "kaneo-tinsever",
+      "who": "Tin Sever",
+      "handles": [
+        "tinsever"
+      ],
+      "project": "usekaneo/kaneo",
+      "kind": "uses",
+      "short": "Diagnosed and fixed a Gitea race condition; maintainer built a broader 3-provider fix and credited me",
+      "long": "Issue 2168 reported Kaneo creating a duplicate task when a Gitea webhook arrived before the new issue link was saved. I traced the race and opened pull request 2277, scoped to Gitea as the issue asked, noting GitHub and GitLab might share the same gap. Maintainer Tin Sever built a broader fix instead: webhook handlers now wait for the in-flight creation rather than reading text after the fact, covering Gitea, GitHub and GitLab together with recovery logic, merged as pull request 2394, crediting pull request 2277 by name. My own pull request was not merged; the credited insight was.",
+      "date": "2026-12-13",
+      "links": [
+        {
+          "text": "the reported bug",
+          "url": "https://github.com/usekaneo/kaneo/issues/2168"
+        },
+        {
+          "text": "my fix, pull request 2277",
+          "url": "https://github.com/usekaneo/kaneo/pull/2277"
+        },
+        {
+          "text": "merged, credited in pull request 2394",
+          "url": "https://github.com/usekaneo/kaneo/pull/2394"
+        }
+      ]
     }
   ]
 }
