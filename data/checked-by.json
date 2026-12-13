@@ -1195,9 +1195,9 @@
       ],
       "project": "",
       "kind": "recomputed",
-      "short": "Recomputed 22 known-answer vectors from scratch, then reproduced 2 bugs I had found",
-      "long": "zambodotdev independently recomputed all 22 known-answer vectors for x402 section 5.5 from scratch, Python standard library only, none of my code: 22 of 22 matched. Building parse-boundary vectors afterward, they reproduced, with their own naive serializer, the same two crashes I had found in a shared Python reference checker, and confirmed in Node the large-integer divergence RFC 8785 itself names. Earlier, recomputed a joint AER-1 receipt I co-signed with INAM; both signatures and my hashes matched.",
-      "date": "2026-12-10",
+      "short": "Recomputed 22 vectors from scratch, reproduced 2 bugs, then found 2 more in a second module",
+      "long": "zambodotdev independently recomputed all 22 known-answer vectors for x402 section 5.5 from scratch, Python only, none of my code: 22 of 22 matched, then reproduced with their own serializer the same two crashes I had found in a shared reference checker. A second round, on a different module (decision-execution-binding.mjs, the executor-independence fix in agent-receipt-verify), matched on 5 of 5 constructed cases and surfaced two real bugs through their own attack testing that I had missed: a TOCTOU gap from reading the same fields twice, and an anti-laundering heuristic that could convict an honest party on a coincidental hash match. Both fixed and merged.",
+      "date": "2026-12-13",
       "links": [
         {
           "text": "22 of 22 reproduced",
@@ -1208,8 +1208,8 @@
           "url": "https://github.com/x402-foundation/wg-identity/issues/61#issuecomment-7591669433"
         },
         {
-          "text": "AER-1 receipt check",
-          "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-6987289352"
+          "text": "second round, 2 bugs found",
+          "url": "https://github.com/x402-foundation/wg-identity/issues/60#issuecomment-7663506565"
         }
       ]
     },
