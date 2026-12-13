@@ -1195,8 +1195,8 @@
       ],
       "project": "",
       "kind": "recomputed",
-      "short": "Recomputed 22 vectors from scratch, reproduced 2 bugs, then found 2 more in a second module",
-      "long": "zambodotdev independently recomputed all 22 known-answer vectors for x402 section 5.5 from scratch, Python only, none of my code: 22 of 22 matched, then reproduced with their own serializer the same two crashes I had found in a shared reference checker. A second round, on a different module (decision-execution-binding.mjs, the executor-independence fix in agent-receipt-verify), matched on 5 of 5 constructed cases and surfaced two real bugs through their own attack testing that I had missed: a TOCTOU gap from reading the same fields twice, and an anti-laundering heuristic that could convict an honest party on a coincidental hash match. Both fixed and merged.",
+      "short": "Recomputed 22 vectors from scratch, reproduced 2 bugs, then independently endorsed a later fix as sound",
+      "long": "zambodotdev independently recomputed all 22 known-answer vectors for x402 section 5.5 from scratch, Python only, none of my code: 22 of 22 matched, then reproduced with their own serializer the same two crashes I had found in a shared reference checker. A second round, on a different module (decision-execution-binding.mjs in agent-receipt-verify), independently constructed the same 5 test cases and reached the same verdict on each, then reviewed and endorsed a TOCTOU fix and an unsound anti-laundering heuristic retraction that I had already made through my own continued attack-testing, not theirs.",
       "date": "2026-12-13",
       "links": [
         {
