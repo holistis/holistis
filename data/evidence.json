@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19083,
+        "reach": 19086,
         "unit": "stars",
-        "stars": 19083,
+        "stars": 19086,
         "followers": 516
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26057,
+        "reach": 26064,
         "unit": "stars",
-        "stars": 26057,
+        "stars": 26064,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112106,
+        "reach": 112136,
         "unit": "stars",
-        "stars": 112106,
+        "stars": 112136,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102420,
+        "reach": 102432,
         "unit": "stars",
-        "stars": 102420,
+        "stars": 102432,
         "followers": 416
       },
       {
@@ -342,22 +342,22 @@
       },
       {
         "id": "kawacu-kennedy",
-        "reach": 23,
+        "reach": 22,
         "unit": "followers",
-        "followers": 23
+        "followers": 22
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30166,
+        "reach": 30167,
         "unit": "stars",
-        "stars": 30166,
+        "stars": 30167,
         "followers": 603
       },
       {
         "id": "thomas-wiecki",
         "reach": 3275,
         "unit": "followers",
-        "stars": 1324,
+        "stars": 1325,
         "followers": 3275
       },
       {
@@ -389,9 +389,9 @@
       },
       {
         "id": "sattyam-jain",
-        "reach": 49,
+        "reach": 51,
         "unit": "followers",
-        "followers": 49
+        "followers": 51
       },
       {
         "id": "nutstrut",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57586,
+        "reach": 57602,
         "unit": "stars",
-        "stars": 57586,
+        "stars": 57602,
         "followers": 144
       },
       {
@@ -443,9 +443,9 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11963,
+        "reach": 11962,
         "unit": "stars",
-        "stars": 11963,
+        "stars": 11962,
         "followers": 289
       },
       {
@@ -463,10 +463,10 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31086,
+        "reach": 31087,
         "unit": "stars",
-        "stars": 31086,
-        "followers": 106
+        "stars": 31087,
+        "followers": 105
       },
       {
         "id": "tom-smart",
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 9961,
+        "reach": 9963,
         "unit": "stars",
-        "stars": 9961,
+        "stars": 9963,
         "followers": 10
       },
       {
@@ -597,16 +597,16 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31340,
+        "reach": 31350,
         "unit": "stars",
-        "stars": 31340,
-        "followers": 4145
+        "stars": 31350,
+        "followers": 4146
       },
       {
         "id": "zambodotdev",
-        "reach": 15,
+        "reach": 16,
         "unit": "followers",
-        "followers": 15
+        "followers": 16
       },
       {
         "id": "nirium-maintainers",
@@ -657,9 +657,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21673,
+        "reach": 21677,
         "unit": "stars",
-        "stars": 21673,
+        "stars": 21677,
         "followers": 72
       },
       {
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5325,
+        "reach": 5326,
         "unit": "stars",
-        "stars": 5325,
+        "stars": 5326,
         "followers": 29
       },
       {
@@ -766,9 +766,9 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1014,
+        "reach": 1013,
         "unit": "stars",
-        "stars": 1014,
+        "stars": 1013,
         "followers": 206
       }
     ]
