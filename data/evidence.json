@@ -152,6 +152,18 @@
   },
   "projects": [
     {
+      "name": "tokenizen",
+      "url": "https://github.com/holistis/tokenizen",
+      "description": "Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it...",
+      "homepage": "https://tokenizen.nl",
+      "updated": "2026-12-14",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-09-06",
+        "url": "https://github.com/holistis/tokenizen/releases/tag/v0.5.0"
+      }
+    },
+    {
       "name": "al-mizaan-judge",
       "url": "https://github.com/holistis/al-mizaan-judge",
       "description": "Strict 7-gate validity judge for a smart-contract bug bounty finding, a second opinion before you spend a Sherlock/Immunefi/Cantina submission.",
@@ -178,18 +190,6 @@
       "homepage": null,
       "updated": "2026-12-12",
       "release": null
-    },
-    {
-      "name": "tokenizen",
-      "url": "https://github.com/holistis/tokenizen",
-      "description": "Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it...",
-      "homepage": "https://tokenizen.nl",
-      "updated": "2026-12-12",
-      "release": {
-        "tag": "v0.5.0",
-        "date": "2026-09-06",
-        "url": "https://github.com/holistis/tokenizen/releases/tag/v0.5.0"
-      }
     },
     {
       "name": "muraqib-agent-watch",
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19094,
+        "reach": 19096,
         "unit": "stars",
-        "stars": 19094,
+        "stars": 19096,
         "followers": 516
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26071,
+        "reach": 26078,
         "unit": "stars",
-        "stars": 26071,
+        "stars": 26078,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112147,
+        "reach": 112169,
         "unit": "stars",
-        "stars": 112147,
+        "stars": 112169,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102445,
+        "reach": 102463,
         "unit": "stars",
-        "stars": 102445,
+        "stars": 102463,
         "followers": 416
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30170,
+        "reach": 30174,
         "unit": "stars",
-        "stars": 30170,
+        "stars": 30174,
         "followers": 603
       },
       {
@@ -389,9 +389,9 @@
       },
       {
         "id": "sattyam-jain",
-        "reach": 51,
+        "reach": 53,
         "unit": "followers",
-        "followers": 51
+        "followers": 53
       },
       {
         "id": "nutstrut",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57614,
+        "reach": 57628,
         "unit": "stars",
-        "stars": 57614,
+        "stars": 57628,
         "followers": 144
       },
       {
@@ -443,9 +443,9 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11962,
+        "reach": 11964,
         "unit": "stars",
-        "stars": 11962,
+        "stars": 11964,
         "followers": 289
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31088,
+        "reach": 31090,
         "unit": "stars",
-        "stars": 31088,
+        "stars": 31090,
         "followers": 105
       },
       {
@@ -542,9 +542,9 @@
       },
       {
         "id": "moonlight-lupin",
-        "reach": 142,
+        "reach": 143,
         "unit": "stars",
-        "stars": 142,
+        "stars": 143,
         "followers": 9
       },
       {
@@ -597,10 +597,10 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31357,
+        "reach": 31361,
         "unit": "stars",
-        "stars": 31357,
-        "followers": 4145
+        "stars": 31361,
+        "followers": 4148
       },
       {
         "id": "zambodotdev",
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21682,
+        "reach": 21684,
         "unit": "stars",
-        "stars": 21682,
+        "stars": 21684,
         "followers": 71
       },
       {
         "id": "kong-inc",
-        "reach": 44478,
+        "reach": 44480,
         "unit": "stars",
-        "stars": 44478
+        "stars": 44480
       },
       {
         "id": "oxdeai-maintainers",
@@ -677,10 +677,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1933,
+        "reach": 1932,
         "unit": "followers",
         "stars": 0,
-        "followers": 1933
+        "followers": 1932
       },
       {
         "id": "tetsuroh-hori",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5329,
+        "reach": 5332,
         "unit": "stars",
-        "stars": 5329,
+        "stars": 5332,
         "followers": 29
       },
       {
