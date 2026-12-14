@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19101,
+        "reach": 19104,
         "unit": "stars",
-        "stars": 19101,
+        "stars": 19104,
         "followers": 516
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26089,
+        "reach": 26095,
         "unit": "stars",
-        "stars": 26089,
+        "stars": 26095,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112196,
+        "reach": 112231,
         "unit": "stars",
-        "stars": 112196,
+        "stars": 112231,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102487,
+        "reach": 102509,
         "unit": "stars",
-        "stars": 102487,
+        "stars": 102509,
         "followers": 416
       },
       {
@@ -348,16 +348,16 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30181,
+        "reach": 30184,
         "unit": "stars",
-        "stars": 30181,
+        "stars": 30184,
         "followers": 603
       },
       {
         "id": "thomas-wiecki",
         "reach": 3274,
         "unit": "followers",
-        "stars": 1326,
+        "stars": 1328,
         "followers": 3274
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57641,
+        "reach": 57656,
         "unit": "stars",
-        "stars": 57641,
+        "stars": 57656,
         "followers": 144
       },
       {
@@ -416,10 +416,10 @@
       },
       {
         "id": "federico-blanco-sanchez-llanos",
-        "reach": 30,
+        "reach": 31,
         "unit": "followers",
         "stars": 8,
-        "followers": 30
+        "followers": 31
       },
       {
         "id": "aleksey-safonov",
@@ -443,9 +443,9 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11965,
+        "reach": 11966,
         "unit": "stars",
-        "stars": 11965,
+        "stars": 11966,
         "followers": 289
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31092,
+        "reach": 31095,
         "unit": "stars",
-        "stars": 31092,
+        "stars": 31095,
         "followers": 105
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 9963,
+        "reach": 9965,
         "unit": "stars",
-        "stars": 9963,
+        "stars": 9965,
         "followers": 10
       },
       {
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95960,
+        "reach": 95961,
         "unit": "stars",
-        "stars": 95960,
+        "stars": 95961,
         "followers": 953
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31375,
+        "reach": 31378,
         "unit": "stars",
-        "stars": 31375,
+        "stars": 31378,
         "followers": 4153
       },
       {
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21691,
+        "reach": 21694,
         "unit": "stars",
-        "stars": 21691,
+        "stars": 21694,
         "followers": 71
       },
       {
         "id": "kong-inc",
-        "reach": 44482,
+        "reach": 44484,
         "unit": "stars",
-        "stars": 44482
+        "stars": 44484
       },
       {
         "id": "oxdeai-maintainers",
@@ -677,10 +677,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1932,
+        "reach": 1934,
         "unit": "followers",
         "stars": 0,
-        "followers": 1932
+        "followers": 1934
       },
       {
         "id": "tetsuroh-hori",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5333,
+        "reach": 5336,
         "unit": "stars",
-        "stars": 5333,
+        "stars": 5336,
         "followers": 29
       },
       {
