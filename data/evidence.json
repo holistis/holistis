@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "account": "holistis",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "queries": {
     "total": "author:holistis is:pr is:merged is:public",
     "upstream": "author:holistis is:pr is:merged -user:holistis is:public",
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19104,
+        "reach": 19105,
         "unit": "stars",
-        "stars": 19104,
+        "stars": 19105,
         "followers": 516
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26095,
+        "reach": 26102,
         "unit": "stars",
-        "stars": 26095,
+        "stars": 26102,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112231,
+        "reach": 112255,
         "unit": "stars",
-        "stars": 112231,
+        "stars": 112255,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102509,
+        "reach": 102522,
         "unit": "stars",
-        "stars": 102509,
+        "stars": 102522,
         "followers": 416
       },
       {
@@ -348,17 +348,17 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30184,
+        "reach": 30187,
         "unit": "stars",
-        "stars": 30184,
+        "stars": 30187,
         "followers": 603
       },
       {
         "id": "thomas-wiecki",
-        "reach": 3274,
+        "reach": 3275,
         "unit": "followers",
         "stars": 1328,
-        "followers": 3274
+        "followers": 3275
       },
       {
         "id": "cloud-foundry-terraform-provider-maintainers",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57656,
+        "reach": 57678,
         "unit": "stars",
-        "stars": 57656,
+        "stars": 57678,
         "followers": 144
       },
       {
@@ -443,9 +443,9 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11966,
+        "reach": 11968,
         "unit": "stars",
-        "stars": 11966,
+        "stars": 11968,
         "followers": 289
       },
       {
@@ -490,9 +490,9 @@
       },
       {
         "id": "nspg13",
-        "reach": 6,
+        "reach": 7,
         "unit": "followers",
-        "followers": 6
+        "followers": 7
       },
       {
         "id": "rachel",
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95961,
+        "reach": 95962,
         "unit": "stars",
-        "stars": 95961,
+        "stars": 95962,
         "followers": 953
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11479,
+        "reach": 11482,
         "unit": "stars",
-        "stars": 11479,
+        "stars": 11482,
         "followers": 411
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31378,
+        "reach": 31386,
         "unit": "stars",
-        "stars": 31378,
+        "stars": 31386,
         "followers": 4153
       },
       {
@@ -638,9 +638,9 @@
       },
       {
         "id": "langroid-maintainers",
-        "reach": 4159,
+        "reach": 4158,
         "unit": "stars",
-        "stars": 4159,
+        "stars": 4158,
         "followers": 341
       },
       {
@@ -657,9 +657,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21694,
+        "reach": 21698,
         "unit": "stars",
-        "stars": 21694,
+        "stars": 21698,
         "followers": 71
       },
       {
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5336,
+        "reach": 5338,
         "unit": "stars",
-        "stars": 5336,
+        "stars": 5338,
         "followers": 29
       },
       {
