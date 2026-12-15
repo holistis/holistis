@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19105,
+        "reach": 19108,
         "unit": "stars",
-        "stars": 19105,
+        "stars": 19108,
         "followers": 516
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26102,
+        "reach": 26106,
         "unit": "stars",
-        "stars": 26102,
+        "stars": 26106,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112255,
+        "reach": 112282,
         "unit": "stars",
-        "stars": 112255,
+        "stars": 112282,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102522,
+        "reach": 102536,
         "unit": "stars",
-        "stars": 102522,
+        "stars": 102536,
         "followers": 416
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30187,
+        "reach": 30189,
         "unit": "stars",
-        "stars": 30187,
+        "stars": 30189,
         "followers": 603
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57678,
+        "reach": 57688,
         "unit": "stars",
-        "stars": 57678,
+        "stars": 57688,
         "followers": 144
       },
       {
@@ -416,10 +416,10 @@
       },
       {
         "id": "federico-blanco-sanchez-llanos",
-        "reach": 31,
+        "reach": 32,
         "unit": "followers",
         "stars": 8,
-        "followers": 31
+        "followers": 32
       },
       {
         "id": "aleksey-safonov",
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31095,
+        "reach": 31099,
         "unit": "stars",
-        "stars": 31095,
+        "stars": 31099,
         "followers": 105
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 9965,
+        "reach": 8989,
         "unit": "stars",
-        "stars": 9965,
+        "stars": 8989,
         "followers": 10
       },
       {
@@ -552,7 +552,7 @@
         "reach": 95962,
         "unit": "stars",
         "stars": 95962,
-        "followers": 953
+        "followers": 954
       },
       {
         "id": "erich-garcia-cruz",
@@ -583,10 +583,10 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11482,
+        "reach": 11484,
         "unit": "stars",
-        "stars": 11482,
-        "followers": 411
+        "stars": 11484,
+        "followers": 412
       },
       {
         "id": "mohsen",
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31386,
+        "reach": 31387,
         "unit": "stars",
-        "stars": 31386,
+        "stars": 31387,
         "followers": 4153
       },
       {
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21698,
+        "reach": 21703,
         "unit": "stars",
-        "stars": 21698,
-        "followers": 71
+        "stars": 21703,
+        "followers": 72
       },
       {
         "id": "kong-inc",
-        "reach": 44484,
+        "reach": 44485,
         "unit": "stars",
-        "stars": 44484
+        "stars": 44485
       },
       {
         "id": "oxdeai-maintainers",
@@ -684,9 +684,9 @@
       },
       {
         "id": "tetsuroh-hori",
-        "reach": 2,
+        "reach": 3,
         "unit": "followers",
-        "followers": 2
+        "followers": 3
       },
       {
         "id": "igor-vii",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5338,
+        "reach": 5342,
         "unit": "stars",
-        "stars": 5338,
+        "stars": 5342,
         "followers": 29
       },
       {
@@ -766,9 +766,9 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1013,
+        "reach": 1014,
         "unit": "stars",
-        "stars": 1013,
+        "stars": 1014,
         "followers": 205
       }
     ]
