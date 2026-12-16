@@ -156,7 +156,7 @@
       "url": "https://github.com/holistis/agent-receipt-verify",
       "description": "MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors.",
       "homepage": null,
-      "updated": "2026-12-14",
+      "updated": "2026-12-16",
       "release": {
         "tag": "v0.2.1",
         "date": "2026-10-17",
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19118,
+        "reach": 19123,
         "unit": "stars",
-        "stars": 19118,
-        "followers": 516
+        "stars": 19123,
+        "followers": 515
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26120,
+        "reach": 26127,
         "unit": "stars",
-        "stars": 26120,
+        "stars": 26127,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112353,
+        "reach": 112384,
         "unit": "stars",
-        "stars": 112353,
+        "stars": 112384,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102593,
+        "reach": 102611,
         "unit": "stars",
-        "stars": 102593,
+        "stars": 102611,
         "followers": 416
       },
       {
@@ -348,17 +348,17 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30208,
+        "reach": 30219,
         "unit": "stars",
-        "stars": 30208,
+        "stars": 30219,
         "followers": 601
       },
       {
         "id": "thomas-wiecki",
-        "reach": 3276,
+        "reach": 3275,
         "unit": "followers",
-        "stars": 1329,
-        "followers": 3276
+        "stars": 1330,
+        "followers": 3275
       },
       {
         "id": "cloud-foundry-terraform-provider-maintainers",
@@ -389,9 +389,9 @@
       },
       {
         "id": "sattyam-jain",
-        "reach": 60,
+        "reach": 61,
         "unit": "followers",
-        "followers": 60
+        "followers": 61
       },
       {
         "id": "nutstrut",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57723,
+        "reach": 57731,
         "unit": "stars",
-        "stars": 57723,
+        "stars": 57731,
         "followers": 144
       },
       {
@@ -443,16 +443,16 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11969,
+        "reach": 11970,
         "unit": "stars",
-        "stars": 11969,
+        "stars": 11970,
         "followers": 289
       },
       {
         "id": "x402-maintainers",
-        "reach": 6872,
+        "reach": 6873,
         "unit": "stars",
-        "stars": 6872,
+        "stars": 6873,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31108,
+        "reach": 31109,
         "unit": "stars",
-        "stars": 31108,
+        "stars": 31109,
         "followers": 105
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8794,
+        "reach": 8792,
         "unit": "stars",
-        "stars": 8794,
+        "stars": 8792,
         "followers": 10
       },
       {
@@ -529,9 +529,9 @@
       },
       {
         "id": "epistemedeus",
-        "reach": 2,
+        "reach": 3,
         "unit": "followers",
-        "followers": 2
+        "followers": 3
       },
       {
         "id": "richard-churchman",
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95960,
+        "reach": 95958,
         "unit": "stars",
-        "stars": 95960,
+        "stars": 95958,
         "followers": 953
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11491,
+        "reach": 11493,
         "unit": "stars",
-        "stars": 11491,
+        "stars": 11493,
         "followers": 411
       },
       {
@@ -597,10 +597,10 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31398,
+        "reach": 31404,
         "unit": "stars",
-        "stars": 31398,
-        "followers": 4152
+        "stars": 31404,
+        "followers": 4153
       },
       {
         "id": "zambodotdev",
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21717,
+        "reach": 21724,
         "unit": "stars",
-        "stars": 21717,
+        "stars": 21724,
         "followers": 72
       },
       {
         "id": "kong-inc",
-        "reach": 44491,
+        "reach": 44494,
         "unit": "stars",
-        "stars": 44491
+        "stars": 44494
       },
       {
         "id": "oxdeai-maintainers",
@@ -677,10 +677,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1935,
+        "reach": 1936,
         "unit": "followers",
         "stars": 0,
-        "followers": 1935
+        "followers": 1936
       },
       {
         "id": "tetsuroh-hori",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5350,
+        "reach": 5353,
         "unit": "stars",
-        "stars": 5350,
+        "stars": 5353,
         "followers": 29
       },
       {
@@ -769,7 +769,7 @@
         "reach": 1011,
         "unit": "stars",
         "stars": 1011,
-        "followers": 205
+        "followers": 206
       }
     ]
   }
