@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26131,
+        "reach": 26139,
         "unit": "stars",
-        "stars": 26131,
+        "stars": 26139,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112413,
+        "reach": 112461,
         "unit": "stars",
-        "stars": 112413,
+        "stars": 112461,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102636,
+        "reach": 102668,
         "unit": "stars",
-        "stars": 102636,
+        "stars": 102668,
         "followers": 416
       },
       {
@@ -348,17 +348,17 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30224,
+        "reach": 30230,
         "unit": "stars",
-        "stars": 30224,
+        "stars": 30230,
         "followers": 601
       },
       {
         "id": "thomas-wiecki",
-        "reach": 3275,
+        "reach": 3276,
         "unit": "followers",
         "stars": 1330,
-        "followers": 3275
+        "followers": 3276
       },
       {
         "id": "cloud-foundry-terraform-provider-maintainers",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57740,
+        "reach": 57756,
         "unit": "stars",
-        "stars": 57740,
+        "stars": 57756,
         "followers": 144
       },
       {
@@ -443,9 +443,9 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11969,
+        "reach": 11970,
         "unit": "stars",
-        "stars": 11969,
+        "stars": 11970,
         "followers": 289
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31116,
+        "reach": 31120,
         "unit": "stars",
-        "stars": 31116,
+        "stars": 31120,
         "followers": 105
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8792,
+        "reach": 8793,
         "unit": "stars",
-        "stars": 8792,
+        "stars": 8793,
         "followers": 10
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11501,
+        "reach": 11503,
         "unit": "stars",
-        "stars": 11501,
+        "stars": 11503,
         "followers": 411
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31409,
+        "reach": 31411,
         "unit": "stars",
-        "stars": 31409,
+        "stars": 31411,
         "followers": 4153
       },
       {
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21730,
+        "reach": 21731,
         "unit": "stars",
-        "stars": 21730,
+        "stars": 21731,
         "followers": 72
       },
       {
         "id": "kong-inc",
-        "reach": 44495,
+        "reach": 44496,
         "unit": "stars",
-        "stars": 44495
+        "stars": 44496
       },
       {
         "id": "oxdeai-maintainers",
@@ -697,9 +697,9 @@
       },
       {
         "id": "jay28panchal",
-        "reach": 0,
+        "reach": 1,
         "unit": "stars",
-        "stars": 0,
+        "stars": 1,
         "followers": 0
       },
       {
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5356,
+        "reach": 5367,
         "unit": "stars",
-        "stars": 5356,
+        "stars": 5367,
         "followers": 29
       },
       {
