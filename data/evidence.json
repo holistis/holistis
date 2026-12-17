@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 741
+    "mergedPrs": 742
   },
   "upstream": {
     "mergedPrs": 37,
@@ -148,7 +148,7 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 704
+    "mergedPrs": 705
   },
   "projects": [
     {
@@ -261,14 +261,14 @@
     }
   ],
   "checkedBy": {
-    "count": 74,
+    "count": 75,
     "byKind": {
       "recomputed": 13,
       "found-bug": 12,
       "reproduced": 9,
       "confirmed": 24,
       "merged": 10,
-      "uses": 6
+      "uses": 7
     },
     "measured": [
       {
@@ -287,9 +287,9 @@
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112557,
+        "reach": 112567,
         "unit": "stars",
-        "stars": 112557,
+        "stars": 112567,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102735,
+        "reach": 102741,
         "unit": "stars",
-        "stars": 102735,
+        "stars": 102741,
         "followers": 416
       },
       {
@@ -389,9 +389,9 @@
       },
       {
         "id": "sattyam-jain",
-        "reach": 62,
+        "reach": 63,
         "unit": "followers",
-        "followers": 62
+        "followers": 63
       },
       {
         "id": "nutstrut",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57798,
+        "reach": 57802,
         "unit": "stars",
-        "stars": 57798,
+        "stars": 57802,
         "followers": 144
       },
       {
@@ -443,17 +443,17 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11971,
+        "reach": 11972,
         "unit": "stars",
-        "stars": 11971,
+        "stars": 11972,
         "followers": 290
       },
       {
         "id": "x402-maintainers",
-        "reach": 6874,
+        "reach": 6873,
         "unit": "stars",
-        "stars": 6874,
-        "followers": 144
+        "stars": 6873,
+        "followers": 143
       },
       {
         "id": "magentix-ai",
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8798,
+        "reach": 8800,
         "unit": "stars",
-        "stars": 8798,
+        "stars": 8800,
         "followers": 10
       },
       {
@@ -597,10 +597,10 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31434,
+        "reach": 31437,
         "unit": "stars",
-        "stars": 31434,
-        "followers": 4153
+        "stars": 31437,
+        "followers": 4154
       },
       {
         "id": "zambodotdev",
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21749,
+        "reach": 21750,
         "unit": "stars",
-        "stars": 21749,
+        "stars": 21750,
         "followers": 72
       },
       {
         "id": "kong-inc",
-        "reach": 44501,
+        "reach": 44502,
         "unit": "stars",
-        "stars": 44501
+        "stars": 44502
       },
       {
         "id": "oxdeai-maintainers",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5398,
+        "reach": 5402,
         "unit": "stars",
-        "stars": 5398,
+        "stars": 5402,
         "followers": 29
       },
       {
@@ -770,6 +770,13 @@
         "unit": "stars",
         "stars": 1012,
         "followers": 206
+      },
+      {
+        "id": "kaneo-tinsever",
+        "reach": 10095,
+        "unit": "stars",
+        "stars": 10095,
+        "followers": 46
       }
     ]
   }
