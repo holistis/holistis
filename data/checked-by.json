@@ -1195,9 +1195,9 @@
       ],
       "project": "",
       "kind": "recomputed",
-      "short": "Recomputed 22 known-answer vectors from scratch, then reproduced 2 bugs I had found",
-      "long": "zambodotdev independently recomputed all 22 known-answer vectors for x402 section 5.5 from scratch, Python standard library only, none of my code: 22 of 22 matched. Building parse-boundary vectors afterward, they reproduced, with their own naive serializer, the same two crashes I had found in a shared Python reference checker, and confirmed in Node the large-integer divergence RFC 8785 itself names. Earlier, recomputed a joint AER-1 receipt I co-signed with INAM; both signatures and my hashes matched.",
-      "date": "2026-12-10",
+      "short": "Recomputed 22 vectors from scratch, reproduced 2 bugs, then independently endorsed a later fix as sound",
+      "long": "zambodotdev independently recomputed all 22 known-answer vectors for x402 section 5.5 from scratch, Python only, none of my code: 22 of 22 matched, then reproduced with their own serializer the same two crashes I had found in a shared reference checker. A second round, on a different module (decision-execution-binding.mjs in agent-receipt-verify), independently constructed the same 5 test cases and reached the same verdict on each, then reviewed and endorsed a TOCTOU fix and an unsound anti-laundering heuristic retraction that I had already made through my own continued attack-testing, not theirs.",
+      "date": "2026-12-13",
       "links": [
         {
           "text": "22 of 22 reproduced",
@@ -1208,8 +1208,8 @@
           "url": "https://github.com/x402-foundation/wg-identity/issues/61#issuecomment-7591669433"
         },
         {
-          "text": "AER-1 receipt check",
-          "url": "https://github.com/x402-foundation/x402/issues/2887#issuecomment-6987289352"
+          "text": "second round, 2 bugs found",
+          "url": "https://github.com/x402-foundation/wg-identity/issues/60#issuecomment-7663506565"
         }
       ]
     },
@@ -1770,6 +1770,32 @@
         {
           "text": "roadmap",
           "url": "https://github.com/Cygnux-Labs/Tracekit/issues/1397"
+        }
+      ]
+    },
+    {
+      "id": "kaneo-tinsever",
+      "who": "Tin Sever",
+      "handles": [
+        "tinsever"
+      ],
+      "project": "usekaneo/kaneo",
+      "kind": "uses",
+      "short": "Diagnosed and fixed a Gitea race condition; maintainer built a broader 3-provider fix and credited me",
+      "long": "Issue 2168 reported Kaneo creating a duplicate task when a Gitea webhook arrived before the new issue link was saved. I traced the race and opened pull request 2277, scoped to Gitea as the issue asked, noting GitHub and GitLab might share the same gap. Maintainer Tin Sever built a broader fix instead: webhook handlers now wait for the in-flight creation rather than reading text after the fact, covering Gitea, GitHub and GitLab together with recovery logic, merged as pull request 2394, crediting pull request 2277 by name. My own pull request was not merged; the credited insight was.",
+      "date": "2026-12-13",
+      "links": [
+        {
+          "text": "the reported bug",
+          "url": "https://github.com/usekaneo/kaneo/issues/2168"
+        },
+        {
+          "text": "my fix, pull request 2277",
+          "url": "https://github.com/usekaneo/kaneo/pull/2277"
+        },
+        {
+          "text": "merged, credited in pull request 2394",
+          "url": "https://github.com/usekaneo/kaneo/pull/2394"
         }
       ]
     }
