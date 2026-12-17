@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19124,
+        "reach": 19129,
         "unit": "stars",
-        "stars": 19124,
+        "stars": 19129,
         "followers": 515
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26145,
+        "reach": 26151,
         "unit": "stars",
-        "stars": 26145,
+        "stars": 26151,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112489,
+        "reach": 112526,
         "unit": "stars",
-        "stars": 112489,
+        "stars": 112526,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102684,
+        "reach": 102705,
         "unit": "stars",
-        "stars": 102684,
+        "stars": 102705,
         "followers": 416
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30234,
+        "reach": 30240,
         "unit": "stars",
-        "stars": 30234,
+        "stars": 30240,
         "followers": 602
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57766,
+        "reach": 57778,
         "unit": "stars",
-        "stars": 57766,
+        "stars": 57778,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31121,
+        "reach": 31126,
         "unit": "stars",
-        "stars": 31121,
+        "stars": 31126,
         "followers": 105
       },
       {
@@ -583,10 +583,10 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11507,
+        "reach": 11513,
         "unit": "stars",
-        "stars": 11507,
-        "followers": 412
+        "stars": 11513,
+        "followers": 413
       },
       {
         "id": "mohsen",
@@ -597,16 +597,16 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31419,
+        "reach": 31430,
         "unit": "stars",
-        "stars": 31419,
-        "followers": 4152
+        "stars": 31430,
+        "followers": 4153
       },
       {
         "id": "zambodotdev",
-        "reach": 16,
+        "reach": 17,
         "unit": "followers",
-        "followers": 16
+        "followers": 17
       },
       {
         "id": "nirium-maintainers",
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21732,
+        "reach": 21738,
         "unit": "stars",
-        "stars": 21732,
+        "stars": 21738,
         "followers": 72
       },
       {
         "id": "kong-inc",
-        "reach": 44496,
+        "reach": 44501,
         "unit": "stars",
-        "stars": 44496
+        "stars": 44501
       },
       {
         "id": "oxdeai-maintainers",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5379,
+        "reach": 5387,
         "unit": "stars",
-        "stars": 5379,
+        "stars": 5387,
         "followers": 29
       },
       {
