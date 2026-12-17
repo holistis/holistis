@@ -112,6 +112,8 @@ State on 4 December 2026: all 9 pull requests were closed without being merged. 
 
 Pull requests: [autogen](https://github.com/microsoft/autogen/pull/8205), [semantic-kernel](https://github.com/microsoft/semantic-kernel/pull/14397), [letta-code](https://github.com/letta-ai/letta-code/pull/4279), [adk-python](https://github.com/google/adk-python/pull/7052), [smolagents](https://github.com/huggingface/smolagents/pull/2770), [promptflow](https://github.com/microsoft/promptflow/pull/4221), [langflow](https://github.com/langflow-ai/langflow/pull/14982), [E2B](https://github.com/e2b-dev/E2B/pull/1846), [griptape](https://github.com/griptape-ai/griptape/pull/2307).
 
+Update on adk-python: the gap is gone as of 2026-11-23, but not because this PR got merged. GitHub changed a platform default that made the whole workflow unnecessary, and Google removed it. [Full write-up](https://dev.to/holistis/i-reported-a-secrets-leak-in-googles-adk-python-in-september-it-got-fixed-in-november-but-not-4kk6).
+
 Issues: [mem0](https://github.com/mem0ai/mem0/issues/7260), [camel](https://github.com/camel-ai/camel/issues/4322), [goose](https://github.com/aaif-goose/goose/issues/11914), [mastra](https://github.com/mastra-ai/mastra/issues/23298), [n8n](https://github.com/n8n-io/n8n/issues/38018).
 
 </details>
