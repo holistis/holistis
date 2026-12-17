@@ -1,6 +1,6 @@
 <!-- profile:hero:start -->
 <div align="center">
-<img src="./assets/hero.svg?v=6d91d9cf" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The numbers in the picture, merged pull requests and the engineers who checked the work, are written out below." />
+<img src="./assets/hero.svg?v=de3b36fb" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The numbers in the picture, merged pull requests and the engineers who checked the work, are written out below." />
 </div>
 <!-- profile:hero:end -->
 
@@ -15,7 +15,7 @@ I direct AI agents to do real engineering work: research a problem, build the fi
 
 [741 pull requests merged](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests): 704 in my own repositories, where the tools below live, and [37 in other people's projects](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+is%3Apublic&type=pullrequests) across 24 projects, [11 of them bug fixes](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+fix+in%3Atitle+NOT+editorial+NOT+typo+is%3Apublic&type=pullrequests).
 
-<sub>Counted from public GitHub data on 2026-12-13.</sub>
+<sub>Counted from public GitHub data on 2026-12-17.</sub>
 <!-- profile:summary:end -->
 
 Where to look first:
@@ -23,28 +23,29 @@ Where to look first:
 - [Building in public](https://github.com/users/holistis/projects/1) is a live board across my repositories. Every card is a real issue or pull request, and the status is the one GitHub reports.
 - [Other engineers checked my work](#other-engineers-checked-my-work) lists who recomputed it, found bugs in it, ran it, confirmed my reports, merged my pull requests or use it, the biggest projects first.
 - [Fixes merged in other people's projects](#fixes-merged-in-other-peoples-projects) and [security advisories with credit](#security-advisories-with-credit) are the work that maintainers accepted.
+- [A second implementation of AWS Marketplace Agentic Commerce's x402 rules](https://github.com/holistis/agentic-commerce-check), run against AWS's shared fixtures (55 of 55 cases agree), with 27 extra negative test vectors and a mutation matrix that shows which rules the shared fixtures do not test. The published AWS SDKs for TypeScript and Python agree with 26 of the 27 vectors.
 
 <a name="other-engineers-checked-my-work"></a>
 
 <!-- profile:checked:start -->
-## 75 other engineers have checked my work so far
+## 74 other engineers have checked my work so far
 
-34 recomputed, ran or checked my work, or found a bug in it. 41 confirmed a problem I reported, merged a pull request of mine, or use my work in their own. Some did something small, and the full list says exactly what each one did.
+34 recomputed, ran or checked my work, or found a bug in it. 40 confirmed a problem I reported, merged a pull request of mine, or use my work in their own. Some did something small, and the full list says exactly what each one did.
 
 | Who | What they did | Where |
 |---|---|---|
-| <img src="https://github.com/nexu-io.png?size=40" width="20" height="20" alt="" /> Open Design maintainers<br><sub>nexu-io/open-design · 112k stars</sub> | Reviewed, QA-tested with 27 tests and a real Vela run, and merged my bug fix for Vela model ids | [QA approval](https://github.com/nexu-io/open-design/pull/5078#pullrequestreview-4622339607), [review](https://github.com/nexu-io/open-design/pull/5078#pullrequestreview-4619171743) |
-| <img src="https://github.com/microsoft.png?size=40" width="20" height="20" alt="" /> Playwright maintainers<br><sub>microsoft/playwright · 102k stars</sub> | Changed Playwright's CI timeout advice after my issue 42533, in the docs and the generated config | [my issue 42533](https://github.com/microsoft/playwright/issues/42533), [pull request 42563](https://github.com/microsoft/playwright/pull/42563) |
+| <img src="https://github.com/nexu-io.png?size=40" width="20" height="20" alt="" /> Open Design maintainers<br><sub>nexu-io/open-design · 113k stars</sub> | Reviewed, QA-tested with 27 tests and a real Vela run, and merged my bug fix for Vela model ids | [QA approval](https://github.com/nexu-io/open-design/pull/5078#pullrequestreview-4622339607), [review](https://github.com/nexu-io/open-design/pull/5078#pullrequestreview-4619171743) |
+| <img src="https://github.com/microsoft.png?size=40" width="20" height="20" alt="" /> Playwright maintainers<br><sub>microsoft/playwright · 103k stars</sub> | Changed Playwright's CI timeout advice after my issue 42533, in the docs and the generated config | [my issue 42533](https://github.com/microsoft/playwright/issues/42533), [pull request 42563](https://github.com/microsoft/playwright/pull/42563) |
 | <img src="https://github.com/puppeteer.png?size=40" width="20" height="20" alt="" /> Puppeteer maintainers<br><sub>puppeteer/puppeteer · 96k stars</sub> | Reviewed and merged 5 of my bug-fix pull requests, each with a test | [pull request 15790](https://github.com/puppeteer/puppeteer/pull/15790), [pull request 15792](https://github.com/puppeteer/puppeteer/pull/15792) |
-| <img src="https://github.com/aaif-goose.png?size=40" width="20" height="20" alt="" /> goose maintainers<br><sub>aaif-goose/goose · 57.6k stars</sub> | Approved and merged the fix for my issue on 4 unpinned GitHub Actions tags in goose CI | [issue 11914](https://github.com/aaif-goose/goose/issues/11914), [pull request 11989](https://github.com/aaif-goose/goose/pull/11989) |
+| <img src="https://github.com/aaif-goose.png?size=40" width="20" height="20" alt="" /> goose maintainers<br><sub>aaif-goose/goose · 57.8k stars</sub> | Approved and merged the fix for my issue on 4 unpinned GitHub Actions tags in goose CI | [issue 11914](https://github.com/aaif-goose/goose/issues/11914), [pull request 11989](https://github.com/aaif-goose/goose/pull/11989) |
 | <img src="https://github.com/Kong.png?size=40" width="20" height="20" alt="" /> Kong Inc.<br><sub>Kong/kong · 44.5k stars</sub> | Published CVE-2026-92440 (High), credited me: Kong Gateway Enterprise routing could skip auth plugins | [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-92440), [record JSON](https://cveawg.mitre.org/api/cve/CVE-2026-92440) |
 | <img src="https://github.com/QwenLM.png?size=40" width="20" height="20" alt="" /> Shaojin Wen (Qwen Code)<br><sub>QwenLM/qwen-code · 31.4k stars</sub> | Tested my open Qwen Code pull request with his own 226-assertion probe: the fix held, 2 of my tests did not | [his probe report](https://github.com/QwenLM/qwen-code/pull/17545#issuecomment-6985387750), [his re-check](https://github.com/QwenLM/qwen-code/pull/17545#issuecomment-6992485215) |
 | <img src="https://github.com/better-auth.png?size=40" width="20" height="20" alt="" /> Better Auth maintainers<br><sub>better-auth/better-auth · 31.1k stars</sub> | Shipped the raw-byte TOTP secret fix my two closed pull requests proposed, and credited me as co-author | [co-author note](https://github.com/better-auth/utils/pull/39#issuecomment-6386081939), [commit 8a35595](https://github.com/better-auth/utils/commit/8a3559559edcacbb3ee5d15687a012a51bec962e) |
 | <img src="https://github.com/mastra-ai.png?size=40" width="20" height="20" alt="" /> Mastra maintainers<br><sub>mastra-ai/mastra · 30.2k stars</sub> | Deleted the CI workflow I flagged for a script-injection pattern, in pull request 23366 | [my issue 23298](https://github.com/mastra-ai/mastra/issues/23298), [pull request 23366](https://github.com/mastra-ai/mastra/pull/23366) |
-| <img src="https://github.com/activepieces.png?size=40" width="20" height="20" alt="" /> Activepieces maintainers<br><sub>activepieces/activepieces · 26.1k stars</sub> | Approved and merged my move of Cal.com triggers off the retired API v1, which failed with HTTP 410 | [approval](https://github.com/activepieces/activepieces/pull/13806#pullrequestreview-4561312678), [pull request 13806](https://github.com/activepieces/activepieces/pull/13806) |
+| <img src="https://github.com/activepieces.png?size=40" width="20" height="20" alt="" /> Activepieces maintainers<br><sub>activepieces/activepieces · 26.2k stars</sub> | Approved and merged my move of Cal.com triggers off the retired API v1, which failed with HTTP 410 | [approval](https://github.com/activepieces/activepieces/pull/13806#pullrequestreview-4561312678), [pull request 13806](https://github.com/activepieces/activepieces/pull/13806) |
 | <img src="https://github.com/pydantic.png?size=40" width="20" height="20" alt="" /> Pydantic AI maintainers<br><sub>pydantic/pydantic-ai · 21.7k stars</sub> | Published a Low-severity security advisory crediting me as reporter, fixed in pydantic-ai 2.74.0 | [advisory](https://github.com/pydantic/pydantic-ai/security/advisories/GHSA-gm2p-369w-rcgv) |
 
-<b>[See all 75, with what each one did, when, and every link](checked-by-others.md)</b>
+<b>[See all 74, with what each one did, when, and every link](checked-by-others.md)</b>
 <!-- profile:checked:end -->
 
 I also compare formats in public: my crosswalk of x402 receipt terms against the trust levels and claim statuses of OWASP Agentic-Evidence, posted with a disclosure that I maintain one of the tools in this area ([first comment](https://github.com/OWASP/Agentic-Evidence/issues/34#issuecomment-7390753531), [follow-up](https://github.com/OWASP/Agentic-Evidence/issues/34#issuecomment-7411288213)), and a table of which x402 receipt proposals a stranger can check ([x402-receipt-matrix](https://github.com/holistis/x402-receipt-matrix)).
@@ -112,8 +113,6 @@ State on 4 December 2026: all 9 pull requests were closed without being merged. 
 
 Pull requests: [autogen](https://github.com/microsoft/autogen/pull/8205), [semantic-kernel](https://github.com/microsoft/semantic-kernel/pull/14397), [letta-code](https://github.com/letta-ai/letta-code/pull/4279), [adk-python](https://github.com/google/adk-python/pull/7052), [smolagents](https://github.com/huggingface/smolagents/pull/2770), [promptflow](https://github.com/microsoft/promptflow/pull/4221), [langflow](https://github.com/langflow-ai/langflow/pull/14982), [E2B](https://github.com/e2b-dev/E2B/pull/1846), [griptape](https://github.com/griptape-ai/griptape/pull/2307).
 
-Update on adk-python: the gap is gone as of 2026-11-23, but not because this PR got merged. GitHub changed a platform default that made the whole workflow unnecessary, and Google removed it. [Full write-up](https://dev.to/holistis/i-reported-a-secrets-leak-in-googles-adk-python-in-september-it-got-fixed-in-november-but-not-4kk6).
-
 Issues: [mem0](https://github.com/mem0ai/mem0/issues/7260), [camel](https://github.com/camel-ai/camel/issues/4322), [goose](https://github.com/aaif-goose/goose/issues/11914), [mastra](https://github.com/mastra-ai/mastra/issues/23298), [n8n](https://github.com/n8n-io/n8n/issues/38018).
 
 </details>
@@ -141,14 +140,14 @@ The security findings above were found on my own initiative, in passing. Email i
 ## All projects
 
 <!-- profile:projects:start -->
+- [agent-receipt-verify](https://github.com/holistis/agent-receipt-verify): MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors. Latest release [v0.2.1](https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1), 2026-10-17. Updated 2026-12-16.
+- [tokenizen](https://github.com/holistis/tokenizen): Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it... Latest release [v0.5.0](https://github.com/holistis/tokenizen/releases/tag/v0.5.0), 2026-09-06. [Website](https://tokenizen.nl). Updated 2026-12-14.
 - [al-mizaan-judge](https://github.com/holistis/al-mizaan-judge): Strict 7-gate validity judge for a smart-contract bug bounty finding, a second opinion before you spend a Sherlock/Immunefi/Cantina submission. Updated 2026-12-12.
 - [muraqib](https://github.com/holistis/muraqib): Nightly Playwright QA that tells you when it stops watching. npx muraqib doctor finds the silent-cancel bug in any existing setup. Claude opens the fix PR. MIT, no... Latest release [v0.3.4](https://github.com/holistis/muraqib/releases/tag/v0.3.4), 2026-09-29. [Website](https://www.npmjs.com/package/muraqib). Updated 2026-12-12.
 - [3ilm-mcp](https://github.com/holistis/3ilm-mcp): MCP server: 1,032 verified smart contract vulnerability findings from 10 Sherlock audit contests Updated 2026-12-12.
-- [tokenizen](https://github.com/holistis/tokenizen): Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it... Latest release [v0.5.0](https://github.com/holistis/tokenizen/releases/tag/v0.5.0), 2026-09-06. [Website](https://tokenizen.nl). Updated 2026-12-12.
 - [muraqib-agent-watch](https://github.com/holistis/muraqib-agent-watch): Free, instant capability check for any MCP server: what can it actually do, and does it say so Updated 2026-12-12.
 - [automation-guardrails](https://github.com/holistis/automation-guardrails): Two small guardrails for Playwright/Puppeteer: verify you're on the right page, and fill contenteditable/rich-text editors without the silent double-write bug Updated 2026-12-12.
 - [al-yad](https://github.com/holistis/al-yad): Yad: a free, open-source, local-first browser agent. Chrome extension (Part A, the hand) + local Companion (Part B, the brain). Your API key is encrypted on your... Latest release [v0.1.2-companion-npm-standin](https://github.com/holistis/al-yad/releases/tag/v0.1.2-companion-npm-standin), 2026-09-11. [Website](https://yadagent.com). Updated 2026-12-12.
-- [agent-receipt-verify](https://github.com/holistis/agent-receipt-verify): MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors. Latest release [v0.2.1](https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1), 2026-10-17. Updated 2026-12-11.
 - [bug-bounty-intelligence-mcp](https://github.com/holistis/bug-bounty-intelligence-mcp): MCP server that scans Solidity repos through a 7-gate verification framework (Al-Mizaan) to cut LLM false positives, benchmarked against Slither; free pattern-search... Latest release [v1.0.3](https://github.com/holistis/bug-bounty-intelligence-mcp/releases/tag/v1.0.3), 2026-07-29. Updated 2026-12-10.
 - [claude-memory-trim](https://github.com/holistis/claude-memory-trim): Keeps Claude Code session memory lean by rotating session logs between hot and cold storage. Cuts token cost at session start by 60-80%. Updated 2026-12-05.
 - [postmortems](https://github.com/holistis/postmortems): Short technical postmortems: what looked right, what turned out wrong Updated 2026-12-01.
