@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "account": "holistis",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "queries": {
     "total": "author:holistis is:pr is:merged is:public",
     "upstream": "author:holistis is:pr is:merged -user:holistis is:public",
@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26139,
+        "reach": 26145,
         "unit": "stars",
-        "stars": 26139,
+        "stars": 26145,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112461,
+        "reach": 112489,
         "unit": "stars",
-        "stars": 112461,
+        "stars": 112489,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102668,
+        "reach": 102684,
         "unit": "stars",
-        "stars": 102668,
+        "stars": 102684,
         "followers": 416
       },
       {
@@ -348,10 +348,10 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30230,
+        "reach": 30234,
         "unit": "stars",
-        "stars": 30230,
-        "followers": 601
+        "stars": 30234,
+        "followers": 602
       },
       {
         "id": "thomas-wiecki",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57756,
+        "reach": 57766,
         "unit": "stars",
-        "stars": 57756,
+        "stars": 57766,
         "followers": 144
       },
       {
@@ -450,9 +450,9 @@
       },
       {
         "id": "x402-maintainers",
-        "reach": 6873,
+        "reach": 6874,
         "unit": "stars",
-        "stars": 6873,
+        "stars": 6874,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31120,
+        "reach": 31121,
         "unit": "stars",
-        "stars": 31120,
+        "stars": 31121,
         "followers": 105
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8793,
+        "reach": 8794,
         "unit": "stars",
-        "stars": 8793,
+        "stars": 8794,
         "followers": 10
       },
       {
@@ -549,10 +549,10 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95960,
+        "reach": 95959,
         "unit": "stars",
-        "stars": 95960,
-        "followers": 953
+        "stars": 95959,
+        "followers": 954
       },
       {
         "id": "erich-garcia-cruz",
@@ -576,17 +576,17 @@
       },
       {
         "id": "clawrouter-maintainers",
-        "reach": 6674,
+        "reach": 6675,
         "unit": "stars",
-        "stars": 6674,
+        "stars": 6675,
         "followers": 18
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11503,
+        "reach": 11507,
         "unit": "stars",
-        "stars": 11503,
-        "followers": 411
+        "stars": 11507,
+        "followers": 412
       },
       {
         "id": "mohsen",
@@ -597,10 +597,10 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31411,
+        "reach": 31419,
         "unit": "stars",
-        "stars": 31411,
-        "followers": 4153
+        "stars": 31419,
+        "followers": 4152
       },
       {
         "id": "zambodotdev",
@@ -610,10 +610,10 @@
       },
       {
         "id": "nirium-maintainers",
-        "reach": 8,
+        "reach": 9,
         "unit": "followers",
         "stars": 6,
-        "followers": 8
+        "followers": 9
       },
       {
         "id": "aron",
@@ -657,9 +657,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21731,
+        "reach": 21732,
         "unit": "stars",
-        "stars": 21731,
+        "stars": 21732,
         "followers": 72
       },
       {
@@ -677,10 +677,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1937,
+        "reach": 1938,
         "unit": "followers",
         "stars": 0,
-        "followers": 1937
+        "followers": 1938
       },
       {
         "id": "tetsuroh-hori",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5367,
+        "reach": 5379,
         "unit": "stars",
-        "stars": 5367,
+        "stars": 5379,
         "followers": 29
       },
       {
@@ -766,9 +766,9 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1011,
+        "reach": 1012,
         "unit": "stars",
-        "stars": 1011,
+        "stars": 1012,
         "followers": 206
       }
     ]
