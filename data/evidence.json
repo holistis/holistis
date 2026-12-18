@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "account": "holistis",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "queries": {
     "total": "author:holistis is:pr is:merged is:public",
     "upstream": "author:holistis is:pr is:merged -user:holistis is:public",
@@ -152,6 +152,18 @@
   },
   "projects": [
     {
+      "name": "al-yad",
+      "url": "https://github.com/holistis/al-yad",
+      "description": "Yad: a free, open-source, local-first browser agent. Chrome extension (Part A, the hand) + local Companion (Part B, the brain). Your API key is encrypted on your...",
+      "homepage": "https://yadagent.com",
+      "updated": "2026-12-17",
+      "release": {
+        "tag": "v0.1.2-companion-npm-standin",
+        "date": "2026-09-11",
+        "url": "https://github.com/holistis/al-yad/releases/tag/v0.1.2-companion-npm-standin"
+      }
+    },
+    {
       "name": "bug-bounty-intelligence-mcp",
       "url": "https://github.com/holistis/bug-bounty-intelligence-mcp",
       "description": "MCP server that scans Solidity repos through a 7-gate verification framework (Al-Mizaan) to cut LLM false positives, benchmarked against Slither; free pattern-search...",
@@ -232,18 +244,6 @@
       "release": null
     },
     {
-      "name": "al-yad",
-      "url": "https://github.com/holistis/al-yad",
-      "description": "Yad: a free, open-source, local-first browser agent. Chrome extension (Part A, the hand) + local Companion (Part B, the brain). Your API key is encrypted on your...",
-      "homepage": "https://yadagent.com",
-      "updated": "2026-12-12",
-      "release": {
-        "tag": "v0.1.2-companion-npm-standin",
-        "date": "2026-09-11",
-        "url": "https://github.com/holistis/al-yad/releases/tag/v0.1.2-companion-npm-standin"
-      }
-    },
-    {
       "name": "claude-memory-trim",
       "url": "https://github.com/holistis/claude-memory-trim",
       "description": "Keeps Claude Code session memory lean by rotating session logs between hot and cold storage. Cuts token cost at session start by 60-80%.",
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19135,
+        "reach": 19140,
         "unit": "stars",
-        "stars": 19135,
+        "stars": 19140,
         "followers": 515
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26157,
+        "reach": 26161,
         "unit": "stars",
-        "stars": 26157,
+        "stars": 26161,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112590,
+        "reach": 112616,
         "unit": "stars",
-        "stars": 112590,
+        "stars": 112616,
         "followers": 128
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102758,
+        "reach": 102769,
         "unit": "stars",
-        "stars": 102758,
+        "stars": 102769,
         "followers": 416
       },
       {
@@ -348,16 +348,16 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30251,
+        "reach": 30255,
         "unit": "stars",
-        "stars": 30251,
+        "stars": 30255,
         "followers": 602
       },
       {
         "id": "thomas-wiecki",
         "reach": 3276,
         "unit": "followers",
-        "stars": 1330,
+        "stars": 1331,
         "followers": 3276
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57811,
+        "reach": 57824,
         "unit": "stars",
-        "stars": 57811,
+        "stars": 57824,
         "followers": 144
       },
       {
@@ -453,7 +453,7 @@
         "reach": 6873,
         "unit": "stars",
         "stars": 6873,
-        "followers": 143
+        "followers": 144
       },
       {
         "id": "magentix-ai",
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31130,
+        "reach": 31131,
         "unit": "stars",
-        "stars": 31130,
+        "stars": 31131,
         "followers": 105
       },
       {
@@ -503,17 +503,17 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8808,
+        "reach": 8823,
         "unit": "stars",
-        "stars": 8808,
+        "stars": 8823,
         "followers": 10
       },
       {
         "id": "sean-goodwin",
-        "reach": 28,
+        "reach": 26,
         "unit": "followers",
         "stars": 0,
-        "followers": 28
+        "followers": 26
       },
       {
         "id": "9xj89gzrtw-hue",
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95961,
+        "reach": 95963,
         "unit": "stars",
-        "stars": 95961,
+        "stars": 95963,
         "followers": 954
       },
       {
@@ -586,7 +586,7 @@
         "reach": 11518,
         "unit": "stars",
         "stars": 11518,
-        "followers": 413
+        "followers": 411
       },
       {
         "id": "mohsen",
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31438,
+        "reach": 31445,
         "unit": "stars",
-        "stars": 31438,
+        "stars": 31445,
         "followers": 4154
       },
       {
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21754,
+        "reach": 21756,
         "unit": "stars",
-        "stars": 21754,
+        "stars": 21756,
         "followers": 72
       },
       {
         "id": "kong-inc",
-        "reach": 44502,
+        "reach": 44503,
         "unit": "stars",
-        "stars": 44502
+        "stars": 44503
       },
       {
         "id": "oxdeai-maintainers",
@@ -677,10 +677,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1938,
+        "reach": 1939,
         "unit": "followers",
         "stars": 0,
-        "followers": 1938
+        "followers": 1939
       },
       {
         "id": "tetsuroh-hori",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5413,
+        "reach": 5423,
         "unit": "stars",
-        "stars": 5413,
+        "stars": 5423,
         "followers": 29
       },
       {
@@ -773,9 +773,9 @@
       },
       {
         "id": "kaneo-tinsever",
-        "reach": 10096,
+        "reach": 10097,
         "unit": "stars",
-        "stars": 10096,
+        "stars": 10097,
         "followers": 46
       }
     ]
