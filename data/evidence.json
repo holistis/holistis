@@ -101,7 +101,7 @@
       }
     ],
     "sent": 152,
-    "open": 53,
+    "open": 52,
     "openLatest": [
       {
         "repo": "nolabs-ai/nono",
@@ -132,17 +132,17 @@
         "openedAt": "2026-11-17"
       },
       {
-        "repo": "QwenLM/qwen-code",
-        "number": 17346,
-        "title": "fix(cli): sanitize terminal control sequences in the shell command confirmation",
-        "url": "https://github.com/QwenLM/qwen-code/pull/17346",
-        "openedAt": "2026-11-15"
-      },
-      {
         "repo": "Aider-AI/aider",
         "number": 5981,
         "title": "io: strip ANSI/control characters from confirm_ask subject before display",
         "url": "https://github.com/Aider-AI/aider/pull/5981",
+        "openedAt": "2026-11-14"
+      },
+      {
+        "repo": "kspark-prj/spring-mcp-gateway",
+        "number": 5,
+        "title": "fix: enforce per-key tool and server permissions in tools/call, resources, and prompts",
+        "url": "https://github.com/kspark-prj/spring-mcp-gateway/pull/5",
         "openedAt": "2026-11-14"
       }
     ]
@@ -273,24 +273,24 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19146,
+        "reach": 19147,
         "unit": "stars",
-        "stars": 19146,
+        "stars": 19147,
         "followers": 515
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26166,
+        "reach": 26170,
         "unit": "stars",
-        "stars": 26166,
+        "stars": 26170,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112644,
+        "reach": 112683,
         "unit": "stars",
-        "stars": 112644,
-        "followers": 128
+        "stars": 112683,
+        "followers": 127
       },
       {
         "id": "hossein-webdev",
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102793,
+        "reach": 102817,
         "unit": "stars",
-        "stars": 102793,
+        "stars": 102817,
         "followers": 416
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30260,
+        "reach": 30268,
         "unit": "stars",
-        "stars": 30260,
+        "stars": 30268,
         "followers": 602
       },
       {
@@ -389,9 +389,9 @@
       },
       {
         "id": "sattyam-jain",
-        "reach": 63,
+        "reach": 64,
         "unit": "followers",
-        "followers": 63
+        "followers": 64
       },
       {
         "id": "nutstrut",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57832,
+        "reach": 57837,
         "unit": "stars",
-        "stars": 57832,
+        "stars": 57837,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31132,
+        "reach": 31136,
         "unit": "stars",
-        "stars": 31132,
+        "stars": 31136,
         "followers": 105
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8841,
+        "reach": 8846,
         "unit": "stars",
-        "stars": 8841,
+        "stars": 8846,
         "followers": 10
       },
       {
@@ -542,9 +542,9 @@
       },
       {
         "id": "moonlight-lupin",
-        "reach": 144,
+        "reach": 146,
         "unit": "stars",
-        "stars": 144,
+        "stars": 146,
         "followers": 9
       },
       {
@@ -583,10 +583,10 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11520,
+        "reach": 11521,
         "unit": "stars",
-        "stars": 11520,
-        "followers": 411
+        "stars": 11521,
+        "followers": 413
       },
       {
         "id": "mohsen",
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31451,
+        "reach": 31456,
         "unit": "stars",
-        "stars": 31451,
+        "stars": 31456,
         "followers": 4154
       },
       {
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21757,
+        "reach": 21766,
         "unit": "stars",
-        "stars": 21757,
+        "stars": 21766,
         "followers": 72
       },
       {
         "id": "kong-inc",
-        "reach": 44506,
+        "reach": 44505,
         "unit": "stars",
-        "stars": 44506
+        "stars": 44505
       },
       {
         "id": "oxdeai-maintainers",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5428,
+        "reach": 5434,
         "unit": "stars",
-        "stars": 5428,
+        "stars": 5434,
         "followers": 29
       },
       {
@@ -773,9 +773,9 @@
       },
       {
         "id": "kaneo-tinsever",
-        "reach": 10101,
+        "reach": 10102,
         "unit": "stars",
-        "stars": 10101,
+        "stars": 10102,
         "followers": 46
       }
     ]
