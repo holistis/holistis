@@ -128,6 +128,7 @@ Published by the maintainers and checkable on each page. I am credited as report
 - [nginx-ui](https://github.com/0xJacky/nginx-ui/security/advisories/GHSA-qpxq-mr8m-wcf2): severity High, published 22 October 2026, fixed in 2.9.0. A follow-up to an earlier advisory: the one-time-password step-up was missing on the system restart, the core-upgrade websocket and the upstream socket update.
 - [pymc-marketing](https://github.com/pymc-labs/pymc-marketing/security/advisories/GHSA-72xh-gfpr-v9hx): severity High, published 10 September 2026, described above.
 - [langroid](https://github.com/langroid/langroid/security/advisories/GHSA-599m-2rw9-c28w): severity Low, published 21 November 2026, fixed in 0.70.3. Text from retrieved documents was re-parsed as terminal markup in debug output.
+- [pipecat](https://github.com/pipecat-ai/pipecat/pull/7515): the HeyGen client logged a live LiveKit session token at INFO level. Confirmed and fixed, credited as reporter in the merged pull request's own [changelog entry](https://github.com/pipecat-ai/pipecat/blob/main/changelog/7515.security.md). The maintainers decided this did not warrant a published security advisory, so there is no advisory page to link.
 
 ## Working together
 
