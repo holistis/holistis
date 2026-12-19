@@ -1,6 +1,6 @@
 <!-- profile:hero:start -->
 <div align="center">
-<img src="./assets/hero.svg?v=1dec2288" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The numbers in the picture, merged pull requests and the engineers who checked the work, are written out below." />
+<img src="./assets/hero.svg?v=c9cd5b56" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The numbers in the picture, merged pull requests and the engineers who checked the work, are written out below." />
 </div>
 <!-- profile:hero:end -->
 
@@ -13,9 +13,9 @@ Open to roles and freelance work in AI agent infrastructure and orchestration, p
 <!-- profile:summary:start -->
 I direct AI agents to do real engineering work: research a problem, build the fix, verify it holds, and ship it.
 
-[743 pull requests merged](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests): 706 in my own repositories, where the tools below live, and [37 in other people's projects](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+is%3Apublic&type=pullrequests) across 24 projects, [11 of them bug fixes](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+fix+in%3Atitle+NOT+editorial+NOT+typo+is%3Apublic&type=pullrequests).
+[745 pull requests merged](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests): 708 in my own repositories, where the tools below live, and [37 in other people's projects](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+is%3Apublic&type=pullrequests) across 24 projects, [11 of them bug fixes](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+fix+in%3Atitle+NOT+editorial+NOT+typo+is%3Apublic&type=pullrequests).
 
-<sub>Counted from public GitHub data on 2026-12-18.</sub>
+<sub>Counted from public GitHub data on 2026-12-19.</sub>
 <!-- profile:summary:end -->
 
 Where to look first:
@@ -142,7 +142,7 @@ The security findings above were found on my own initiative, in passing. Email i
 ## All projects
 
 <!-- profile:projects:start -->
-- [al-yad](https://github.com/holistis/al-yad): Yad: a free, open-source, local-first browser agent. Chrome extension (Part A, the hand) + local Companion (Part B, the brain). Your API key is encrypted on your... Latest release [v0.1.2-companion-npm-standin](https://github.com/holistis/al-yad/releases/tag/v0.1.2-companion-npm-standin), 2026-09-11. [Website](https://yadagent.com). Updated 2026-12-17.
+- [al-yad](https://github.com/holistis/al-yad): Yad: a free, open-source, local-first browser agent. Chrome extension (Part A, the hand) + local Companion (Part B, the brain). Your API key is encrypted on your... Latest release [v0.1.2-companion-npm-standin](https://github.com/holistis/al-yad/releases/tag/v0.1.2-companion-npm-standin), 2026-09-11. [Website](https://yadagent.com). Updated 2026-12-18.
 - [bug-bounty-intelligence-mcp](https://github.com/holistis/bug-bounty-intelligence-mcp): MCP server that scans Solidity repos through a 7-gate verification framework (Al-Mizaan) to cut LLM false positives, benchmarked against Slither; free pattern-search... Latest release [v1.0.3](https://github.com/holistis/bug-bounty-intelligence-mcp/releases/tag/v1.0.3), 2026-07-29. Updated 2026-12-17.
 - [3ilm-mcp](https://github.com/holistis/3ilm-mcp): MCP server: 1,032 verified smart contract vulnerability findings from 10 Sherlock audit contests Updated 2026-12-17.
 - [agent-receipt-verify](https://github.com/holistis/agent-receipt-verify): MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors. Latest release [v0.2.1](https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1), 2026-10-17. Updated 2026-12-16.

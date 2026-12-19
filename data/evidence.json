@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "account": "holistis",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "queries": {
     "total": "author:holistis is:pr is:merged is:public",
     "upstream": "author:holistis is:pr is:merged -user:holistis is:public",
@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 743
+    "mergedPrs": 745
   },
   "upstream": {
     "mergedPrs": 37,
@@ -148,7 +148,7 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 706
+    "mergedPrs": 708
   },
   "projects": [
     {
@@ -156,7 +156,7 @@
       "url": "https://github.com/holistis/al-yad",
       "description": "Yad: a free, open-source, local-first browser agent. Chrome extension (Part A, the hand) + local Companion (Part B, the brain). Your API key is encrypted on your...",
       "homepage": "https://yadagent.com",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "release": {
         "tag": "v0.1.2-companion-npm-standin",
         "date": "2026-09-11",
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19149,
+        "reach": 19154,
         "unit": "stars",
-        "stars": 19149,
+        "stars": 19154,
         "followers": 515
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26177,
+        "reach": 26181,
         "unit": "stars",
-        "stars": 26177,
+        "stars": 26181,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112712,
+        "reach": 112728,
         "unit": "stars",
-        "stars": 112712,
+        "stars": 112728,
         "followers": 126
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102834,
+        "reach": 102851,
         "unit": "stars",
-        "stars": 102834,
+        "stars": 102851,
         "followers": 417
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30273,
+        "reach": 30276,
         "unit": "stars",
-        "stars": 30273,
+        "stars": 30276,
         "followers": 602
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57851,
+        "reach": 57866,
         "unit": "stars",
-        "stars": 57851,
+        "stars": 57866,
         "followers": 144
       },
       {
@@ -443,9 +443,9 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11972,
+        "reach": 11970,
         "unit": "stars",
-        "stars": 11972,
+        "stars": 11970,
         "followers": 290
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31139,
+        "reach": 31142,
         "unit": "stars",
-        "stars": 31139,
+        "stars": 31142,
         "followers": 106
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8848,
+        "reach": 8851,
         "unit": "stars",
-        "stars": 8848,
+        "stars": 8851,
         "followers": 10
       },
       {
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95966,
+        "reach": 95967,
         "unit": "stars",
-        "stars": 95966,
+        "stars": 95967,
         "followers": 954
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11522,
+        "reach": 11524,
         "unit": "stars",
-        "stars": 11522,
+        "stars": 11524,
         "followers": 413
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31463,
+        "reach": 31470,
         "unit": "stars",
-        "stars": 31463,
+        "stars": 31470,
         "followers": 4154
       },
       {
@@ -657,9 +657,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21781,
+        "reach": 21788,
         "unit": "stars",
-        "stars": 21781,
+        "stars": 21788,
         "followers": 72
       },
       {
@@ -677,10 +677,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1940,
+        "reach": 1941,
         "unit": "followers",
         "stars": 0,
-        "followers": 1940
+        "followers": 1941
       },
       {
         "id": "tetsuroh-hori",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5441,
+        "reach": 5445,
         "unit": "stars",
-        "stars": 5441,
+        "stars": 5445,
         "followers": 29
       },
       {
@@ -773,9 +773,9 @@
       },
       {
         "id": "kaneo-tinsever",
-        "reach": 10105,
+        "reach": 10104,
         "unit": "stars",
-        "stars": 10105,
+        "stars": 10104,
         "followers": 46
       }
     ]
