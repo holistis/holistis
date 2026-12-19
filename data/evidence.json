@@ -156,7 +156,7 @@
       "url": "https://github.com/holistis/al-yad",
       "description": "Yad: a free, open-source, local-first browser agent. Chrome extension (Part A, the hand) + local Companion (Part B, the brain). Your API key is encrypted on your...",
       "homepage": "https://yadagent.com",
-      "updated": "2026-12-18",
+      "updated": "2026-12-19",
       "release": {
         "tag": "v0.1.2-companion-npm-standin",
         "date": "2026-09-11",
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19154,
+        "reach": 19155,
         "unit": "stars",
-        "stars": 19154,
+        "stars": 19155,
         "followers": 515
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26179,
+        "reach": 26185,
         "unit": "stars",
-        "stars": 26179,
+        "stars": 26185,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112748,
+        "reach": 112772,
         "unit": "stars",
-        "stars": 112748,
+        "stars": 112772,
         "followers": 126
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102866,
+        "reach": 102888,
         "unit": "stars",
-        "stars": 102866,
+        "stars": 102888,
         "followers": 417
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30279,
+        "reach": 30285,
         "unit": "stars",
-        "stars": 30279,
+        "stars": 30285,
         "followers": 602
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57870,
+        "reach": 57877,
         "unit": "stars",
-        "stars": 57870,
+        "stars": 57877,
         "followers": 144
       },
       {
@@ -446,7 +446,7 @@
         "reach": 11969,
         "unit": "stars",
         "stars": 11969,
-        "followers": 290
+        "followers": 292
       },
       {
         "id": "x402-maintainers",
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31141,
+        "reach": 31142,
         "unit": "stars",
-        "stars": 31141,
+        "stars": 31142,
         "followers": 106
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8597,
+        "reach": 8601,
         "unit": "stars",
-        "stars": 8597,
+        "stars": 8601,
         "followers": 10
       },
       {
@@ -549,10 +549,10 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95970,
+        "reach": 95972,
         "unit": "stars",
-        "stars": 95970,
-        "followers": 954
+        "stars": 95972,
+        "followers": 955
       },
       {
         "id": "erich-garcia-cruz",
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31470,
+        "reach": 31474,
         "unit": "stars",
-        "stars": 31470,
+        "stars": 31474,
         "followers": 4154
       },
       {
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21789,
+        "reach": 21792,
         "unit": "stars",
-        "stars": 21789,
+        "stars": 21792,
         "followers": 73
       },
       {
         "id": "kong-inc",
-        "reach": 44510,
+        "reach": 44509,
         "unit": "stars",
-        "stars": 44510
+        "stars": 44509
       },
       {
         "id": "oxdeai-maintainers",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5447,
+        "reach": 5452,
         "unit": "stars",
-        "stars": 5447,
+        "stars": 5452,
         "followers": 29
       },
       {
