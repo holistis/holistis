@@ -100,9 +100,16 @@
         "mergedAt": "2026-11-17"
       }
     ],
-    "sent": 152,
-    "open": 52,
+    "sent": 153,
+    "open": 53,
     "openLatest": [
+      {
+        "repo": "aaif/wg-attestation-and-evidence",
+        "number": 2,
+        "title": "Add worked cases for payment and commerce disputes",
+        "url": "https://github.com/aaif/wg-attestation-and-evidence/pull/2",
+        "openedAt": "2026-12-19"
+      },
       {
         "repo": "nolabs-ai/nono",
         "number": 2433,
@@ -137,13 +144,6 @@
         "title": "io: strip ANSI/control characters from confirm_ask subject before display",
         "url": "https://github.com/Aider-AI/aider/pull/5981",
         "openedAt": "2026-11-14"
-      },
-      {
-        "repo": "kspark-prj/spring-mcp-gateway",
-        "number": 5,
-        "title": "fix: enforce per-key tool and server permissions in tools/call, resources, and prompts",
-        "url": "https://github.com/kspark-prj/spring-mcp-gateway/pull/5",
-        "openedAt": "2026-11-14"
       }
     ]
   },
@@ -151,6 +151,26 @@
     "mergedPrs": 708
   },
   "projects": [
+    {
+      "name": "3ilm-mcp",
+      "url": "https://github.com/holistis/3ilm-mcp",
+      "description": "MCP server: 1,032 verified smart contract vulnerability findings from 10 Sherlock audit contests",
+      "homepage": null,
+      "updated": "2026-12-19",
+      "release": null
+    },
+    {
+      "name": "agent-receipt-verify",
+      "url": "https://github.com/holistis/agent-receipt-verify",
+      "description": "MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors.",
+      "homepage": null,
+      "updated": "2026-12-19",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-10-17",
+        "url": "https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1"
+      }
+    },
     {
       "name": "al-yad",
       "url": "https://github.com/holistis/al-yad",
@@ -173,26 +193,6 @@
         "tag": "v1.0.3",
         "date": "2026-07-29",
         "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/releases/tag/v1.0.3"
-      }
-    },
-    {
-      "name": "3ilm-mcp",
-      "url": "https://github.com/holistis/3ilm-mcp",
-      "description": "MCP server: 1,032 verified smart contract vulnerability findings from 10 Sherlock audit contests",
-      "homepage": null,
-      "updated": "2026-12-17",
-      "release": null
-    },
-    {
-      "name": "agent-receipt-verify",
-      "url": "https://github.com/holistis/agent-receipt-verify",
-      "description": "MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors.",
-      "homepage": null,
-      "updated": "2026-12-16",
-      "release": {
-        "tag": "v0.2.1",
-        "date": "2026-10-17",
-        "url": "https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1"
       }
     },
     {
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19155,
+        "reach": 19163,
         "unit": "stars",
-        "stars": 19155,
+        "stars": 19163,
         "followers": 515
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26185,
+        "reach": 26192,
         "unit": "stars",
-        "stars": 26185,
+        "stars": 26192,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112772,
+        "reach": 112803,
         "unit": "stars",
-        "stars": 112772,
+        "stars": 112803,
         "followers": 126
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102888,
+        "reach": 102911,
         "unit": "stars",
-        "stars": 102888,
+        "stars": 102911,
         "followers": 417
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30285,
+        "reach": 30289,
         "unit": "stars",
-        "stars": 30285,
+        "stars": 30289,
         "followers": 602
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57877,
+        "reach": 57888,
         "unit": "stars",
-        "stars": 57877,
+        "stars": 57888,
         "followers": 144
       },
       {
@@ -429,30 +429,30 @@
       },
       {
         "id": "hheskihoran",
-        "reach": 3,
+        "reach": 4,
         "unit": "stars",
-        "stars": 3,
+        "stars": 4,
         "followers": 2
       },
       {
         "id": "iamonuwa",
-        "reach": 307,
+        "reach": 305,
         "unit": "followers",
         "stars": 4,
-        "followers": 307
+        "followers": 305
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11969,
+        "reach": 11968,
         "unit": "stars",
-        "stars": 11969,
+        "stars": 11968,
         "followers": 292
       },
       {
         "id": "x402-maintainers",
-        "reach": 6876,
+        "reach": 6877,
         "unit": "stars",
-        "stars": 6876,
+        "stars": 6877,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31142,
+        "reach": 31146,
         "unit": "stars",
-        "stars": 31142,
+        "stars": 31146,
         "followers": 106
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8601,
+        "reach": 8608,
         "unit": "stars",
-        "stars": 8601,
+        "stars": 8608,
         "followers": 10
       },
       {
@@ -529,9 +529,9 @@
       },
       {
         "id": "epistemedeus",
-        "reach": 3,
+        "reach": 4,
         "unit": "followers",
-        "followers": 3
+        "followers": 4
       },
       {
         "id": "richard-churchman",
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95972,
+        "reach": 95975,
         "unit": "stars",
-        "stars": 95972,
+        "stars": 95975,
         "followers": 955
       },
       {
@@ -597,10 +597,10 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31474,
+        "reach": 31481,
         "unit": "stars",
-        "stars": 31474,
-        "followers": 4154
+        "stars": 31481,
+        "followers": 4153
       },
       {
         "id": "zambodotdev",
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21792,
+        "reach": 21799,
         "unit": "stars",
-        "stars": 21792,
-        "followers": 73
+        "stars": 21799,
+        "followers": 74
       },
       {
         "id": "kong-inc",
-        "reach": 44509,
+        "reach": 44511,
         "unit": "stars",
-        "stars": 44509
+        "stars": 44511
       },
       {
         "id": "oxdeai-maintainers",
@@ -677,10 +677,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1941,
+        "reach": 1943,
         "unit": "followers",
         "stars": 0,
-        "followers": 1941
+        "followers": 1943
       },
       {
         "id": "tetsuroh-hori",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5452,
+        "reach": 5461,
         "unit": "stars",
-        "stars": 5452,
+        "stars": 5461,
         "followers": 29
       },
       {
@@ -766,16 +766,16 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1013,
+        "reach": 1012,
         "unit": "stars",
-        "stars": 1013,
+        "stars": 1012,
         "followers": 206
       },
       {
         "id": "kaneo-tinsever",
-        "reach": 10104,
+        "reach": 10109,
         "unit": "stars",
-        "stars": 10104,
+        "stars": 10109,
         "followers": 46
       }
     ]
