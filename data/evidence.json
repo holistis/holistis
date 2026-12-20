@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 745
+    "mergedPrs": 748
   },
   "upstream": {
     "mergedPrs": 37,
@@ -148,9 +148,21 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 708
+    "mergedPrs": 711
   },
   "projects": [
+    {
+      "name": "tokenizen",
+      "url": "https://github.com/holistis/tokenizen",
+      "description": "Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it...",
+      "homepage": "https://tokenizen.nl",
+      "updated": "2026-12-20",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-09-06",
+        "url": "https://github.com/holistis/tokenizen/releases/tag/v0.5.0"
+      }
+    },
     {
       "name": "agent-receipt-verify",
       "url": "https://github.com/holistis/agent-receipt-verify",
@@ -181,18 +193,6 @@
         "tag": "v0.3.4",
         "date": "2026-09-29",
         "url": "https://github.com/holistis/muraqib/releases/tag/v0.3.4"
-      }
-    },
-    {
-      "name": "tokenizen",
-      "url": "https://github.com/holistis/tokenizen",
-      "description": "Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it...",
-      "homepage": "https://tokenizen.nl",
-      "updated": "2026-12-19",
-      "release": {
-        "tag": "v0.5.0",
-        "date": "2026-09-06",
-        "url": "https://github.com/holistis/tokenizen/releases/tag/v0.5.0"
       }
     },
     {
@@ -280,16 +280,16 @@
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26209,
+        "reach": 26212,
         "unit": "stars",
-        "stars": 26209,
+        "stars": 26212,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112839,
+        "reach": 112870,
         "unit": "stars",
-        "stars": 112839,
+        "stars": 112870,
         "followers": 126
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102941,
+        "reach": 102958,
         "unit": "stars",
-        "stars": 102941,
+        "stars": 102958,
         "followers": 417
       },
       {
@@ -355,10 +355,10 @@
       },
       {
         "id": "thomas-wiecki",
-        "reach": 3275,
+        "reach": 3274,
         "unit": "followers",
         "stars": 1332,
-        "followers": 3275
+        "followers": 3274
       },
       {
         "id": "cloud-foundry-terraform-provider-maintainers",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57908,
+        "reach": 57924,
         "unit": "stars",
-        "stars": 57908,
+        "stars": 57924,
         "followers": 144
       },
       {
@@ -443,9 +443,9 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11968,
+        "reach": 11969,
         "unit": "stars",
-        "stars": 11968,
+        "stars": 11969,
         "followers": 292
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31154,
+        "reach": 31156,
         "unit": "stars",
-        "stars": 31154,
+        "stars": 31156,
         "followers": 106
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8624,
+        "reach": 8629,
         "unit": "stars",
-        "stars": 8624,
+        "stars": 8629,
         "followers": 10
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11524,
+        "reach": 11525,
         "unit": "stars",
-        "stars": 11524,
+        "stars": 11525,
         "followers": 413
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31493,
+        "reach": 31492,
         "unit": "stars",
-        "stars": 31493,
+        "stars": 31492,
         "followers": 4153
       },
       {
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21806,
+        "reach": 21812,
         "unit": "stars",
-        "stars": 21806,
+        "stars": 21812,
         "followers": 74
       },
       {
         "id": "kong-inc",
-        "reach": 44515,
+        "reach": 44516,
         "unit": "stars",
-        "stars": 44515
+        "stars": 44516
       },
       {
         "id": "oxdeai-maintainers",
@@ -717,10 +717,10 @@
       },
       {
         "id": "tkcollective",
-        "reach": 7,
+        "reach": 8,
         "unit": "followers",
         "stars": 1,
-        "followers": 7
+        "followers": 8
       },
       {
         "id": "toshikatsu-oga",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5470,
+        "reach": 5474,
         "unit": "stars",
-        "stars": 5470,
+        "stars": 5474,
         "followers": 29
       },
       {
@@ -766,16 +766,16 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1013,
+        "reach": 1011,
         "unit": "stars",
-        "stars": 1013,
+        "stars": 1011,
         "followers": 204
       },
       {
         "id": "kaneo-tinsever",
-        "reach": 10117,
+        "reach": 10119,
         "unit": "stars",
-        "stars": 10117,
+        "stars": 10119,
         "followers": 46
       }
     ]
