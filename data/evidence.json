@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "account": "holistis",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "queries": {
     "total": "author:holistis is:pr is:merged is:public",
     "upstream": "author:holistis is:pr is:merged -user:holistis is:public",
@@ -152,6 +152,38 @@
   },
   "projects": [
     {
+      "name": "al-mizaan-judge",
+      "url": "https://github.com/holistis/al-mizaan-judge",
+      "description": "Strict 7-gate validity judge for a smart-contract bug bounty finding, a second opinion before you spend a Sherlock/Immunefi/Cantina submission.",
+      "homepage": null,
+      "updated": "2026-12-19",
+      "release": null
+    },
+    {
+      "name": "muraqib",
+      "url": "https://github.com/holistis/muraqib",
+      "description": "Nightly Playwright QA that tells you when it stops watching. npx muraqib doctor finds the silent-cancel bug in any existing setup. Claude opens the fix PR. MIT, no...",
+      "homepage": "https://www.npmjs.com/package/muraqib",
+      "updated": "2026-12-19",
+      "release": {
+        "tag": "v0.3.4",
+        "date": "2026-09-29",
+        "url": "https://github.com/holistis/muraqib/releases/tag/v0.3.4"
+      }
+    },
+    {
+      "name": "tokenizen",
+      "url": "https://github.com/holistis/tokenizen",
+      "description": "Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it...",
+      "homepage": "https://tokenizen.nl",
+      "updated": "2026-12-19",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-09-06",
+        "url": "https://github.com/holistis/tokenizen/releases/tag/v0.5.0"
+      }
+    },
+    {
       "name": "3ilm-mcp",
       "url": "https://github.com/holistis/3ilm-mcp",
       "description": "MCP server: 1,032 verified smart contract vulnerability findings from 10 Sherlock audit contests",
@@ -193,38 +225,6 @@
         "tag": "v1.0.3",
         "date": "2026-07-29",
         "url": "https://github.com/holistis/bug-bounty-intelligence-mcp/releases/tag/v1.0.3"
-      }
-    },
-    {
-      "name": "tokenizen",
-      "url": "https://github.com/holistis/tokenizen",
-      "description": "Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it...",
-      "homepage": "https://tokenizen.nl",
-      "updated": "2026-12-14",
-      "release": {
-        "tag": "v0.5.0",
-        "date": "2026-09-06",
-        "url": "https://github.com/holistis/tokenizen/releases/tag/v0.5.0"
-      }
-    },
-    {
-      "name": "al-mizaan-judge",
-      "url": "https://github.com/holistis/al-mizaan-judge",
-      "description": "Strict 7-gate validity judge for a smart-contract bug bounty finding, a second opinion before you spend a Sherlock/Immunefi/Cantina submission.",
-      "homepage": null,
-      "updated": "2026-12-12",
-      "release": null
-    },
-    {
-      "name": "muraqib",
-      "url": "https://github.com/holistis/muraqib",
-      "description": "Nightly Playwright QA that tells you when it stops watching. npx muraqib doctor finds the silent-cancel bug in any existing setup. Claude opens the fix PR. MIT, no...",
-      "homepage": "https://www.npmjs.com/package/muraqib",
-      "updated": "2026-12-12",
-      "release": {
-        "tag": "v0.3.4",
-        "date": "2026-09-29",
-        "url": "https://github.com/holistis/muraqib/releases/tag/v0.3.4"
       }
     },
     {
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19163,
+        "reach": 19168,
         "unit": "stars",
-        "stars": 19163,
+        "stars": 19168,
         "followers": 515
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26192,
+        "reach": 26201,
         "unit": "stars",
-        "stars": 26192,
+        "stars": 26201,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 112803,
+        "reach": 112817,
         "unit": "stars",
-        "stars": 112803,
+        "stars": 112817,
         "followers": 126
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 102911,
+        "reach": 102928,
         "unit": "stars",
-        "stars": 102911,
+        "stars": 102928,
         "followers": 417
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30289,
+        "reach": 30297,
         "unit": "stars",
-        "stars": 30289,
+        "stars": 30297,
         "followers": 602
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 57888,
+        "reach": 57900,
         "unit": "stars",
-        "stars": 57888,
+        "stars": 57900,
         "followers": 144
       },
       {
@@ -443,16 +443,16 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11968,
+        "reach": 11967,
         "unit": "stars",
-        "stars": 11968,
+        "stars": 11967,
         "followers": 292
       },
       {
         "id": "x402-maintainers",
-        "reach": 6877,
+        "reach": 6876,
         "unit": "stars",
-        "stars": 6877,
+        "stars": 6876,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31146,
+        "reach": 31150,
         "unit": "stars",
-        "stars": 31146,
+        "stars": 31150,
         "followers": 106
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8608,
+        "reach": 8614,
         "unit": "stars",
-        "stars": 8608,
+        "stars": 8614,
         "followers": 10
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11523,
+        "reach": 11524,
         "unit": "stars",
-        "stars": 11523,
+        "stars": 11524,
         "followers": 413
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31481,
+        "reach": 31483,
         "unit": "stars",
-        "stars": 31481,
+        "stars": 31483,
         "followers": 4153
       },
       {
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21799,
+        "reach": 21804,
         "unit": "stars",
-        "stars": 21799,
+        "stars": 21804,
         "followers": 74
       },
       {
         "id": "kong-inc",
-        "reach": 44511,
+        "reach": 44514,
         "unit": "stars",
-        "stars": 44511
+        "stars": 44514
       },
       {
         "id": "oxdeai-maintainers",
@@ -677,10 +677,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1943,
+        "reach": 1944,
         "unit": "followers",
         "stars": 0,
-        "followers": 1943
+        "followers": 1944
       },
       {
         "id": "tetsuroh-hori",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5461,
+        "reach": 5466,
         "unit": "stars",
-        "stars": 5461,
+        "stars": 5466,
         "followers": 29
       },
       {
@@ -773,9 +773,9 @@
       },
       {
         "id": "kaneo-tinsever",
-        "reach": 10109,
+        "reach": 10112,
         "unit": "stars",
-        "stars": 10109,
+        "stars": 10112,
         "followers": 46
       }
     ]
