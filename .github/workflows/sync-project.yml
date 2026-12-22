@@ -5,11 +5,13 @@ name: Sync project board
 # merge or close as completed. Never writes a draft card, never removes one.
 # It fails closed: an unexpected answer from GitHub, or an unusually large batch of
 # new cards, stops the whole run and leaves the board untouched.
+# Once a day (king, 22 dec 2026): four runs a day cost real Actions minutes across the account for a board
+# that does not move that often.
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "26 */6 * * *"
+    - cron: "26 6 * * *"
 
 permissions: {}
 
