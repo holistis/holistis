@@ -5,12 +5,13 @@ name: Refresh profile evidence
 # and the full list of outside checkers in checked-by-others.md).
 # It fails closed: any odd answer from GitHub leaves the last verified profile live.
 # A merged change to data/checked-by.json runs it at once, so a new checker shows up within minutes.
-# The schedule recounts every six hours: the counted numbers carry a date, not a time, and a run every half hour only wrote the same page again.
+# Once a day (king, 22 dec 2026): the counted numbers carry a date, not a time, so four times a day only
+# wrote the same page again three times out of four, and it cost real Actions minutes across the account.
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "11 */6 * * *"
+    - cron: "11 6 * * *"
   push:
     branches: [main]
     paths:
