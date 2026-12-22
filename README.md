@@ -1,6 +1,6 @@
 <!-- profile:hero:start -->
 <div align="center">
-<img src="./assets/hero.svg?v=51ffb7a9" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The numbers in the picture, merged pull requests and the engineers who checked the work, are written out below." />
+<img src="./assets/hero.svg?v=8f3f66d7" width="100%" alt="Abdellah Ouadoudi, AI agents that ship real fixes and keep the receipts. The numbers in the picture, merged pull requests and the engineers who checked the work, are written out below." />
 </div>
 <!-- profile:hero:end -->
 
@@ -15,7 +15,7 @@ I direct AI agents to do real engineering work: research a problem, build the fi
 
 [750 pull requests merged](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests): 713 in my own repositories, where the tools below live, and [37 in other people's projects](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+is%3Apublic&type=pullrequests) across 24 projects, [11 of them bug fixes](https://github.com/search?q=author%3Aholistis+is%3Apr+is%3Amerged+-user%3Aholistis+fix+in%3Atitle+NOT+editorial+NOT+typo+is%3Apublic&type=pullrequests).
 
-<sub>Counted from public GitHub data on 2026-12-21.</sub>
+<sub>Counted from public GitHub data on 2026-12-22.</sub>
 <!-- profile:summary:end -->
 
 Where to look first:
