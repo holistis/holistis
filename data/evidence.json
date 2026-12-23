@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 754
+    "mergedPrs": 756
   },
   "upstream": {
     "mergedPrs": 37,
@@ -148,7 +148,7 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 717
+    "mergedPrs": 719
   },
   "projects": [
     {
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19214,
+        "reach": 19215,
         "unit": "stars",
-        "stars": 19214,
+        "stars": 19215,
         "followers": 516
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26262,
+        "reach": 26263,
         "unit": "stars",
-        "stars": 26262,
+        "stars": 26263,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 113195,
+        "reach": 113194,
         "unit": "stars",
-        "stars": 113195,
+        "stars": 113194,
         "followers": 126
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 103243,
+        "reach": 103247,
         "unit": "stars",
-        "stars": 103243,
+        "stars": 103247,
         "followers": 417
       },
       {
@@ -348,9 +348,9 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30352,
+        "reach": 30353,
         "unit": "stars",
-        "stars": 30352,
+        "stars": 30353,
         "followers": 602
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 58107,
+        "reach": 58111,
         "unit": "stars",
-        "stars": 58107,
+        "stars": 58111,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31190,
+        "reach": 31191,
         "unit": "stars",
-        "stars": 31190,
+        "stars": 31191,
         "followers": 106
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8763,
+        "reach": 8765,
         "unit": "stars",
-        "stars": 8763,
+        "stars": 8765,
         "followers": 10
       },
       {
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11547,
+        "reach": 11549,
         "unit": "stars",
-        "stars": 11547,
+        "stars": 11549,
         "followers": 418
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31543,
+        "reach": 31542,
         "unit": "stars",
-        "stars": 31543,
+        "stars": 31542,
         "followers": 4155
       },
       {
@@ -657,9 +657,9 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21892,
+        "reach": 21894,
         "unit": "stars",
-        "stars": 21892,
+        "stars": 21894,
         "followers": 73
       },
       {
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5557,
+        "reach": 5559,
         "unit": "stars",
-        "stars": 5557,
+        "stars": 5559,
         "followers": 29
       },
       {
@@ -773,9 +773,9 @@
       },
       {
         "id": "kaneo-tinsever",
-        "reach": 10154,
+        "reach": 10155,
         "unit": "stars",
-        "stars": 10154,
+        "stars": 10155,
         "followers": 46
       },
       {
