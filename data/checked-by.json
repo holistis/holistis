@@ -1798,6 +1798,28 @@
           "url": "https://github.com/usekaneo/kaneo/pull/2394"
         }
       ]
+    },
+    {
+      "id": "cheliot",
+      "who": "Cheliot (Homo Universalis)",
+      "handles": [
+        "Cheliot"
+      ],
+      "project": "David-Porto-Baraldes/Viveka_Web",
+      "kind": "recomputed",
+      "short": "Built an independent Python vector set that recomputes three of my own rows",
+      "long": "Cheliot built an independent Python vector set, universal_pqc_armor_core.py and a2a_dispute_resolution_escrow_arbiter.py in the Viveka_Web project, aligned with three of my own rows: three-wing hybrid signature verification, escrow dispute settlement, and order dedup. I read his code and the live API response myself rather than taking the offer on faith. The mutation self-tests, the escrow verdict logic, and the specific lines he later cited at a pinned commit all check out.",
+      "date": "2026-12-23",
+      "links": [
+        {
+          "text": "his offer and my reading of it",
+          "url": "https://github.com/aaif/wg-attestation-and-evidence/pull/2#issuecomment-7963817883"
+        },
+        {
+          "text": "pinned commit 7794e95",
+          "url": "https://github.com/David-Porto-Baraldes/Viveka_Web/tree/7794e95e2bf7eae11d3e29ee336f66bb92e15e9e"
+        }
+      ]
     }
   ]
 }
