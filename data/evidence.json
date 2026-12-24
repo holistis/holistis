@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "account": "holistis",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "queries": {
     "total": "author:holistis is:pr is:merged is:public",
     "upstream": "author:holistis is:pr is:merged -user:holistis is:public",
@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 756
+    "mergedPrs": 757
   },
   "upstream": {
     "mergedPrs": 37,
@@ -148,7 +148,7 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 719
+    "mergedPrs": 720
   },
   "projects": [
     {
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19215,
+        "reach": 19233,
         "unit": "stars",
-        "stars": 19215,
-        "followers": 516
+        "stars": 19233,
+        "followers": 517
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26263,
+        "reach": 26273,
         "unit": "stars",
-        "stars": 26263,
+        "stars": 26273,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 113194,
+        "reach": 113318,
         "unit": "stars",
-        "stars": 113194,
+        "stars": 113318,
         "followers": 126
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 103247,
+        "reach": 103301,
         "unit": "stars",
-        "stars": 103247,
+        "stars": 103301,
         "followers": 417
       },
       {
@@ -348,17 +348,17 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30353,
+        "reach": 30362,
         "unit": "stars",
-        "stars": 30353,
+        "stars": 30362,
         "followers": 602
       },
       {
         "id": "thomas-wiecki",
-        "reach": 3275,
+        "reach": 3274,
         "unit": "followers",
         "stars": 1335,
-        "followers": 3275
+        "followers": 3274
       },
       {
         "id": "cloud-foundry-terraform-provider-maintainers",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 58111,
+        "reach": 58153,
         "unit": "stars",
-        "stars": 58111,
+        "stars": 58153,
         "followers": 144
       },
       {
@@ -443,16 +443,16 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11985,
+        "reach": 11988,
         "unit": "stars",
-        "stars": 11985,
+        "stars": 11988,
         "followers": 291
       },
       {
         "id": "x402-maintainers",
-        "reach": 6882,
+        "reach": 6885,
         "unit": "stars",
-        "stars": 6882,
+        "stars": 6885,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31191,
+        "reach": 31199,
         "unit": "stars",
-        "stars": 31191,
+        "stars": 31199,
         "followers": 106
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8765,
+        "reach": 7754,
         "unit": "stars",
-        "stars": 8765,
+        "stars": 7754,
         "followers": 10
       },
       {
@@ -549,10 +549,10 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95984,
+        "reach": 95989,
         "unit": "stars",
-        "stars": 95984,
-        "followers": 957
+        "stars": 95989,
+        "followers": 960
       },
       {
         "id": "erich-garcia-cruz",
@@ -576,17 +576,17 @@
       },
       {
         "id": "clawrouter-maintainers",
-        "reach": 6676,
+        "reach": 6675,
         "unit": "stars",
-        "stars": 6676,
+        "stars": 6675,
         "followers": 19
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11549,
+        "reach": 11556,
         "unit": "stars",
-        "stars": 11549,
-        "followers": 418
+        "stars": 11556,
+        "followers": 420
       },
       {
         "id": "mohsen",
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31542,
+        "reach": 31549,
         "unit": "stars",
-        "stars": 31542,
+        "stars": 31549,
         "followers": 4155
       },
       {
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21894,
+        "reach": 21899,
         "unit": "stars",
-        "stars": 21894,
-        "followers": 73
+        "stars": 21899,
+        "followers": 74
       },
       {
         "id": "kong-inc",
-        "reach": 44533,
+        "reach": 44539,
         "unit": "stars",
-        "stars": 44533
+        "stars": 44539
       },
       {
         "id": "oxdeai-maintainers",
@@ -677,10 +677,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1954,
+        "reach": 1953,
         "unit": "followers",
         "stars": 0,
-        "followers": 1954
+        "followers": 1953
       },
       {
         "id": "tetsuroh-hori",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5559,
+        "reach": 5567,
         "unit": "stars",
-        "stars": 5559,
+        "stars": 5567,
         "followers": 29
       },
       {
@@ -766,16 +766,16 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1010,
+        "reach": 1009,
         "unit": "stars",
-        "stars": 1010,
+        "stars": 1009,
         "followers": 204
       },
       {
         "id": "kaneo-tinsever",
-        "reach": 10155,
+        "reach": 10159,
         "unit": "stars",
-        "stars": 10155,
+        "stars": 10159,
         "followers": 46
       },
       {
