@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "account": "holistis",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "queries": {
     "total": "author:holistis is:pr is:merged is:public",
     "upstream": "author:holistis is:pr is:merged -user:holistis is:public",
@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 757
+    "mergedPrs": 758
   },
   "upstream": {
     "mergedPrs": 37,
@@ -101,7 +101,7 @@
       }
     ],
     "sent": 153,
-    "open": 53,
+    "open": 52,
     "openLatest": [
       {
         "repo": "aaif/wg-attestation-and-evidence",
@@ -116,13 +116,6 @@
         "title": "fix(proxy,cli): recognise bracketed and host:port IPv6 loopback addresses",
         "url": "https://github.com/nolabs-ai/nono/pull/2433",
         "openedAt": "2026-12-08"
-      },
-      {
-        "repo": "usekaneo/kaneo",
-        "number": 2277,
-        "title": "fix(gitea): skip importing an issue that Kaneo just created from a task",
-        "url": "https://github.com/usekaneo/kaneo/pull/2277",
-        "openedAt": "2026-11-29"
       },
       {
         "repo": "crytic/slither",
@@ -144,19 +137,38 @@
         "title": "io: strip ANSI/control characters from confirm_ask subject before display",
         "url": "https://github.com/Aider-AI/aider/pull/5981",
         "openedAt": "2026-11-14"
+      },
+      {
+        "repo": "kspark-prj/spring-mcp-gateway",
+        "number": 5,
+        "title": "fix: enforce per-key tool and server permissions in tools/call, resources, and prompts",
+        "url": "https://github.com/kspark-prj/spring-mcp-gateway/pull/5",
+        "openedAt": "2026-11-14"
       }
     ]
   },
   "ownRepos": {
-    "mergedPrs": 720
+    "mergedPrs": 721
   },
   "projects": [
+    {
+      "name": "agent-receipt-verify",
+      "url": "https://github.com/holistis/agent-receipt-verify",
+      "description": "MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors.",
+      "homepage": null,
+      "updated": "2026-12-24",
+      "release": {
+        "tag": "v0.2.1",
+        "date": "2026-10-17",
+        "url": "https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1"
+      }
+    },
     {
       "name": "tokenizen",
       "url": "https://github.com/holistis/tokenizen",
       "description": "Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it...",
       "homepage": "https://tokenizen.nl",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "release": {
         "tag": "v0.5.0",
         "date": "2026-09-06",
@@ -182,18 +194,6 @@
       "homepage": null,
       "updated": "2026-12-23",
       "release": null
-    },
-    {
-      "name": "agent-receipt-verify",
-      "url": "https://github.com/holistis/agent-receipt-verify",
-      "description": "MCP server and library for verifying agent payment and outcome receipts. Written against the published specs, tested against the protocol authors' own vectors.",
-      "homepage": null,
-      "updated": "2026-12-23",
-      "release": {
-        "tag": "v0.2.1",
-        "date": "2026-10-17",
-        "url": "https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1"
-      }
     },
     {
       "name": "al-mizaan-judge",
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19233,
+        "reach": 19247,
         "unit": "stars",
-        "stars": 19233,
+        "stars": 19247,
         "followers": 517
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26273,
+        "reach": 26294,
         "unit": "stars",
-        "stars": 26273,
+        "stars": 26294,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 113318,
+        "reach": 113464,
         "unit": "stars",
-        "stars": 113318,
+        "stars": 113464,
         "followers": 126
       },
       {
@@ -321,9 +321,9 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 103301,
+        "reach": 103374,
         "unit": "stars",
-        "stars": 103301,
+        "stars": 103374,
         "followers": 417
       },
       {
@@ -348,16 +348,16 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30362,
+        "reach": 30372,
         "unit": "stars",
-        "stars": 30362,
+        "stars": 30372,
         "followers": 602
       },
       {
         "id": "thomas-wiecki",
         "reach": 3274,
         "unit": "followers",
-        "stars": 1335,
+        "stars": 1336,
         "followers": 3274
       },
       {
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 58153,
+        "reach": 58203,
         "unit": "stars",
-        "stars": 58153,
+        "stars": 58203,
         "followers": 144
       },
       {
@@ -443,16 +443,16 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 11988,
+        "reach": 11995,
         "unit": "stars",
-        "stars": 11988,
+        "stars": 11995,
         "followers": 291
       },
       {
         "id": "x402-maintainers",
-        "reach": 6885,
+        "reach": 6887,
         "unit": "stars",
-        "stars": 6885,
+        "stars": 6887,
         "followers": 144
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31199,
+        "reach": 31213,
         "unit": "stars",
-        "stars": 31199,
+        "stars": 31213,
         "followers": 106
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 7754,
+        "reach": 7797,
         "unit": "stars",
-        "stars": 7754,
+        "stars": 7797,
         "followers": 10
       },
       {
@@ -549,9 +549,9 @@
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 95989,
+        "reach": 95994,
         "unit": "stars",
-        "stars": 95989,
+        "stars": 95994,
         "followers": 960
       },
       {
@@ -579,14 +579,14 @@
         "reach": 6675,
         "unit": "stars",
         "stars": 6675,
-        "followers": 19
+        "followers": 18
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11556,
+        "reach": 11562,
         "unit": "stars",
-        "stars": 11556,
-        "followers": 420
+        "stars": 11562,
+        "followers": 428
       },
       {
         "id": "mohsen",
@@ -597,10 +597,10 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31549,
+        "reach": 31568,
         "unit": "stars",
-        "stars": 31549,
-        "followers": 4155
+        "stars": 31568,
+        "followers": 4154
       },
       {
         "id": "zambodotdev",
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 21899,
+        "reach": 21929,
         "unit": "stars",
-        "stars": 21899,
+        "stars": 21929,
         "followers": 74
       },
       {
         "id": "kong-inc",
-        "reach": 44539,
+        "reach": 44546,
         "unit": "stars",
-        "stars": 44539
+        "stars": 44546
       },
       {
         "id": "oxdeai-maintainers",
@@ -677,10 +677,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1953,
+        "reach": 1954,
         "unit": "followers",
         "stars": 0,
-        "followers": 1953
+        "followers": 1954
       },
       {
         "id": "tetsuroh-hori",
@@ -717,10 +717,10 @@
       },
       {
         "id": "tkcollective",
-        "reach": 9,
+        "reach": 8,
         "unit": "followers",
         "stars": 1,
-        "followers": 9
+        "followers": 8
       },
       {
         "id": "toshikatsu-oga",
@@ -752,10 +752,10 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5567,
+        "reach": 5602,
         "unit": "stars",
-        "stars": 5567,
-        "followers": 29
+        "stars": 5602,
+        "followers": 30
       },
       {
         "id": "prokura-maintainers",
@@ -766,16 +766,16 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1009,
+        "reach": 1007,
         "unit": "stars",
-        "stars": 1009,
-        "followers": 204
+        "stars": 1007,
+        "followers": 203
       },
       {
         "id": "kaneo-tinsever",
-        "reach": 10159,
+        "reach": 10177,
         "unit": "stars",
-        "stars": 10159,
+        "stars": 10177,
         "followers": 46
       },
       {
