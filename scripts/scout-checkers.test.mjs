@@ -187,7 +187,7 @@ test("a thread left out on purpose needs a link and a reason, and is named in th
   const root = mkdtempSync(join(tmpdir(), "scout-skip-"));
   mkdirSync(join(root, "data"));
   writeFileSync(join(root, "data/checked-by.json"), JSON.stringify({ schema: 1, checkers: [] }));
-  writeFileSync(join(root, "data/checked-by-dismissed.json"), JSON.stringify({ since: "2026-01-01", dismissed: [], skipThreads: [{ url: "https://github.com/a/b/issues/1", why: "long log" }] }));
+  writeFileSync(join(root, "data/checked-by-dismissed.json"), JSON.stringify({ since: SINCE, dismissed: [], skipThreads: [{ url: "https://github.com/a/b/issues/1", why: "long log" }] }));
   const r = await main({ root, fetchFn: fakeGitHub() });
   assert.match(r.summary, /not read: https:\/\/github\.com\/a\/b\/issues\/1 \(long log\)/);
 });
