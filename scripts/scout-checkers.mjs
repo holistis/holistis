@@ -12,12 +12,13 @@ import { validateCheckers } from "./checked-by.mjs";
 
 const API = "https://api.github.com";
 export const TOOLS = [
-  "agent-receipt-verify",
+  // Full name: the bare one is read as three common words and returned thousands of unrelated threads.
+  "holistis/agent-receipt-verify",
   "pq-receipt-vectors",
   "capacity-attest",
   "x402-receipt-matrix",
   "eqty-manifest-check",
-  "muraqib",
+  "holistis/muraqib", // another project is also called Muraqib
   "al-mizaan-judge",
   "bug-bounty-intelligence-mcp",
   "3ilm-mcp",
@@ -51,6 +52,10 @@ export function validateDismissed(data) {
     if (!d || !LOGIN.test(d.login ?? "")) throw new Error(`dismissed entry ${i + 1}: login is not a GitHub login`);
     if (d.url !== undefined && !/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/(issues|pull)\/\d+$/.test(d.url)) throw new Error(`dismissed entry ${i + 1}: url must be an issue or pull request link without a #fragment`);
     if (typeof d.why !== "string" || d.why.trim().length < 3) throw new Error(`dismissed entry ${i + 1}: say why`);
+  });
+  (data.skipThreads ?? []).forEach((t, i) => {
+    if (!t || !/^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/(issues|pull)\/\d+$/.test(t.url ?? "")) throw new Error(`skipThreads entry ${i + 1}: url must be an issue or pull request link`);
+    if (typeof t.why !== "string" || t.why.trim().length < 3) throw new Error(`skipThreads entry ${i + 1}: say why`);
   });
   return data;
 }
@@ -112,6 +117,8 @@ export async function scout({ fetchFn = fetch, token, account = "holistis", chec
   for (const query of scoutQueries(account, since)) {
     for (const item of await searchAll(fetchFn, token, query.q)) {
       const thread = threadOf(item);
+      // Named in data/checked-by-dismissed.json with a reason, and reported in every summary: never skipped quietly.
+      if ((dismissed.skipThreads ?? []).some((t) => t.url === thread.url)) continue;
       const threadKey = `${query.mode}|${thread.url}`;
       if (seenThreads.has(threadKey)) continue;
       seenThreads.add(threadKey);
@@ -155,7 +162,8 @@ export async function main({ root = process.cwd(), fetchFn = fetch, token, accou
     const checkers = validateCheckers(JSON.parse(readFileSync(join(root, "data/checked-by.json"), "utf8")));
     const dismissed = validateDismissed(JSON.parse(readFileSync(join(root, "data/checked-by-dismissed.json"), "utf8")));
     const candidates = await scout({ fetchFn, token, account, checkers, dismissed });
-    return { exit: candidates.length ? 1 : 0, summary: summaryMd(candidates, dismissed.since), candidates };
+    const skipped = (dismissed.skipThreads ?? []).map((t) => `- not read: ${t.url} (${cell(t.why)})`).join("\n");
+    return { exit: candidates.length ? 1 : 0, summary: summaryMd(candidates, dismissed.since) + (skipped ? `\nThreads left out on purpose:\n\n${skipped}\n` : ""), candidates };
   } catch (e) {
     return { exit: 2, summary: `## Scout failed, nothing was checked\n\n${cell(e.message)}\n`, candidates: [] };
   }
