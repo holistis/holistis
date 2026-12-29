@@ -180,3 +180,14 @@ test("exit codes: 1 with candidates, 0 without, 2 when it could not look", async
   writeFileSync(join(root, "data/checked-by-dismissed.json"), "{");
   assert.equal((await main({ root, fetchFn: some })).exit, 2, "an unreadable file is a failure too");
 });
+
+test("a thread left out on purpose needs a link and a reason, and is named in the summary", async () => {
+  assert.throws(() => validateDismissed({ since: "2026-01-01", dismissed: [], skipThreads: [{ url: "https://github.com/a/b/issues/1" }] }), /say why/);
+  assert.throws(() => validateDismissed({ since: "2026-01-01", dismissed: [], skipThreads: [{ url: "nope", why: "long log" }] }), /link/);
+  const root = mkdtempSync(join(tmpdir(), "scout-skip-"));
+  mkdirSync(join(root, "data"));
+  writeFileSync(join(root, "data/checked-by.json"), JSON.stringify({ schema: 1, checkers: [] }));
+  writeFileSync(join(root, "data/checked-by-dismissed.json"), JSON.stringify({ since: "2026-01-01", dismissed: [], skipThreads: [{ url: "https://github.com/a/b/issues/1", why: "long log" }] }));
+  const r = await main({ root, fetchFn: fakeGitHub() });
+  assert.match(r.summary, /not read: https:\/\/github\.com\/a\/b\/issues\/1 \(long log\)/);
+});
