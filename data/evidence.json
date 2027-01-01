@@ -1,7 +1,7 @@
 {
   "schema": 3,
   "account": "holistis",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "queries": {
     "total": "author:holistis is:pr is:merged is:public",
     "upstream": "author:holistis is:pr is:merged -user:holistis is:public",
@@ -11,7 +11,7 @@
     "open": "author:holistis is:pr is:open -user:holistis is:public"
   },
   "totals": {
-    "mergedPrs": 774
+    "mergedPrs": 778
   },
   "upstream": {
     "mergedPrs": 37,
@@ -148,9 +148,21 @@
     ]
   },
   "ownRepos": {
-    "mergedPrs": 737
+    "mergedPrs": 741
   },
   "projects": [
+    {
+      "name": "tokenizen",
+      "url": "https://github.com/holistis/tokenizen",
+      "description": "Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it...",
+      "homepage": "https://tokenizen.nl",
+      "updated": "2026-12-31",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-09-06",
+        "url": "https://github.com/holistis/tokenizen/releases/tag/v0.5.0"
+      }
+    },
     {
       "name": "agent-receipt-verify",
       "url": "https://github.com/holistis/agent-receipt-verify",
@@ -161,18 +173,6 @@
         "tag": "v0.2.1",
         "date": "2026-10-17",
         "url": "https://github.com/holistis/agent-receipt-verify/releases/tag/v0.2.1"
-      }
-    },
-    {
-      "name": "tokenizen",
-      "url": "https://github.com/holistis/tokenizen",
-      "description": "Lets AI agents record, in a way anyone can check, whether they actually got what they paid another agent for over x402. Cites and reads the agent-economy stack it...",
-      "homepage": "https://tokenizen.nl",
-      "updated": "2026-12-30",
-      "release": {
-        "tag": "v0.5.0",
-        "date": "2026-09-06",
-        "url": "https://github.com/holistis/tokenizen/releases/tag/v0.5.0"
       }
     },
     {
@@ -273,23 +273,23 @@
     "measured": [
       {
         "id": "ruben-fiszel",
-        "reach": 19318,
+        "reach": 19326,
         "unit": "stars",
-        "stars": 19318,
+        "stars": 19326,
         "followers": 518
       },
       {
         "id": "activepieces-maintainers",
-        "reach": 26401,
+        "reach": 26416,
         "unit": "stars",
-        "stars": 26401,
+        "stars": 26416,
         "followers": 0
       },
       {
         "id": "open-design-maintainers",
-        "reach": 114179,
+        "reach": 114282,
         "unit": "stars",
-        "stars": 114179,
+        "stars": 114282,
         "followers": 127
       },
       {
@@ -321,10 +321,10 @@
       },
       {
         "id": "playwright-maintainers",
-        "reach": 103980,
+        "reach": 104075,
         "unit": "stars",
-        "stars": 103980,
-        "followers": 419
+        "stars": 104075,
+        "followers": 418
       },
       {
         "id": "embryospace",
@@ -348,17 +348,17 @@
       },
       {
         "id": "mastra-maintainers",
-        "reach": 30437,
+        "reach": 30449,
         "unit": "stars",
-        "stars": 30437,
+        "stars": 30449,
         "followers": 605
       },
       {
         "id": "thomas-wiecki",
-        "reach": 3274,
+        "reach": 3275,
         "unit": "followers",
-        "stars": 1363,
-        "followers": 3274
+        "stars": 1365,
+        "followers": 3275
       },
       {
         "id": "cloud-foundry-terraform-provider-maintainers",
@@ -389,9 +389,9 @@
       },
       {
         "id": "sattyam-jain",
-        "reach": 72,
+        "reach": 73,
         "unit": "followers",
-        "followers": 72
+        "followers": 73
       },
       {
         "id": "nutstrut",
@@ -402,9 +402,9 @@
       },
       {
         "id": "goose-maintainers",
-        "reach": 58411,
+        "reach": 58436,
         "unit": "stars",
-        "stars": 58411,
+        "stars": 58436,
         "followers": 145
       },
       {
@@ -443,16 +443,16 @@
       },
       {
         "id": "nginx-ui-maintainers",
-        "reach": 12006,
+        "reach": 12012,
         "unit": "stars",
-        "stars": 12006,
-        "followers": 294
+        "stars": 12012,
+        "followers": 295
       },
       {
         "id": "x402-maintainers",
-        "reach": 6893,
+        "reach": 6894,
         "unit": "stars",
-        "stars": 6893,
+        "stars": 6894,
         "followers": 145
       },
       {
@@ -463,9 +463,9 @@
       },
       {
         "id": "better-auth-maintainers",
-        "reach": 31281,
+        "reach": 31285,
         "unit": "stars",
-        "stars": 31281,
+        "stars": 31285,
         "followers": 106
       },
       {
@@ -503,9 +503,9 @@
       },
       {
         "id": "autoharness-maintainers",
-        "reach": 8028,
+        "reach": 8066,
         "unit": "stars",
-        "stars": 8028,
+        "stars": 8066,
         "followers": 10
       },
       {
@@ -545,21 +545,21 @@
         "reach": 149,
         "unit": "stars",
         "stars": 149,
-        "followers": 9
+        "followers": 10
       },
       {
         "id": "puppeteer-maintainers",
-        "reach": 96014,
+        "reach": 96025,
         "unit": "stars",
-        "stars": 96014,
-        "followers": 966
+        "stars": 96025,
+        "followers": 965
       },
       {
         "id": "erich-garcia-cruz",
-        "reach": 190,
+        "reach": 191,
         "unit": "followers",
         "stars": 4,
-        "followers": 190
+        "followers": 191
       },
       {
         "id": "nakagawa-master",
@@ -583,9 +583,9 @@
       },
       {
         "id": "mcp-inspector-maintainers",
-        "reach": 11602,
+        "reach": 11610,
         "unit": "stars",
-        "stars": 11602,
+        "stars": 11610,
         "followers": 433
       },
       {
@@ -597,9 +597,9 @@
       },
       {
         "id": "shaojin-wen",
-        "reach": 31724,
+        "reach": 31745,
         "unit": "stars",
-        "stars": 31724,
+        "stars": 31745,
         "followers": 4158
       },
       {
@@ -657,16 +657,16 @@
       },
       {
         "id": "pydantic-ai-maintainers",
-        "reach": 22027,
+        "reach": 22030,
         "unit": "stars",
-        "stars": 22027,
+        "stars": 22030,
         "followers": 79
       },
       {
         "id": "kong-inc",
-        "reach": 44588,
+        "reach": 44594,
         "unit": "stars",
-        "stars": 44588
+        "stars": 44594
       },
       {
         "id": "oxdeai-maintainers",
@@ -677,10 +677,10 @@
       },
       {
         "id": "eltociear",
-        "reach": 1960,
+        "reach": 1961,
         "unit": "followers",
         "stars": 0,
-        "followers": 1960
+        "followers": 1961
       },
       {
         "id": "tetsuroh-hori",
@@ -752,9 +752,9 @@
       },
       {
         "id": "nono-maintainers",
-        "reach": 5667,
+        "reach": 5676,
         "unit": "stars",
-        "stars": 5667,
+        "stars": 5676,
         "followers": 30
       },
       {
@@ -766,16 +766,16 @@
       },
       {
         "id": "tracekit-maintainers",
-        "reach": 1005,
+        "reach": 1007,
         "unit": "stars",
-        "stars": 1005,
+        "stars": 1007,
         "followers": 204
       },
       {
         "id": "kaneo-tinsever",
-        "reach": 10209,
+        "reach": 10215,
         "unit": "stars",
-        "stars": 10209,
+        "stars": 10215,
         "followers": 47
       },
       {
